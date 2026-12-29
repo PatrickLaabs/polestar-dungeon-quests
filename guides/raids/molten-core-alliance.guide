@@ -31,8 +31,6 @@ step Blackwing Lair
   zone map 1428
   tip Only One May Rise is done in Blackwing Lair.
   enter "Blackwing Lair" map 1428 @29.4,38.3
-
-step Inside Blackwing Lair
   complete 8288 "Only One May Rise"
 
 step Baristolth of the Shifting Sands
@@ -92,8 +90,6 @@ step Inconspicuous Crate
 step Molten Core
   zone map 1427
   enter "Molten Core" map 1427 @32.1,94.7
-
-step Inside Molten Core
   complete 7848 "Attunement to the Core"
   complete 8578 "Scrying Goggles? No Problem!"
 

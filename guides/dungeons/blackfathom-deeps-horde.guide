@@ -19,35 +19,36 @@ step Tsunaman
 
 step Blackfathom Deeps
   zone map 1440
+  tip Inside: pick up Blackfathom Villainy from Argent Guard Thaelrid; Allegiance to the Old Gods from Damp Note (item); Baron Aquanis from Strange Water Globe (item).
   enter "Blackfathom Deeps" map 1440 @14.5,14.2
-
-step Inside Blackfathom Deeps
-  accept 6561 "Blackfathom Villainy"
-  accept 6564 "Allegiance to the Old Gods" item 16790 -- Starts from Damp Note
-  accept 6922 "Baron Aquanis" item 16782 -- Starts from Strange Water Globe
-  complete 6561 "Blackfathom Villainy"
+  complete 6562 "Trouble in the Deeps"
   complete 6563 "The Essence of Aku'Mai"
   complete 6921 "Amongst the Ruins"
 
 step Je'neu Sancrea
   turnin 6562 "Trouble in the Deeps"
   turnin 6563 "The Essence of Aku'Mai"
-  turnin 6564 "Allegiance to the Old Gods"
   turnin 6921 "Amongst the Ruins"
-  turnin 6922 "Baron Aquanis"
 
 step Bashana Runetotem
   zone map 1456
+  when onquest 6561
   turnin 6561 "Blackfathom Villainy"
 
 step Je'neu Sancrea
   zone map 1440
+  when onquest 6564
+  turnin 6564 "Allegiance to the Old Gods"
+
+step Je'neu Sancrea
+  when onquest 6922
+  turnin 6922 "Baron Aquanis"
+
+step Je'neu Sancrea
   accept 6565 "Allegiance to the Old Gods" lvl 17
 
 step Blackfathom Deeps, again
   enter "Blackfathom Deeps" map 1440 @14.5,14.2
-
-step Inside Blackfathom Deeps
   complete 6565 "Allegiance to the Old Gods"
 
 step Je'neu Sancrea

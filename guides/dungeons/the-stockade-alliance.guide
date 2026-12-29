@@ -58,8 +58,6 @@ step Warden Thelwater
 
 step The Stockade
   enter "The Stockade" map 1453 @52.4,70
-
-step Inside The Stockade
   complete 377 "Crime and Punishment"
   complete 378 "The Fury Runs Deep"
   complete 386 "What Comes Around..."

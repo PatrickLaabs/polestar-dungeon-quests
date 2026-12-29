@@ -7,7 +7,7 @@ levels 55-60
 coords live
 zone map 1447
 keywords dungeon quests, blackmaw hold
-version 2
+version 1
 
 step Archmage Timear
   zone map 1416
@@ -96,19 +96,14 @@ step Gatekeeper Rageroar
   accept 92065 "Blackmaw Reclamation" lvl 47
 
 step Blackmaw Hold
+  tip Inside: pick up Feeding Time! from Flesh-Eating Lasher; A Lost Memento from Feathered Charm Necklace (item) / hand in Feeding Time! to Flesh-Eating Lasher.
   enter "Blackmaw Hold" map 1447 @35,23.5
-
-step Inside Blackmaw Hold
-  accept 92067 "Feeding Time!"
-  accept 92070 "A Lost Memento" item 249698 -- Starts from Feathered Charm Necklace
   complete 92065 "Blackmaw Reclamation"
   complete 92066 "The Twin Bears"
   complete 92069 "Claws That Rend, Tusks that Gore"
-  complete 92070 "A Lost Memento"
   complete 92344 "Get to the Roots of It"
   complete 97173 "Blackmaw Magic"
   complete 97327 "Blackmaw Pouches"
-  turnin 92067 "Feeding Time!"
 
 step Archmage Timear
   zone map 1416
@@ -127,21 +122,20 @@ step Gatekeeper Rageroar
 step Ogtinc
   turnin 92069 "Claws That Rend, Tusks that Gore"
 
-step Unele
-  turnin 92070 "A Lost Memento"
-
 step Mathrengyl Bearwalker
   zone map 1457
   turnin 92344 "Get to the Roots of It"
 
-step Ekkal
+step Unele
   zone map 1447
+  when onquest 92070
+  turnin 92070 "A Lost Memento"
+
+step Ekkal
   accept 96246 "Blackmaw Pouches" lvl 55
 
 step Blackmaw Hold, again
   enter "Blackmaw Hold" map 1447 @35,23.5
-
-step Inside Blackmaw Hold
   complete 96246 "Blackmaw Pouches"
 
 step Ekkal

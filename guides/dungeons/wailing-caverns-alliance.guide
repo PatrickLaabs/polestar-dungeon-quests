@@ -30,15 +30,12 @@ step Mebok Mizzyrix
   accept 1491 "Smart Drinks" lvl 13
 
 step Wailing Caverns
+  tip Inside: pick up The Glowing Shard from Glowing Shard (item).
   enter "Wailing Caverns" map 1413 @46.6,35.7
-
-step Inside Wailing Caverns
-  accept 6981 "The Glowing Shard" item 10441 -- Starts from Glowing Shard
   complete 959 "Trouble at the Docks"
   complete 1486 "Deviate Hides"
   complete 1487 "Deviate Eradication"
   complete 1491 "Smart Drinks"
-  complete 6981 "The Glowing Shard"
 
 step Nalpak
   turnin 1486 "Deviate Hides"
@@ -46,11 +43,12 @@ step Nalpak
 step Ebru
   turnin 1487 "Deviate Eradication"
 
-step Falla Sagewind
-  turnin 6981 "The Glowing Shard"
-
 step Mebok Mizzyrix
   turnin 1491 "Smart Drinks"
 
 step Crane Operator Bigglefuzz
   turnin 959 "Trouble at the Docks"
+
+step Falla Sagewind
+  when onquest 6981
+  turnin 6981 "The Glowing Shard"

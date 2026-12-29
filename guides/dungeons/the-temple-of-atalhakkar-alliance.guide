@@ -7,7 +7,7 @@ levels 50-60
 coords live
 zone map 1435
 keywords dungeon quests, the temple of atalhakkar
-version 2
+version 1
 
 step Atal'ai Exile
   zone map 1425
@@ -83,16 +83,12 @@ step Zul'Farrak
   zone map 1446
   tip The Prophecy of Mosh'aru is done in Zul'Farrak.
   enter "Zul'Farrak" map 1446 @38.7,20.1
-
-step Inside Zul'Farrak
   complete 3527 "The Prophecy of Mosh'aru"
 
 step Blackwing Lair
   zone map 1428
   tip Only One May Rise is done in Blackwing Lair.
   enter "Blackwing Lair" map 1428 @29.4,38.3
-
-step Inside Blackwing Lair
   complete 8288 "Only One May Rise"
 
 step Falstad Wildhammer
@@ -212,25 +208,17 @@ step Anachronos
 
 step The Temple of Atal'Hakkar
   zone map 1435
+  tip Inside: pick up The Essence of Eranikus from Essence of Eranikus (item); Eranikus, Tyrant of the Dream from Malfurion Stormrage / hand in The Essence of Eranikus to Essence Font; Into the Depths to Altar of Hakkar; Secret of the Circle to Idol of Hakkar.
   enter "The Temple of Atal'Hakkar" map 1435 @69.9,53.5
-
-step Inside The Temple of Atal'Hakkar
-  turnin 3446 "Into the Depths" object 148836
-  turnin 3447 "Secret of the Circle" object 148838
-  accept 3373 "The Essence of Eranikus" item 10454 -- Starts from Essence of Eranikus
-  accept 8733 "Eranikus, Tyrant of the Dream"
   complete 1446 "Jammal'an the Prophet"
   complete 1475 "Into The Temple of Atal'Hakkar"
+  complete 3446 "Into the Depths"
+  complete 3447 "Secret of the Circle"
   complete 3528 "The God Hakkar"
-  turnin 3373 "The Essence of Eranikus" object 148512
 
 step Atal'ai Exile
   zone map 1425
   turnin 1446 "Jammal'an the Prophet"
-
-step Forest Wisp
-  zone map 1438
-  turnin 8733 "Eranikus, Tyrant of the Dream"
 
 step Yeh'kinya
   zone map 1446
@@ -239,3 +227,8 @@ step Yeh'kinya
 step Brohann Caskbelly
   zone map 1453
   turnin 1475 "Into The Temple of Atal'Hakkar"
+
+step Forest Wisp
+  zone map 1438
+  when onquest 8733
+  turnin 8733 "Eranikus, Tyrant of the Dream"

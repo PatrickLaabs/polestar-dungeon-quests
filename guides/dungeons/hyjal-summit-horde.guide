@@ -10,25 +10,5 @@ keywords dungeon quests, hyjal summit
 version 1
 
 step Hyjal Summit
+  tip Inside: pick up The Gods of the Summit from Jereman / hand in The Gods of the Summit to Jereman.
   enter "Hyjal Summit" map 2482 @89.6,32.7
-
-step Inside Hyjal Summit
-  accept 93314 "The Gods of the Summit"
-  complete 93314 "The Gods of the Summit"
-  turnin 93314 "The Gods of the Summit"
-
-step Hyjal Summit, again
-  enter "Hyjal Summit" map 2482 @89.6,32.7
-
-step Inside Hyjal Summit
-  accept 99600 "The Darkness Below"
-  complete 99600 "The Darkness Below"
-  turnin 99600 "The Darkness Below"
-
-step Hyjal Summit, again
-  enter "Hyjal Summit" map 2482 @89.6,32.7
-
-step Inside Hyjal Summit
-  accept 99602 "The Wild King Must Die"
-  complete 99602 "The Wild King Must Die"
-  turnin 99602 "The Wild King Must Die"

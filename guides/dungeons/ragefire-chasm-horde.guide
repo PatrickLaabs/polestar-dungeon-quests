@@ -43,10 +43,9 @@ step Thrall
   accept 5728 "Hidden Enemies" lvl 9
 
 step Ragefire Chasm
+  tip Inside: hand in Searching for the Lost Satchel to Maur Grimtotem.
   enter "Ragefire Chasm" map 1454 @52.6,49
-
-step Inside Ragefire Chasm
-  turnin 5722 "Searching for the Lost Satchel"
+  complete 5722 "Searching for the Lost Satchel"
   complete 5723 "Testing an Enemy's Strength"
   complete 5725 "The Power to Destroy..."
   complete 5728 "Hidden Enemies"
@@ -65,14 +64,3 @@ step Rahauro
 step Varimathras
   zone map 1458
   turnin 5725 "The Power to Destroy..."
-
-step Ragefire Chasm, again
-  zone map 1454
-  enter "Ragefire Chasm" map 1454 @52.6,49
-
-step Inside Ragefire Chasm
-  accept 5724 "Returning the Lost Satchel"
-
-step Rahauro
-  zone map 1456
-  turnin 5724 "Returning the Lost Satchel"

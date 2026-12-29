@@ -26,14 +26,11 @@ step Dawnwatcher Shaedlass
 
 step Blackfathom Deeps
   zone map 1440
+  tip Inside: pick up Blackfathom Villainy from Argent Guard Thaelrid / hand in In Search of Thaelrid to Argent Guard Thaelrid.
   enter "Blackfathom Deeps" map 1440 @14.5,14.2
-
-step Inside Blackfathom Deeps
-  turnin 1198 "In Search of Thaelrid"
-  accept 1200 "Blackfathom Villainy"
   complete 971 "Knowledge in the Deeps"
+  complete 1198 "In Search of Thaelrid"
   complete 1199 "Twilight Falls"
-  complete 1200 "Blackfathom Villainy"
   complete 1275 "Researching the Corruption"
 
 step Gershala Nightwhisper
@@ -49,4 +46,5 @@ step Argent Guard Manados
   turnin 1199 "Twilight Falls"
 
 step Dawnwatcher Selgorm
+  when onquest 1200
   turnin 1200 "Blackfathom Villainy"

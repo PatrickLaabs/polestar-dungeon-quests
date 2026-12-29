@@ -10,12 +10,10 @@ keywords dungeon quests, the barrow deeps
 version 1
 
 step The Barrow Deeps
+  tip Inside: pick up Unsullied Owl Statuette from Unsullied Owl Statuette (item).
   enter "The Barrow Deeps" map 2482 @68.7,62.5
-
-step Inside The Barrow Deeps
-  accept 97267 "Unsullied Owl Statuette" item 275985 -- Starts from Unsullied Owl Statuette
-  complete 97267 "Unsullied Owl Statuette"
 
 step Thera Duskwhisper
   zone map 1452
+  when onquest 97267
   turnin 97267 "Unsullied Owl Statuette"

@@ -20,8 +20,6 @@ step Other
 step The Shaper's Terrace
   zone map 1449
   enter "The Shaper's Terrace" map 1449 @48.2,5.5
-
-step Inside The Shaper's Terrace
   complete 95790 "Digestible Research"
   complete 95924 "Panic at the Digsite"
   complete 95925 "Mapping the Way Forward"

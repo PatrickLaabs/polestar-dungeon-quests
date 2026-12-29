@@ -7,7 +7,7 @@ levels 59-60
 coords live
 zone map 1428
 keywords dungeon quests, blackrock spire
-version 2
+version 1
 
 step Ragged John
   accept 4866 "Mother's Milk" lvl 55
@@ -24,8 +24,6 @@ step Mayara Brightwing
   accept 4764 "Doomrigger's Clasp" lvl 57
 
 step Helendis Riverhorn
-  tip Leads to Drakefire Amulet.
-  accept 4182 "Dragonkin Menace" lvl 48
   accept 4701 "Put Her Down" lvl 55
 
 step Yeh'kinya
@@ -43,21 +41,12 @@ step Count Remington Ridgewell
   zone map 1453
   accept 4766 "Mayara Brightwing" lvl 57
 
-step Deliana
-  only Druid
-  zone map 1455
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 84147 "An Earnest Proposition" lvl 58
-
 step Screecher Spirits
   zone map 1444
   complete 3520 "Screecher Spirits" map 1444 @44.7,37.6
 
-step Dragonkin Menace
-  zone map 1428
-  complete 4182 "Dragonkin Menace" map 1428 @88.5,32.4
-
 step Broodling Essence
+  zone map 1428
   complete 4726 "Broodling Essence" map 1428 @88.5,32.4
 
 step Lorax's Tale
@@ -65,17 +54,9 @@ step Lorax's Tale
   zone map 1452
   complete 5126 "Lorax's Tale" map 1452 @63.8,73.8
 
-step An Earnest Proposition
-  only Druid
-  zone map 1452
-  complete 84147 "An Earnest Proposition" map 1452 @55.2,13.3
-
 step Tinkee Steamboil
   zone map 1428
   turnin 4726 "Broodling Essence"
-
-step Helendis Riverhorn
-  turnin 4182 "Dragonkin Menace"
 
 step Yeh'kinya
   zone map 1446
@@ -86,49 +67,24 @@ step Lorax
   zone map 1452
   turnin 5126 "Lorax's Tale"
 
-step Deliana
-  only Druid
-  zone map 1455
-  turnin 84147 "An Earnest Proposition"
-
-step Deliana
-  zone map 1455
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8922 "A Supernatural Device" lvl 58
+step Lorax
+  zone map 1452
+  accept 5127 "The Demon Forge" lvl 55
 
 step Tinkee Steamboil
   zone map 1428
   tip Leads to Egg Freezing, Egg Collection, Tinkee Steamboil.
   accept 4808 "Felnok Steelspring" lvl 50
 
-step Helendis Riverhorn
-  tip Leads to Drakefire Amulet.
-  accept 4183 "The True Masters" lvl 48
-
 step Yeh'kinya
   zone map 1446
   tip Leads to The Final Tablets.
   accept 3527 "The Prophecy of Mosh'aru" lvl 40
 
-step Lorax
-  zone map 1452
-  accept 5127 "The Demon Forge" lvl 55
-
 step Zul'Farrak
-  zone map 1446
   tip The Prophecy of Mosh'aru is done in Zul'Farrak.
   enter "Zul'Farrak" map 1446 @38.7,20.1
-
-step Inside Zul'Farrak
   complete 3527 "The Prophecy of Mosh'aru"
-
-step Magistrate Solomon
-  zone map 1433
-  turnin 4183 "The True Masters"
-
-step Mux Manascrambler
-  zone map 1446
-  turnin 8922 "A Supernatural Device"
 
 step Yeh'kinya
   turnin 3527 "The Prophecy of Mosh'aru"
@@ -139,17 +95,8 @@ step Felnok Steelspring
   turnin 4808 "Felnok Steelspring"
   accept 4809 "Chillwind Horns" lvl 50
 
-step Magistrate Solomon
-  zone map 1433
-  tip Leads to Drakefire Amulet.
-  accept 4184 "The True Masters" lvl 48
-
-step Mux Manascrambler
-  zone map 1446
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8921 "The Ectoplasmic Distiller" lvl 58
-
 step Yeh'kinya
+  zone map 1446
   tip Leads to The Final Tablets.
   accept 4787 "The Ancient Egg" lvl 40
 
@@ -161,56 +108,26 @@ step Chillwind Horns
   zone map 1452
   complete 4809 "Chillwind Horns" map 1452 @58.4,21
 
-step The Ectoplasmic Distiller
-  zone map 1428
-  complete 8921 "The Ectoplasmic Distiller" map 1428 @45.3,43.4
-
-step Mux Manascrambler
-  zone map 1446
-  turnin 8921 "The Ectoplasmic Distiller"
-
 step Yeh'kinya
+  zone map 1446
   turnin 4787 "The Ancient Egg"
 
 step Felnok Steelspring
   zone map 1452
+  tip Leads to Egg Freezing, Egg Collection, Tinkee Steamboil.
   turnin 4809 "Chillwind Horns"
-
-step Highlord Bolvar Fordragon
-  zone map 1453
-  tip Leads to Drakefire Amulet.
-  turnin 4184 "The True Masters"
-  accept 4185 "The True Masters" lvl 48
-
-step Mux Manascrambler
-  zone map 1446
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8924 "Hunting for Ectoplasm" lvl 58
+  accept 4810 "Return to Tinkee" lvl 50
 
 step Yeh'kinya
+  zone map 1446
   tip Leads to The Final Tablets.
   accept 3528 "The God Hakkar" lvl 40
-
-step Felnok Steelspring
-  zone map 1452
-  tip Leads to Egg Freezing, Egg Collection, Tinkee Steamboil.
-  accept 4810 "Return to Tinkee" lvl 50
 
 step The Temple of Atal'Hakkar
   zone map 1435
   tip The God Hakkar is done in The Temple of Atal'Hakkar.
   enter "The Temple of Atal'Hakkar" map 1435 @69.9,53.5
-
-step Inside The Temple of Atal'Hakkar
   complete 3528 "The God Hakkar"
-
-step The True Masters
-  zone map 1453
-  complete 4185 "The True Masters" map 1453 @80.1,38.2
-
-step Hunting for Ectoplasm
-  zone map 1451
-  complete 8924 "Hunting for Ectoplasm" map 1451 @62.4,53
 
 step Yeh'kinya
   zone map 1446
@@ -219,27 +136,10 @@ step Yeh'kinya
 step Tinkee Steamboil
   zone map 1428
   turnin 4810 "Return to Tinkee"
-
-step Mux Manascrambler
-  zone map 1446
-  turnin 8924 "Hunting for Ectoplasm"
-
-step Highlord Bolvar Fordragon
-  zone map 1453
-  tip Leads to Drakefire Amulet.
-  turnin 4185 "The True Masters"
-  accept 4186 "The True Masters" lvl 48
-
-step Tinkee Steamboil
-  zone map 1428
   accept 4734 "Egg Freezing" lvl 57
 
-step Mux Manascrambler
-  zone map 1446
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8925 "A Portable Power Source" lvl 58
-
 step Prospector Ironboot
+  zone map 1446
   tip Leads to The Final Tablets.
   accept 5065 "The Lost Tablets of Mosh'aru" lvl 40
 
@@ -251,327 +151,25 @@ step The Lost Tablets of Mosh'aru
   zone map 1423
   complete 5065 "The Lost Tablets of Mosh'aru" map 1423 @63.4,7.8
 
-step A Portable Power Source
-  zone map 1428
-  complete 8925 "A Portable Power Source" map 1428 @35.4,57.8
-
-step Magistrate Solomon
-  zone map 1433
-  turnin 4186 "The True Masters"
-
-step Mux Manascrambler
-  zone map 1446
-  turnin 8925 "A Portable Power Source"
-
 step Prospector Ironboot
+  zone map 1446
   turnin 5065 "The Lost Tablets of Mosh'aru"
   accept 4788 "The Final Tablets" lvl 40
 
-step Magistrate Solomon
-  zone map 1433
-  tip Leads to Drakefire Amulet.
-  accept 4223 "The True Masters" lvl 48
-
-step Mux Manascrambler
-  zone map 1446
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8928 "A Shifty Merchant" lvl 58
-
-step A Shifty Merchant
-  complete 8928 "A Shifty Merchant"
-
-step Marshal Maxwell
-  zone map 1428
-  turnin 4223 "The True Masters"
-
-step Mux Manascrambler
-  zone map 1446
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8928 "A Shifty Merchant"
-  accept 8977 "Return to Deliana" lvl 58
-
-step Marshal Maxwell
-  zone map 1428
-  tip Leads to Drakefire Amulet.
-  accept 4224 "The True Masters" lvl 48
-
-step The True Masters
-  complete 4224 "The True Masters" map 1428 @65,23.8
-
-step Marshal Maxwell
-  turnin 4224 "The True Masters"
-
-step Deliana
-  zone map 1455
-  turnin 8977 "Return to Deliana"
-
-step Deliana
-  only Druid
-  zone map 1455
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 84163 "Just Compensation" lvl 58
-
-step Marshal Maxwell
-  zone map 1428
-  tip Leads to Drakefire Amulet.
-  accept 4241 "Marshal Windsor" lvl 48
-
-step Just Compensation
-  only Druid
-  complete 84163 "Just Compensation"
-
-step Deliana
-  only Druid
-  zone map 1455
-  turnin 84163 "Just Compensation"
-
-step Marshal Windsor
-  tip Leads to Drakefire Amulet.
-  turnin 4241 "Marshal Windsor"
-  accept 4242 "Abandoned Hope" lvl 48
-
-step Deliana
-  zone map 1455
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8929 "In Search of Anthion" lvl 58
-
-step Marshal Maxwell
-  zone map 1428
-  turnin 4242 "Abandoned Hope"
-
-step Anthion Harmon
-  zone map 1423
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8929 "In Search of Anthion"
-  accept 8945 "Dead Man's Plea" lvl 58
-
-step A Crumpled Up Note
-  tip Starts from A Crumpled Up Note.
-  tip Leads to Drakefire Amulet.
-  accept 4264 "A Crumpled Up Note" item 11446 lvl 50
-
-step Stratholme
-  tip Dead Man's Plea is done in Stratholme.
-  enter "Stratholme" map 1423 @26.6,10.6
-
-step Inside Stratholme
-  complete 8945 "Dead Man's Plea"
-
-step Marshal Windsor
-  turnin 4264 "A Crumpled Up Note"
-
-step Ysida Harmon
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8945 "Dead Man's Plea"
-  accept 8946 "Proof of Life" lvl 58
-
-step Marshal Windsor
-  tip Leads to Drakefire Amulet.
-  accept 4282 "A Shred of Hope" lvl 50
-
-step Blackrock Depths
-  zone map 1427
-  tip A Shred of Hope is done in Blackrock Depths.
-  enter "Blackrock Depths" map 1427 @26.8,72.6
-
-step Inside Blackrock Depths
-  complete 4282 "A Shred of Hope"
-
-step Anthion Harmon
-  zone map 1423
-  turnin 8946 "Proof of Life"
-
-step Marshal Windsor
-  tip Leads to Drakefire Amulet.
-  turnin 4282 "A Shred of Hope"
-  accept 4322 "Jail Break!" lvl 50
-
-step Anthion Harmon
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8947 "Anthion's Strange Request" lvl 58
-
-step Blackrock Depths
-  zone map 1427
-  tip Jail Break! is done in Blackrock Depths.
-  enter "Blackrock Depths" map 1427 @26.8,72.6
-
-step Inside Blackrock Depths
-  complete 4322 "Jail Break!"
-
-step Anthion's Strange Request
-  complete 8947 "Anthion's Strange Request"
-
-step Anthion Harmon
-  zone map 1423
-  turnin 8947 "Anthion's Strange Request"
-
-step Marshal Maxwell
-  zone map 1428
-  tip Leads to Drakefire Amulet.
-  turnin 4322 "Jail Break!"
-  accept 6402 "Stormwind Rendezvous" lvl 50
-
-step Anthion Harmon
-  zone map 1423
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8948 "Anthion's Old Friend" lvl 58
-
-step Reginald Windsor
-  zone map 1453
-  turnin 6402 "Stormwind Rendezvous"
-
-step Falrin Treeshaper
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8948 "Anthion's Old Friend"
-  accept 8949 "Falrin's Vendetta" lvl 58
-
-step Reginald Windsor
-  tip Leads to Drakefire Amulet.
-  accept 6403 "The Great Masquerade" lvl 50
-
-step The Great Masquerade
-  complete 6403 "The Great Masquerade" map 1453 @79.7,38.8
-
-step Falrin's Vendetta
-  zone map 1444
-  complete 8949 "Falrin's Vendetta" map 1444 @59.4,43.4
-
-step Highlord Bolvar Fordragon
-  zone map 1453
-  turnin 6403 "The Great Masquerade"
-
-step Falrin Treeshaper
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8949 "Falrin's Vendetta"
-  accept 8950 "The Instigator's Enchantment" lvl 58
-
-step Highlord Bolvar Fordragon
-  tip Leads to Drakefire Amulet.
-  accept 6501 "The Dragon's Eye" lvl 50
-
-step Dire Maul
-  zone map 1444
-  tip The Instigator's Enchantment is done in Dire Maul.
-  enter "Dire Maul" map 1444 @59.2,45.1
-
-step Inside Dire Maul
-  complete 8950 "The Instigator's Enchantment"
-
-step Haleh
-  zone map 1452
-  turnin 6501 "The Dragon's Eye"
-
-step Falrin Treeshaper
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8950 "The Instigator's Enchantment"
-  accept 9015 "The Challenge" lvl 58
-
-step Haleh
-  accept 6502 "Drakefire Amulet" lvl 50
-
-step Blackrock Depths
-  zone map 1427
-  tip The Challenge is done in Blackrock Depths.
-  enter "Blackrock Depths" map 1427 @26.8,72.6
-
-step Inside Blackrock Depths
-  complete 9015 "The Challenge"
-
-step Anthion Harmon
-  zone map 1423
-  turnin 9015 "The Challenge"
-
-step Anthion Harmon
-  only Druid
-  zone map 1423
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 84179 "Anthion's Parting Words" lvl 58
-
-step Anthion Harmon
-  only Warlock
-  zone map 1423
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 84185 "Anthion's Parting Words" lvl 58
-
-step Anthion's Parting Words
-  only Druid
-  complete 84179 "Anthion's Parting Words"
-
-step Anthion's Parting Words
-  only Warlock
-  complete 84185 "Anthion's Parting Words"
-
-step Deliana
-  only Druid
-  zone map 1455
-  turnin 84179 "Anthion's Parting Words"
-
-step Deliana
-  only Warlock
-  zone map 1455
-  turnin 84185 "Anthion's Parting Words"
-
-step Mokvar
-  zone map 1454
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8960 "Bodley's Unfortunate Fate" lvl 58
-
-step Bodley
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8960 "Bodley's Unfortunate Fate"
-  accept 8961 "Three Kings of Flame" lvl 58
-
-step Three Kings of Flame
-  zone map 1428
-  complete 8961 "Three Kings of Flame" map 1428 @73.1,67.6
-
-step Bodley
-  turnin 8961 "Three Kings of Flame"
-
-step Bodley
-  only Warrior,Mage
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8962 "Components of Importance" lvl 58
-
-step Components of Importance
-  only Warrior,Mage
-  zone map 1451
-  complete 8962 "Components of Importance" map 1451 @62.2,80.1
-
-step Bodley
-  only Warrior,Mage
-  turnin 8962 "Components of Importance"
-  accept 8966 "The Left Piece of Lord Valthalak's Amulet" lvl 58
-
 step Blackrock Spire
   zone map 1428
+  tip Inside: pick up Seal of Ascension from Scarshield Infiltrator; Urok Doomhowl from Warosh; Bijou's Belongings from Bijou; Pip Quickwit, At Your Service! from Pip Quickwit; General Drakkisath's Command from General Drakkisath's Command (item); The Matron Protectorate from Awbee; Blackhand's Command from Blackhand's Command (item) / hand in Seal of Ascension to Scarshield Infiltrator; Urok Doomhowl to Warosh; Bijou's Belongings to Bijou; Blackhand's Command to Drakkisath's Brand.
   enter "Blackrock Spire" map 1428 @32.9,25.3
-
-step Inside Blackrock Spire
-  accept 4742 "Seal of Ascension"
-  accept 4867 "Urok Doomhowl"
-  accept 5001 "Bijou's Belongings"
-  accept 5047 "Pip Quickwit, At Your Service!"
-  accept 5089 "General Drakkisath's Command" item 12780 -- Starts from General Drakkisath's Command
-  accept 5160 "The Matron Protectorate"
-  accept 7761 "Blackhand's Command" item 18987 -- Starts from Blackhand's Command
   complete 4701 "Put Her Down"
   complete 4729 "Kibler's Exotic Pets"
   complete 4734 "Egg Freezing"
-  complete 4742 "Seal of Ascension"
   complete 4764 "Doomrigger's Clasp"
+  complete 4766 "Mayara Brightwing"
   complete 4788 "The Final Tablets"
   complete 4862 "En-Ay-Es-Tee-Why"
   complete 4866 "Mother's Milk"
-  complete 4867 "Urok Doomhowl"
-  complete 5001 "Bijou's Belongings"
+  complete 4907 "Tinkee Steamboil"
   complete 5127 "The Demon Forge"
-  complete 6502 "Drakefire Amulet"
-  complete 8966 "The Left Piece of Lord Valthalak's Amulet" only Warrior,Mage
-  turnin 4742 "Seal of Ascension"
-  turnin 4867 "Urok Doomhowl"
-  turnin 5001 "Bijou's Belongings"
-  turnin 7761 "Blackhand's Command" object 179880
 
 step Ragged John
   turnin 4866 "Mother's Milk"
@@ -584,9 +182,6 @@ step Kibler
   turnin 4729 "Kibler's Exotic Pets"
   turnin 4862 "En-Ay-Es-Tee-Why"
 
-step Marshal Maxwell
-  turnin 5089 "General Drakkisath's Command"
-
 step Mayara Brightwing
   turnin 4764 "Doomrigger's Clasp"
   turnin 4766 "Mayara Brightwing"
@@ -598,20 +193,23 @@ step Prospector Ironboot
   zone map 1446
   turnin 4788 "The Final Tablets"
 
-step Haleh
-  zone map 1452
-  turnin 5160 "The Matron Protectorate"
-  turnin 6502 "Drakefire Amulet"
-
-step Malyfous Darkhammer
-  turnin 5047 "Pip Quickwit, At Your Service!"
-
 step Lorax
+  zone map 1452
   turnin 5127 "The Demon Forge"
 
-step Bodley
-  only Warrior,Mage
-  turnin 8966 "The Left Piece of Lord Valthalak's Amulet"
+step Malyfous Darkhammer
+  when onquest 5047
+  turnin 5047 "Pip Quickwit, At Your Service!"
+
+step Marshal Maxwell
+  zone map 1428
+  when onquest 5089
+  turnin 5089 "General Drakkisath's Command"
+
+step Haleh
+  zone map 1452
+  when onquest 5160
+  turnin 5160 "The Matron Protectorate"
 
 step Marshal Maxwell
   zone map 1428
@@ -623,85 +221,18 @@ step Mayara Brightwing
 step Tinkee Steamboil
   accept 4735 "Egg Collection" lvl 57
 
-step Bodley
-  tip Leads to The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8970 "I See Alcaz Island In Your Future..." lvl 58
-
-step I See Alcaz Island In Your Future...
-  zone map 1445
-  complete 8970 "I See Alcaz Island In Your Future..." map 1445 @76,18.4
-
-step Bodley
-  turnin 8970 "I See Alcaz Island In Your Future..."
-
-step Bodley
-  only Warrior,Rogue
-  tip Leads to The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8985 "More Components of Importance" lvl 58
-
-step More Components of Importance
-  only Warrior,Rogue
-  zone map 1452
-  complete 8985 "More Components of Importance" map 1452 @66.6,57.3
-
-step Bodley
-  only Warrior,Rogue
-  turnin 8985 "More Components of Importance"
-
-step Bodley
-  only Paladin,Shaman,Druid
-  accept 8989 "The Right Piece of Lord Valthalak's Amulet" lvl 58
-
 step Blackrock Spire, again
-  zone map 1428
   enter "Blackrock Spire" map 1428 @32.9,25.3
-
-step Inside Blackrock Spire
-  accept 4743 "Seal of Ascension"
-  accept 5002 "Message to Maxwell"
   complete 4735 "Egg Collection"
-  complete 4743 "Seal of Ascension"
+  complete 4765 "Delivery to Ridgewell"
   complete 5102 "General Drakkisath's Demise"
-  complete 8989 "The Right Piece of Lord Valthalak's Amulet" only Paladin,Shaman,Druid
-  turnin 4743 "Seal of Ascension"
 
 step Tinkee Steamboil
   turnin 4735 "Egg Collection"
 
 step Marshal Maxwell
-  turnin 5002 "Message to Maxwell"
   turnin 5102 "General Drakkisath's Demise"
 
 step Count Remington Ridgewell
   zone map 1453
   turnin 4765 "Delivery to Ridgewell"
-
-step Bodley
-  only Paladin,Shaman,Druid
-  turnin 8989 "The Right Piece of Lord Valthalak's Amulet"
-
-step Marshal Maxwell
-  zone map 1428
-  accept 5081 "Maxwell's Mission" lvl 55
-
-step Bodley
-  tip Leads to Mea Culpa, Lord Valthalak.
-  accept 8994 "Final Preparations" lvl 58
-
-step Final Preparations
-  complete 8994 "Final Preparations"
-
-step Bodley
-  turnin 8994 "Final Preparations"
-  accept 8995 "Mea Culpa, Lord Valthalak" lvl 58
-
-step Blackrock Spire, again
-  enter "Blackrock Spire" map 1428 @32.9,25.3
-
-step Inside Blackrock Spire
-  complete 5081 "Maxwell's Mission"
-  complete 8995 "Mea Culpa, Lord Valthalak"
-  turnin 8995 "Mea Culpa, Lord Valthalak"
-
-step Marshal Maxwell
-  turnin 5081 "Maxwell's Mission"

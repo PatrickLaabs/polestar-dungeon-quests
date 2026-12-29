@@ -60,8 +60,6 @@ step Commander Aggro'gosh
 
 step The Drowned City
   enter "The Drowned City" map 1434 @21.6,27.7
-
-step Inside The Drowned City
   complete 95775 "The Drowned City"
   complete 95776 "The Only Good Brinescale..."
   complete 95789 "Shady Saltseers"

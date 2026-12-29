@@ -7,7 +7,7 @@ levels 60-60
 coords live
 zone map 1451
 keywords dungeon quests, temple of ahnqiraj
-version 2
+version 1
 
 step Warden Haro
   only Warrior
@@ -131,15 +131,11 @@ step Windcaller Yessendra
 
 step Temple of Ahn'Qiraj
   zone map 1451
+  tip Inside: pick up Mortal Champions from Kandrostrasz; C'Thun's Legacy from Eye of C'Thun (item) / hand in Mortal Champions to Kandrostrasz; C'Thun's Legacy to Caelestrasz.
   enter "Temple of Ahn'Qiraj" map 1451 @28.6,92.3
-
-step Inside Temple of Ahn'Qiraj
-  accept 8579 "Mortal Champions"
-  accept 8801 "C'Thun's Legacy" item 21221 -- Starts from Eye of C'Thun
   complete 8556 "Signet of Unyielding Strength" only Warrior
   complete 8557 "Drape of Unyielding Strength" only Warrior
   complete 8558 "Sickle of Unyielding Strength" only Warrior
-  complete 8579 "Mortal Champions"
   complete 8689 "Shroud of Infinite Wisdom" only Priest
   complete 8691 "Drape of Vaulted Secrets" only Mage
   complete 8692 "Cloak of Unending Life" only Druid
@@ -161,8 +157,6 @@ step Inside Temple of Ahn'Qiraj
   complete 8710 "Kris of Unspoken Names" only Warlock
   complete 8711 "Blade of Eternal Justice" only Paladin
   complete 8712 "Scythe of the Unseen Path" only Hunter
-  turnin 8579 "Mortal Champions"
-  turnin 8801 "C'Thun's Legacy"
 
 step Warden Haro
   only Warrior
@@ -283,14 +277,3 @@ step Windcaller Yessendra
   only Hunter
   zone map 1451
   turnin 8704 "Signet of the Unseen Path"
-
-step Temple of Ahn'Qiraj, again
-  zone map 1451
-  enter "Temple of Ahn'Qiraj" map 1451 @28.6,92.3
-
-step Inside Temple of Ahn'Qiraj
-  accept 8802 "The Savior of Kalimdor"
-
-step Anachronos
-  zone map 1446
-  turnin 8802 "The Savior of Kalimdor"

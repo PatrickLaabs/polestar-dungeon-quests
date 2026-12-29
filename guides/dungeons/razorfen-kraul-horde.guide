@@ -22,15 +22,11 @@ step Master Apothecary Faranell
 
 step Razorfen Kraul
   zone map 1413
+  tip Inside: pick up Willix the Importer from Willix the Importer / hand in Willix the Importer to Willix the Importer.
   enter "Razorfen Kraul" map 1413 @42.9,90.2
-
-step Inside Razorfen Kraul
-  accept 1144 "Willix the Importer"
   complete 1102 "A Vengeful Fate"
   complete 1109 "Going, Going, Guano!"
-  complete 1144 "Willix the Importer"
   complete 1221 "Blueleaf Tubers"
-  turnin 1144 "Willix the Importer"
 
 step Mebok Mizzyrix
   turnin 1221 "Blueleaf Tubers"

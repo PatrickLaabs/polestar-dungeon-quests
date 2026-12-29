@@ -13,24 +13,22 @@ step Other
   accept 95250 "Abominable Creatures" lvl 15
 
 step Ruins of Lordaeron
+  tip Inside: pick up Remember That I Love You from Blood-Stained Parchment (item); Crest of Lordaeron from Crest of Lordaeron (item); Bloodied Insignia from Bloodied Insignia (item).
   enter "Ruins of Lordaeron" map 1420 @63.2,67.5
-
-step Inside Ruins of Lordaeron
-  accept 92415 "Remember That I Love You" item 251270 -- Starts from Blood-Stained Parchment
-  accept 95189 "Crest of Lordaeron" item 268579 -- Starts from Crest of Lordaeron
-  accept 95195 "Bloodied Insignia" item 268535 -- Starts from Bloodied Insignia
-  complete 95195 "Bloodied Insignia"
   complete 95250 "Abominable Creatures"
-
-step Orphan Matron Nightingale
-  zone map 1453
-  turnin 92415 "Remember That I Love You"
-
-step Lady Dena Kennedy
-  turnin 95189 "Crest of Lordaeron"
-
-step General Marcus Jonathan
-  turnin 95195 "Bloodied Insignia"
 
 step Other
   turnin 95250 "Abominable Creatures"
+
+step Orphan Matron Nightingale
+  zone map 1453
+  when onquest 92415
+  turnin 92415 "Remember That I Love You"
+
+step Lady Dena Kennedy
+  when onquest 95189
+  turnin 95189 "Crest of Lordaeron"
+
+step General Marcus Jonathan
+  when onquest 95195
+  turnin 95195 "Bloodied Insignia"

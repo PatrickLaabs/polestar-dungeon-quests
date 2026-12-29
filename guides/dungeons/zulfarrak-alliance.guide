@@ -86,11 +86,11 @@ step Thadius Grimshade
 step Zul'Farrak
   zone map 1446
   enter "Zul'Farrak" map 1446 @38.7,20.1
-
-step Inside Zul'Farrak
   complete 2768 "Divino-matic Rod"
   complete 2770 "Gahz'rilla"
   complete 2846 "Tiara of the Deep"
+  complete 2861 "Tabetha's Task"
+  complete 2864 "Tran'rek"
   complete 2865 "Scarab Shells"
   complete 2991 "Nekrum's Medallion"
   complete 3042 "Troll Temper"

@@ -62,8 +62,6 @@ step Loremaster Dibbs
 step The Drowned City
   zone map 1434
   enter "The Drowned City" map 1434 @21.6,27.7
-
-step Inside The Drowned City
   complete 95787 "Take Two With Water"
   complete 95788 "Magics of the Drowned City"
   complete 95789 "Shady Saltseers"

@@ -26,8 +26,6 @@ step Baristolth of the Shifting Sands
 step Blackwing Lair
   zone map 1428
   enter "Blackwing Lair" map 1428 @29.4,38.3
-
-step Inside Blackwing Lair
   complete 8288 "Only One May Rise"
 
 step Baristolth of the Shifting Sands
@@ -68,12 +66,10 @@ step Anachronos
 
 step Blackwing Lair, again
   zone map 1428
+  tip Inside: pick up Nefarius's Corruption from Vaelastrasz the Corrupt.
   enter "Blackwing Lair" map 1428 @29.4,38.3
-
-step Inside Blackwing Lair
-  accept 8730 "Nefarius's Corruption"
-  complete 8730 "Nefarius's Corruption"
 
 step Anachronos
   zone map 1446
+  when onquest 8730
   turnin 8730 "Nefarius's Corruption"

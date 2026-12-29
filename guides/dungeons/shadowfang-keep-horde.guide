@@ -21,12 +21,11 @@ step Keeper Bel'dugur
 
 step Shadowfang Keep
   zone map 1421
+  tip Inside: hand in Deathstalkers in Shadowfang to Deathstalker Vincent.
   enter "Shadowfang Keep" map 1421 @44.8,67.8
-
-step Inside Shadowfang Keep
-  turnin 1098 "Deathstalkers in Shadowfang"
   complete 1013 "The Book of Ur"
   complete 1014 "Arugal Must Die"
+  complete 1098 "Deathstalkers in Shadowfang"
 
 step Dalar Dawnweaver
   turnin 1014 "Arugal Must Die"

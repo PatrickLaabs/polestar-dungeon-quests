@@ -64,25 +64,20 @@ step Tonga Runetotem
   accept 1489 "Hamuul Runetotem" lvl 12
 
 step Wailing Caverns
+  tip Inside: pick up The Glowing Shard from Glowing Shard (item).
   enter "Wailing Caverns" map 1413 @46.6,35.7
-
-step Inside Wailing Caverns
-  accept 6981 "The Glowing Shard" item 10441 -- Starts from Glowing Shard
   complete 959 "Trouble at the Docks"
   complete 962 "Serpentbloom"
   complete 1486 "Deviate Hides"
   complete 1487 "Deviate Eradication"
+  complete 1489 "Hamuul Runetotem"
   complete 1491 "Smart Drinks"
-  complete 6981 "The Glowing Shard"
 
 step Nalpak
   turnin 1486 "Deviate Hides"
 
 step Ebru
   turnin 1487 "Deviate Eradication"
-
-step Falla Sagewind
-  turnin 6981 "The Glowing Shard"
 
 step Mebok Mizzyrix
   turnin 1491 "Smart Drinks"
@@ -96,11 +91,20 @@ step Apothecary Zamah
 
 step Arch Druid Hamuul Runetotem
   turnin 1489 "Hamuul Runetotem"
+
+step Falla Sagewind
+  zone map 1413
+  when onquest 6981
+  turnin 6981 "The Glowing Shard"
+
+step Arch Druid Hamuul Runetotem
+  zone map 1456
   accept 1490 "Nara Wildmane" lvl 12
 
 step Wailing Caverns, again
   zone map 1413
   enter "Wailing Caverns" map 1413 @46.6,35.7
+  complete 1490 "Nara Wildmane"
 
 step Nara Wildmane
   zone map 1456
@@ -110,8 +114,6 @@ step Nara Wildmane
 step Wailing Caverns, again
   zone map 1413
   enter "Wailing Caverns" map 1413 @46.6,35.7
-
-step Inside Wailing Caverns
   complete 914 "Leaders of the Fang"
 
 step Nara Wildmane

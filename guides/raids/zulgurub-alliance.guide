@@ -90,11 +90,11 @@ step Al'tabim the All-Seeing
 
 step Zul'Gurub
   zone map 1434
+  tip Inside: pick up The Heart of Hakkar from Heart of Hakkar (item); Nat's Measuring Tape from Battered Tackle Box.
   enter "Zul'Gurub" map 1434 @53.9,17.6
-
-step Inside Zul'Gurub
-  accept 8183 "The Heart of Hakkar" item 19802 -- Starts from Heart of Hakkar
-  accept 8227 "Nat's Measuring Tape"
+  complete 8041 "Strength of Mount Mugamba" only Warrior
+  complete 8045 "The Heathen's Brand" only Paladin
+  complete 8049 "The Eye of Zuldazar" only Priest
   complete 8053 "Paragons of Power: The Freethinker's Armguards" only Paladin
   complete 8054 "Paragons of Power: The Freethinker's Belt" only Paladin
   complete 8055 "Paragons of Power: The Freethinker's Breastplate" only Paladin
@@ -122,7 +122,13 @@ step Inside Zul'Gurub
   complete 8077 "Paragons of Power: The Demoniac's Robes" only Warlock
   complete 8078 "Paragons of Power: The Vindicator's Belt" only Warrior
   complete 8079 "Paragons of Power: The Vindicator's Breastplate" only Warrior
+  complete 8101 "The Pebble of Kajaro" only Mage
+  complete 8106 "Kezan's Taint" only Warlock
+  complete 8110 "Enchanted South Seas Kelp" only Druid
+  complete 8141 "Zandalarian Shadow Talisman" only Rogue
+  complete 8145 "The Maelstrom's Tendril" only Hunter
   complete 8201 "A Collection of Heads"
+  complete 8240 "A Bijou for Zanza"
 
 step Falthir the Sightless
   only Hunter
@@ -143,9 +149,6 @@ step Falthir the Sightless
 step Vinchaxa
   zone map 1434
   turnin 8240 "A Bijou for Zanza"
-
-step Molthor
-  turnin 8183 "The Heart of Hakkar"
 
 step Jin'rokh the Breaker
   only Warrior
@@ -206,8 +209,14 @@ step Al'tabim the All-Seeing
   turnin 8069 "Paragons of Power: The Illusionist's Robes"
   turnin 8101 "The Pebble of Kajaro"
 
+step Molthor
+  zone map 1434
+  when onquest 8183
+  turnin 8183 "The Heart of Hakkar"
+
 step Nat Pagle
   zone map 1445
+  when onquest 8227
   turnin 8227 "Nat's Measuring Tape"
 
 step Falthir the Sightless
@@ -253,8 +262,6 @@ step Al'tabim the All-Seeing
 step Zul'Gurub, again
   zone map 1434
   enter "Zul'Gurub" map 1434 @53.9,17.6
-
-step Inside Zul'Gurub
   complete 8042 "Strength of Mount Mugamba" only Warrior
   complete 8046 "The Heathen's Brand" only Paladin
   complete 8050 "The Eye of Zuldazar" only Priest
@@ -347,8 +354,6 @@ step Maywiki of Zuldazar
 step Zul'Gurub, again
   zone map 1434
   enter "Zul'Gurub" map 1434 @53.9,17.6
-
-step Inside Zul'Gurub
   complete 8043 "Strength of Mount Mugamba" only Warrior
   complete 8047 "The Heathen's Brand" only Paladin
   complete 8051 "The Eye of Zuldazar" only Priest
@@ -441,8 +446,6 @@ step Maywiki of Zuldazar
 step Zul'Gurub, again
   zone map 1434
   enter "Zul'Gurub" map 1434 @53.9,17.6
-
-step Inside Zul'Gurub
   complete 8044 "The Rage of Mugamba" only Warrior
   complete 8048 "The Hero's Brand" only Paladin
   complete 8052 "The All-Seeing Eye of Zuldazar" only Priest

@@ -93,10 +93,8 @@ step Woodwyrd
 
 step Maraudon
   zone map 1443
+  tip Inside: pick up Seed of Life from Zaetar's Spirit / hand in Legends of Maraudon to Celebras the Redeemed.
   enter "Maraudon" map 1443 @29.1,62.5
-
-step Inside Maraudon
-  accept 7066 "Seed of Life"
   complete 7028 "Twisted Evils"
   complete 7029 "Vyletongue Corruption"
   complete 7044 "Legends of Maraudon"
@@ -105,7 +103,6 @@ step Inside Maraudon
   complete 7068 "Shadowshard Fragments"
   complete 93404 "Rot and Regret"
   complete 96776 "An'she's Radiance"
-  turnin 7044 "Legends of Maraudon"
 
 step Olana Brighthoof
   zone map 1412
@@ -124,10 +121,6 @@ step Centaur Pariah
 step Willow
   turnin 7028 "Twisted Evils"
 
-step Keeper Remulos
-  zone map 1450
-  turnin 7066 "Seed of Life"
-
 step Uthel'nay
   zone map 1454
   turnin 7068 "Shadowshard Fragments"
@@ -136,11 +129,7 @@ step Woodwyrd
   zone map 2652
   turnin 93404 "Rot and Regret"
 
-step Maraudon, again
-  zone map 1443
-  enter "Maraudon" map 1443 @29.1,62.5
-
-step Inside Maraudon
-  accept 7046 "The Scepter of Celebras"
-  complete 7046 "The Scepter of Celebras"
-  turnin 7046 "The Scepter of Celebras"
+step Keeper Remulos
+  zone map 1450
+  when onquest 7066
+  turnin 7066 "Seed of Life"

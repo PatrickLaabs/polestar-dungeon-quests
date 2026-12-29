@@ -10,10 +10,9 @@ keywords dungeon quests, ruins of ahnqiraj
 version 1
 
 step Ruins of Ahn'Qiraj
+  tip Inside: pick up The Fall of Ossirian from Head of Ossirian the Unscarred (item).
   enter "Ruins of Ahn'Qiraj" map 1451 @28.6,92.3
 
-step Inside Ruins of Ahn'Qiraj
-  accept 8791 "The Fall of Ossirian" item 21220 -- Starts from Head of Ossirian the Unscarred
-
 step Commander Mar'alith
+  when onquest 8791
   turnin 8791 "The Fall of Ossirian"

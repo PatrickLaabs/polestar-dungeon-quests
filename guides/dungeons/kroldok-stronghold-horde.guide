@@ -148,10 +148,8 @@ step Tran'gul
   accept 94972 "Tome of Twilight" lvl 39
 
 step Krol'dok Stronghold
+  tip Inside: pick up Krol'dok Moulding from Krol'dok Moulding (item).
   enter "Krol'dok Stronghold" map 2548 @37.5,38.2
-
-step Inside Krol'dok Stronghold
-  accept 94973 "Krol'dok Moulding" item 267137 -- Starts from Krol'dok Moulding
   complete 94968 "Eye of Mugg"
   complete 94972 "Tome of Twilight"
   complete 94975 "A Token of Vengeance"
@@ -166,13 +164,14 @@ step Tran'gul
   turnin 94972 "Tome of Twilight"
 
 step Kreza Darkthorn
+  when onquest 94973
   turnin 94973 "Krol'dok Moulding"
+
+step Kreza Darkthorn
   accept 94974 "Key Ingredients" lvl 38
 
 step Krol'dok Stronghold, again
   enter "Krol'dok Stronghold" map 2548 @37.5,38.2
-
-step Inside Krol'dok Stronghold
   complete 94974 "Key Ingredients"
 
 step Kreza Darkthorn

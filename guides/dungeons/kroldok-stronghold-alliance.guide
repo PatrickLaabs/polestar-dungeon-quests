@@ -73,10 +73,8 @@ step Demar Brant
   accept 94982 "Eye of Mugg" lvl 40
 
 step Krol'dok Stronghold
+  tip Inside: pick up Krol'dok Moulding from Krol'dok Moulding (item).
   enter "Krol'dok Stronghold" map 2548 @37.5,38.2
-
-step Inside Krol'dok Stronghold
-  accept 94980 "Krol'dok Moulding" item 267138 -- Starts from Krol'dok Moulding
   complete 94982 "Eye of Mugg"
   complete 94983 "Twilight Mementos"
   complete 94984 "Tome of Twilight"
@@ -90,14 +88,15 @@ step Sergeant Riftan
   zone map 2548
   turnin 94983 "Twilight Mementos"
 
-step Alphonse Dumas
-  turnin 94980 "Krol'dok Moulding"
-
 step Demar Brant
   turnin 94982 "Eye of Mugg"
 
 step Ashe Amberhall
   turnin 94984 "Tome of Twilight"
+
+step Alphonse Dumas
+  when onquest 94980
+  turnin 94980 "Krol'dok Moulding"
 
 step Alphonse Dumas
   accept 94981 "Key Ingredients" lvl 38
@@ -107,9 +106,8 @@ step Sergeant Riftan
 
 step Krol'dok Stronghold, again
   enter "Krol'dok Stronghold" map 2548 @37.5,38.2
-
-step Inside Krol'dok Stronghold
   complete 94981 "Key Ingredients"
+  complete 94997 "Lingering Essence"
 
 step Alphonse Dumas
   turnin 94981 "Key Ingredients"
@@ -120,6 +118,7 @@ step Ashe Amberhall
 
 step Krol'dok Stronghold, again
   enter "Krol'dok Stronghold" map 2548 @37.5,38.2
+  complete 94998 "Curios of Curiosity"
 
 step Melanie Sable
   turnin 94998 "Curios of Curiosity"

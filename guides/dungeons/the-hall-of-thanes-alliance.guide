@@ -27,15 +27,11 @@ step Earthseer Farsen
 
 step The Hall of Thanes
   zone map 1455
+  tip Inside: pick up An Ancient Grudge from Ghostly Attendant / hand in An Ancient Grudge to Ghostly Attendant.
   enter "The Hall of Thanes" map 1455 @28.3,47.6
-
-step Inside The Hall of Thanes
-  accept 96395 "An Ancient Grudge"
   complete 96393 "Old Ironforge Incursion"
   complete 96394 "The Restless Dead"
-  complete 96395 "An Ancient Grudge"
   complete 96403 "Important Heirlooms"
-  turnin 96395 "An Ancient Grudge"
 
 step Thom Filch
   turnin 96403 "Important Heirlooms"

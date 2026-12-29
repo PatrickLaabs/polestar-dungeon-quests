@@ -36,17 +36,13 @@ step Jarkal Mossmeld
   accept 2202 "Uldaman Reagent Run" lvl 36
 
 step Uldaman
+  tip Inside: pick up The Platinum Discs from The Discs of Norgannon / hand in The Platinum Discs to The Discs of Norgannon.
   enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  accept 2278 "The Platinum Discs"
   complete 709 "Solution to Doom"
   complete 2202 "Uldaman Reagent Run"
-  complete 2278 "The Platinum Discs"
   complete 2283 "Necklace Recovery"
   complete 2342 "Reclaimed Treasures"
   complete 2418 "Power Stones"
-  turnin 2278 "The Platinum Discs" object 131474
 
 step Jarkal Mossmeld
   turnin 2202 "Uldaman Reagent Run"
@@ -71,55 +67,6 @@ step Dran Droffers
 
 step Uldaman, again
   zone map 1418
+  tip Inside: hand in Necklace Recovery, Take 2 to Remains of a Paladin.
   enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  turnin 2284 "Necklace Recovery, Take 2"
-  accept 2280 "The Platinum Discs"
-
-step Sage Truthseeker
-  zone map 1456
-  turnin 2280 "The Platinum Discs"
-
-step Uldaman, again
-  zone map 1418
-  enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  accept 2318 "Translating the Journal"
-
-step Jarkal Mossmeld
-  turnin 2318 "Translating the Journal"
-  accept 2338 "Translating the Journal" lvl 37
-
-step Uldaman, again
-  enter "Uldaman" map 1418 @67.8,44.4
-
-step Jarkal Mossmeld
-  turnin 2338 "Translating the Journal"
-  accept 2339 "Find the Gems and Power Source" lvl 37
-
-step Uldaman, again
-  enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  complete 2339 "Find the Gems and Power Source"
-
-step Jarkal Mossmeld
-  turnin 2339 "Find the Gems and Power Source"
-  accept 2340 "Deliver the Gems" lvl 37
-
-step Uldaman, again
-  enter "Uldaman" map 1418 @67.8,44.4
-
-step Dran Droffers
-  zone map 1454
-  turnin 2340 "Deliver the Gems"
-  accept 2341 "Necklace Recovery, Take 3" lvl 40
-
-step Uldaman, again
-  zone map 1418
-  enter "Uldaman" map 1418 @67.8,44.4
-
-step Jarkal Mossmeld
-  turnin 2341 "Necklace Recovery, Take 3"
+  complete 2284 "Necklace Recovery, Take 2"

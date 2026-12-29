@@ -23,36 +23,22 @@ step Commander Eligor Dawnbringer
   accept 9033 "Echoes of War" lvl 60
 
 step Naxxramas
+  tip Inside: pick up The Fall of Kel'Thuzad from The Phylactery of Kel'Thuzad (item); Omarion's Handbook from Omarion's Handbook (item).
   enter "Naxxramas" map 1423 @34.3,19.5
-
-step Inside Naxxramas
-  accept 9120 "The Fall of Kel'Thuzad" item 22520 -- Starts from The Phylactery of Kel'Thuzad
-  accept 9233 "Omarion's Handbook" item 22719 -- Starts from Omarion's Handbook
   complete 9033 "Echoes of War"
-
-step Craftsman Wilhelm
-  turnin 9233 "Omarion's Handbook"
 
 step Commander Eligor Dawnbringer
   turnin 9033 "Echoes of War"
 
 step Father Inigo Montoy
+  when onquest 9120
   turnin 9120 "The Fall of Kel'Thuzad"
 
-step Father Inigo Montoy
-  only Priest
-  zone map 1423
-  accept 9111 "Robe of Faith" lvl 60
-  accept 9112 "Leggings of Faith" lvl 60
-  accept 9113 "Circlet of Faith" lvl 60
-  accept 9114 "Shoulderpads of Faith" lvl 60
-  accept 9115 "Sandals of Faith" lvl 60
-  accept 9116 "Gloves of Faith" lvl 60
-  accept 9117 "Belt of Faith" lvl 60
-  accept 9118 "Bindings of Faith" lvl 60
+step Craftsman Wilhelm
+  when onquest 9233
+  turnin 9233 "Omarion's Handbook"
 
 step Craftsman Wilhelm
-  zone map 1423
   accept 9232 "The Only Song I Know..." lvl 60
   accept 9237 "Glacial Cloak" lvl 60
 
@@ -144,6 +130,18 @@ step Commander Eligor Dawnbringer
   accept 9049 "Redemption Girdle" lvl 60
   accept 9050 "Redemption Wristguards" lvl 60
 
+step Father Inigo Montoy
+  only Priest
+  zone map 1423
+  accept 9111 "Robe of Faith" lvl 60
+  accept 9112 "Leggings of Faith" lvl 60
+  accept 9113 "Circlet of Faith" lvl 60
+  accept 9114 "Shoulderpads of Faith" lvl 60
+  accept 9115 "Sandals of Faith" lvl 60
+  accept 9116 "Gloves of Faith" lvl 60
+  accept 9117 "Belt of Faith" lvl 60
+  accept 9118 "Bindings of Faith" lvl 60
+
 step Archmage Angela Dosantos
   only Mage
   zone map 1423
@@ -186,8 +184,6 @@ step Korfax, Champion of the Light
 
 step Naxxramas, again
   enter "Naxxramas" map 1423 @34.3,19.5
-
-step Inside Naxxramas
   complete 9034 "Dreadnaught Breastplate" only Warrior
   complete 9036 "Dreadnaught Legplates" only Warrior
   complete 9037 "Dreadnaught Helmet" only Warrior
@@ -423,8 +419,6 @@ step Korfax, Champion of the Light
 
 step Naxxramas, again
   enter "Naxxramas" map 1423 @34.3,19.5
-
-step Inside Naxxramas
   complete 9230 "Ramaladni's Icy Grasp"
 
 step Korfax, Champion of the Light

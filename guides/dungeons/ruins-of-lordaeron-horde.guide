@@ -82,11 +82,8 @@ step Theodore Griffs
 
 step Ruins of Lordaeron
   zone map 1420
+  tip Inside: pick up Crest of Lordaeron from Crest of Lordaeron (item); Unending Torment from Abominable Head (item).
   enter "Ruins of Lordaeron" map 1420 @63.2,67.5
-
-step Inside Ruins of Lordaeron
-  accept 95204 "Crest of Lordaeron" item 275521 -- Starts from Crest of Lordaeron
-  accept 97288 "Unending Torment" item 280438 -- Starts from Abominable Head
   complete 92401 "A Frightened Request"
   complete 92421 "Light's Justice"
   complete 92422 "The Wrath of Rath'mael"
@@ -103,14 +100,16 @@ step Theodore Griffs
   zone map 1458
   turnin 95216 "The New Plague"
 
-step Master Apothecary Faranell
-  turnin 97288 "Unending Torment"
-
 step Morbin Lightbane
   turnin 92421 "Light's Justice"
 
 step Oran Snakewrithe
+  when onquest 95204
   turnin 95204 "Crest of Lordaeron"
+
+step Master Apothecary Faranell
+  when onquest 97288
+  turnin 97288 "Unending Torment"
 
 step Master Apothecary Faranell
   accept 97289 "Unending Torment" lvl 15
@@ -118,6 +117,7 @@ step Master Apothecary Faranell
 step Ruins of Lordaeron, again
   zone map 1420
   enter "Ruins of Lordaeron" map 1420 @63.2,67.5
+  complete 97289 "Unending Torment"
 
 step Unfinished Abomination
   zone map 1458
@@ -132,8 +132,6 @@ step Master Apothecary Faranell
 step Ruins of Lordaeron, again
   zone map 1420
   enter "Ruins of Lordaeron" map 1420 @63.2,67.5
-
-step Inside Ruins of Lordaeron
   complete 97291 "Unending Torment"
 
 step Master Apothecary Faranell
@@ -144,8 +142,6 @@ step Master Apothecary Faranell
 step Ruins of Lordaeron, again
   zone map 1420
   enter "Ruins of Lordaeron" map 1420 @63.2,67.5
-
-step Inside Ruins of Lordaeron
   complete 97292 "Unending Torment"
 
 step Master Apothecary Faranell

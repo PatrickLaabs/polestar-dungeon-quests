@@ -7,7 +7,7 @@ levels 60-60
 coords live
 zone map 1423
 keywords dungeon quests, stratholme
-version 2
+version 1
 
 step Eva Sarkhoff
   zone map 1422
@@ -46,15 +46,13 @@ step Leonid Barthalomew the Revered
 step Mokvar
   only Druid
   zone map 1454
-  tip Leads to Dead Man's Plea, The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
+  tip Leads to Dead Man's Plea.
   accept 84155 "An Earnest Proposition" lvl 58
 
 step Scholomance
   zone map 1422
   tip Doctor Theolen Krastinov, the Butcher is done in Scholomance.
   enter "Scholomance" map 1422 @69.7,73.2
-
-step Inside Scholomance
   complete 5382 "Doctor Theolen Krastinov, the Butcher"
 
 step Demon Dogs
@@ -106,7 +104,7 @@ step Mokvar
 
 step Mokvar
   zone map 1454
-  tip Leads to Dead Man's Plea, The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
+  tip Leads to Dead Man's Plea.
   accept 8923 "A Supernatural Device" lvl 58
 
 step Eva Sarkhoff
@@ -131,8 +129,6 @@ step Scholomance
   zone map 1422
   tip Krastinov's Bag of Horrors is done in Scholomance.
   enter "Scholomance" map 1422 @69.7,73.2
-
-step Inside Scholomance
   complete 5515 "Krastinov's Bag of Horrors"
 
 step Redemption
@@ -159,7 +155,7 @@ step Nathanos Blightcaller
 
 step Mux Manascrambler
   zone map 1446
-  tip Leads to Dead Man's Plea, The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
+  tip Leads to Dead Man's Plea.
   turnin 8923 "A Supernatural Device"
   accept 8921 "The Ectoplasmic Distiller" lvl 58
 
@@ -180,8 +176,6 @@ step Scholomance
   zone map 1422
   tip Kirtonos the Herald is done in Scholomance.
   enter "Scholomance" map 1422 @69.7,73.2
-
-step Inside Scholomance
   complete 5384 "Kirtonos the Herald"
 
 step Of Forgotten Memories
@@ -202,7 +196,7 @@ step Tirion Fordring
 
 step Mux Manascrambler
   zone map 1446
-  tip Leads to Dead Man's Plea, The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
+  tip Leads to Dead Man's Plea.
   turnin 8921 "The Ectoplasmic Distiller"
   accept 8924 "Hunting for Ectoplasm" lvl 58
 
@@ -238,7 +232,7 @@ step Tirion Fordring
 
 step Mux Manascrambler
   zone map 1446
-  tip Leads to Dead Man's Plea, The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
+  tip Leads to Dead Man's Plea.
   turnin 8924 "Hunting for Ectoplasm"
   accept 8925 "A Portable Power Source" lvl 58
 
@@ -266,7 +260,7 @@ step Leonid Barthalomew the Revered
 
 step Mux Manascrambler
   zone map 1446
-  tip Leads to Dead Man's Plea, The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
+  tip Leads to Dead Man's Plea.
   turnin 8925 "A Portable Power Source"
   accept 8928 "A Shifty Merchant" lvl 58
 
@@ -283,7 +277,7 @@ step A Shifty Merchant
 
 step Mux Manascrambler
   zone map 1446
-  tip Leads to Dead Man's Plea, The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
+  tip Leads to Dead Man's Plea.
   turnin 8928 "A Shifty Merchant"
   accept 8978 "Return to Mokvar" lvl 58
 
@@ -294,7 +288,7 @@ step Mokvar
 step Mokvar
   only Druid
   zone map 1454
-  tip Leads to Dead Man's Plea, The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
+  tip Leads to Dead Man's Plea.
   accept 84171 "Just Compensation" lvl 58
 
 step Just Compensation
@@ -308,7 +302,7 @@ step Mokvar
 
 step Mokvar
   zone map 1454
-  tip Leads to Dead Man's Plea, The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
+  tip Leads to Dead Man's Plea.
   accept 8930 "In Search of Anthion" lvl 58
 
 step Anthion Harmon
@@ -317,22 +311,17 @@ step Anthion Harmon
   accept 8945 "Dead Man's Plea" lvl 58
 
 step Stratholme
+  tip Inside: pick up The Medallion of Faith from Aurius / hand in The Medallion of Faith to Aurius; Menethil's Gift to Menethil's Gift; Dead Man's Plea to Ysida Harmon.
   enter "Stratholme" map 1423 @26.6,10.6
-
-step Inside Stratholme
-  turnin 5463 "Menethil's Gift" object 176631
-  accept 5122 "The Medallion of Faith"
-  complete 5122 "The Medallion of Faith"
   complete 5212 "The Flesh Does Not Lie"
   complete 5214 "The Great Ezra Grimm"
   complete 5243 "Houses of the Holy"
   complete 5251 "The Archivist"
   complete 5282 "The Restless Souls"
+  complete 5463 "Menethil's Gift"
   complete 5848 "Of Love and Family"
   complete 6163 "Ramstein"
   complete 8945 "Dead Man's Plea"
-  turnin 5122 "The Medallion of Faith"
-  turnin 8945 "Dead Man's Plea"
 
 step Tirion Fordring
   turnin 5848 "Of Love and Family"
@@ -358,190 +347,24 @@ step Leonid Barthalomew the Revered
 step Betina Bigglezink
   accept 5213 "The Active Agent" lvl 55
 
-step Ysida Harmon
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 8946 "Proof of Life" lvl 58
-
-step Anthion Harmon
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8946 "Proof of Life"
-  accept 8947 "Anthion's Strange Request" lvl 58
-
-step Anthion's Strange Request
-  complete 8947 "Anthion's Strange Request"
-
-step Anthion Harmon
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8947 "Anthion's Strange Request"
-  accept 8948 "Anthion's Old Friend" lvl 58
-
-step Falrin Treeshaper
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8948 "Anthion's Old Friend"
-  accept 8949 "Falrin's Vendetta" lvl 58
-
-step Falrin's Vendetta
-  zone map 1444
-  complete 8949 "Falrin's Vendetta" map 1444 @59.4,43.4
-
-step Falrin Treeshaper
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8949 "Falrin's Vendetta"
-  accept 8950 "The Instigator's Enchantment" lvl 58
-
-step Dire Maul
-  tip The Instigator's Enchantment is done in Dire Maul.
-  enter "Dire Maul" map 1444 @59.2,45.1
-
-step Inside Dire Maul
-  complete 8950 "The Instigator's Enchantment"
-
-step Falrin Treeshaper
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8950 "The Instigator's Enchantment"
-  accept 9015 "The Challenge" lvl 58
-
-step Blackrock Depths
-  zone map 1427
-  tip The Challenge is done in Blackrock Depths.
-  enter "Blackrock Depths" map 1427 @26.8,72.6
-
-step Inside Blackrock Depths
-  complete 9015 "The Challenge"
-
-step Anthion Harmon
-  zone map 1423
-  turnin 9015 "The Challenge"
-
-step Anthion Harmon
-  only Druid
-  zone map 1423
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 84187 "Anthion's Parting Words" lvl 58
-
-step Anthion Harmon
-  only Warlock
-  zone map 1423
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 84193 "Anthion's Parting Words" lvl 58
-
-step Anthion's Parting Words
-  only Druid
-  complete 84187 "Anthion's Parting Words"
-
-step Anthion's Parting Words
-  only Warlock
-  complete 84193 "Anthion's Parting Words"
-
-step Mokvar
-  only Druid
-  zone map 1454
-  turnin 84187 "Anthion's Parting Words"
-
-step Mokvar
-  only Warlock
-  zone map 1454
-  turnin 84193 "Anthion's Parting Words"
-
-step Mokvar
-  zone map 1454
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 8960 "Bodley's Unfortunate Fate" lvl 58
-
-step Bodley
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8960 "Bodley's Unfortunate Fate"
-  accept 8961 "Three Kings of Flame" lvl 58
-
-step Three Kings of Flame
-  zone map 1428
-  complete 8961 "Three Kings of Flame" map 1428 @73.1,67.6
-
-step Bodley
-  turnin 8961 "Three Kings of Flame"
-
-step Bodley
-  only Warrior,Mage
-  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 8962 "Components of Importance" lvl 58
-
-step Components of Importance
-  only Warrior,Mage
-  zone map 1451
-  complete 8962 "Components of Importance" map 1451 @62.2,80.1
-
-step Bodley
-  only Warrior,Mage
-  turnin 8962 "Components of Importance"
-
-step Bodley
-  only Hunter,Rogue
-  accept 8968 "The Left Piece of Lord Valthalak's Amulet" lvl 58
-
 step Stratholme, again
-  zone map 1423
+  tip Inside: pick up The Truth Comes Crashing Down from Head of Balnazzar (item).
   enter "Stratholme" map 1423 @26.6,10.6
-
-step Inside Stratholme
-  accept 5125 "Aurius' Reckoning"
-  accept 5262 "The Truth Comes Crashing Down" item 13250 -- Starts from Head of Balnazzar
   complete 5213 "The Active Agent"
-  complete 8968 "The Left Piece of Lord Valthalak's Amulet" only Hunter,Rogue
-  turnin 5125 "Aurius' Reckoning"
-
-step Duke Nicholas Zverenhoff
-  turnin 5262 "The Truth Comes Crashing Down"
 
 step Betina Bigglezink
   turnin 5213 "The Active Agent"
 
-step Bodley
-  only Hunter,Rogue
-  turnin 8968 "The Left Piece of Lord Valthalak's Amulet"
+step Duke Nicholas Zverenhoff
+  when onquest 5262
+  turnin 5262 "The Truth Comes Crashing Down"
 
 step Duke Nicholas Zverenhoff
   accept 5263 "Above and Beyond" lvl 55
 
-step Bodley
-  tip Leads to The Right Piece of Lord Valthalak's Amulet.
-  accept 8970 "I See Alcaz Island In Your Future..." lvl 58
-
-step I See Alcaz Island In Your Future...
-  zone map 1445
-  complete 8970 "I See Alcaz Island In Your Future..." map 1445 @76,18.4
-
-step Bodley
-  turnin 8970 "I See Alcaz Island In Your Future..."
-
-step Bodley
-  only Warrior,Rogue
-  tip Leads to The Right Piece of Lord Valthalak's Amulet.
-  accept 8985 "More Components of Importance" lvl 58
-
-step More Components of Importance
-  only Warrior,Rogue
-  zone map 1452
-  complete 8985 "More Components of Importance" map 1452 @66.6,57.3
-
-step Bodley
-  only Warrior,Rogue
-  turnin 8985 "More Components of Importance"
-
-step Bodley
-  only Priest,Mage
-  accept 8991 "The Right Piece of Lord Valthalak's Amulet" lvl 58
-
 step Stratholme, again
-  zone map 1423
   enter "Stratholme" map 1423 @26.6,10.6
-
-step Inside Stratholme
   complete 5263 "Above and Beyond"
-  complete 8991 "The Right Piece of Lord Valthalak's Amulet" only Priest,Mage
 
 step Duke Nicholas Zverenhoff
   turnin 5263 "Above and Beyond"
-
-step Bodley
-  only Priest,Mage
-  turnin 8991 "The Right Piece of Lord Valthalak's Amulet"

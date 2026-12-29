@@ -63,14 +63,13 @@ step Sergeant Danneth
 step City of Dalaran
   zone map 1416
   enter "City of Dalaran" map 1416 @8.5,59.2
-
-step Inside City of Dalaran
   complete 92456 "A Green Sample"
   complete 92457 "Starving Arcane"
   complete 92458 "Heart of Disruption"
   complete 92489 "Power Overwhelming"
   complete 96603 "Unstable Magic"
   complete 96609 "A Taste of Home"
+  complete 96812 "Thicker Than Water"
 
 step Archmage Celindra
   turnin 96603 "Unstable Magic"

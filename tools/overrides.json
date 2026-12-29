@@ -1,4 +1,11 @@
 {
 	"_comment": "Corrections where Polestar's data disagrees with QuestieDB (found by the pack's lint). Keys are quest ids; values replace fields of the extracted quest.",
-	"1198": {"fa": "A", "_why": "In Search of Thaelrid: Polestar: not available to Horde races"}
+	"1198": {
+		"fa": "A",
+		"_why": "In Search of Thaelrid: Polestar: not available to Horde races"
+	},
+	"1149": {
+		"hasobj": true,
+		"_why": "Test of Faith: Polestar knows its objective (event 246), QuestieDB lists none"
+	}
 }

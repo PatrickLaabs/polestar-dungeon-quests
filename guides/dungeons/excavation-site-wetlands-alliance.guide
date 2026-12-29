@@ -63,16 +63,13 @@ step Rethiel the Greenwarden
   accept 95646 "Horrors in the Highland" lvl 24
 
 step Excavation Site: Wetlands
+  tip Inside: pick up Lost Relic Carry from Titan Relic (item) / hand in Lost in the Thicket Things to Ardin Grassman; Songblade Search to Daewyn Songblade.
   enter "Excavation Site: Wetlands" map 1437 @50.7,61.1
-
-step Inside Excavation Site: Wetlands
-  turnin 95772 "Songblade Search"
-  accept 95810 "Lost Relic Carry" item 270865 -- Starts from Titan Relic
   complete 95646 "Horrors in the Highland"
   complete 95647 "Lost in the Thicket Things"
-  complete 95810 "Lost Relic Carry"
+  complete 95737 "Seeking Caitlin"
+  complete 95772 "Songblade Search"
   complete 98815 "Highland Hides"
-  turnin 95647 "Lost in the Thicket Things"
 
 step James Halloran
   turnin 98815 "Highland Hides"
@@ -80,30 +77,19 @@ step James Halloran
 step Caitlin Grassman
   turnin 95737 "Seeking Caitlin"
 
-step Prospector Whelgar
-  turnin 95810 "Lost Relic Carry"
-
 step Rethiel the Greenwarden
   turnin 95646 "Horrors in the Highland"
+
+step Prospector Whelgar
+  when onquest 95810
+  turnin 95810 "Lost Relic Carry"
 
 step Prospector Whelgar
   accept 98824 "Prehistoric Prism" lvl 24
 
 step Excavation Site: Wetlands, again
   enter "Excavation Site: Wetlands" map 1437 @50.7,61.1
-
-step Inside Excavation Site: Wetlands
-  accept 95795 "Fallen in the Fen"
-  accept 95809 "Heartwoven"
   complete 98824 "Prehistoric Prism"
-
-step Dorin Songblade
-  zone map 1433
-  turnin 95795 "Fallen in the Fen"
-
-step Caitlin Grassman
-  zone map 1437
-  turnin 95809 "Heartwoven"
 
 step High Explorer Magellas
   zone map 1455

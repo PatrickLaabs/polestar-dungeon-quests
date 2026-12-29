@@ -56,15 +56,11 @@ step Image of Archmage Modera
 
 step City of Dalaran
   zone map 1416
+  tip Inside: pick up Opportunistic Education from Rexxie Copperclutch / hand in Opportunistic Education to Rexxie Copperclutch.
   enter "City of Dalaran" map 1416 @8.5,59.2
-
-step Inside City of Dalaran
-  accept 96987 "Opportunistic Education"
   complete 96984 "Heart of Disruption"
   complete 96986 "The Grave Knight"
-  complete 96987 "Opportunistic Education"
   complete 96988 "Source of Power"
-  turnin 96987 "Opportunistic Education"
 
 step Magus Wordeen Voidglare
   zone map 1424

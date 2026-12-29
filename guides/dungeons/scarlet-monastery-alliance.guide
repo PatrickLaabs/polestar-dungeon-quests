@@ -39,8 +39,6 @@ step Raleigh the Devout
 step Scarlet Monastery
   zone map 1420
   enter "Scarlet Monastery" map 1420 @82.6,33.8
-
-step Inside Scarlet Monastery
   complete 1050 "Mythology of the Titans"
   complete 1053 "In the Name of the Light"
   complete 96800 "Past Due"

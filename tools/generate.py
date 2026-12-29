@@ -125,6 +125,14 @@ def inside(ent, aid):
     return bool(p and p.get('dg') == aid)
 
 
+def handed_in_inside(q):
+    f = finish_of(q)
+    if not f or f[0] == 'item':
+        return False
+    p = place_of(*f)
+    return bool(p and p.get('dg'))
+
+
 def objective_spot(q, near):
     """Nearest objective cluster outside any instance: (map, x, y) or None."""
     for o in q['obj']:
@@ -183,6 +191,10 @@ def build(aid, side):
         if any(x in chosen for x in q['ex']):
             return False
         needs = []
+        for p in q['pre'] + q['pre1']:
+            if p in Q and (Q[p].get('bc') is None) and handed_in_inside(Q[p]) and eligible(Q[p], side):
+                if p in q['pre'] or all(handed_in_inside(Q[x]) for x in q['pre1'] if x in Q and eligible(Q[x], side)):
+                    return False
         for p in [p for p in q['pre'] if not (Q.get(p) or {}).get('bc')]:
             if take(p, depth + 1):
                 needs.append(p)
@@ -261,7 +273,7 @@ def build(aid, side):
         last = steps[-1] if steps else None
         # same person right after: one step (hand in, then pick up the next quest)
         if last and last[0] == title and last[1] == c and not title.startswith('Inside') and last[3] == where and \
-                not any(b.startswith('enter ') for b in body + last[2]):
+                not any(b.startswith(('enter ', 'when ')) for b in body + last[2]):
             last[2] += [b for b in body if not (b.startswith('tip ') and any(x.startswith('tip ') for x in last[2]))]
             return
         steps.append([title, c, list(body), where])
@@ -276,7 +288,8 @@ def build(aid, side):
             if where and (where != zone or c):
                 w('  zone map %d' % where)
                 zone = where if not c else None
-            body = [b for b in body if b.startswith('tip ')] + [b for b in body if not b.startswith('tip ')]
+            body = [b for b in body if b.startswith('when ')] + [b for b in body if b.startswith('tip ')] + \
+                [b for b in body if not b.startswith(('tip ', 'when '))]
             for b in body:
                 w('  ' + b)
             w('')
@@ -352,10 +365,11 @@ def build(aid, side):
                 elif q['dg'] and q.get('hasobj'):
                     other = D.get(q['dg'])
                     oe = entrance(q['dg'])
+                    body = ['tip %s is done in %s.' % (q['en'], other['en'] if other else 'a dungeon')]
                     if other and oe:
-                        step(other['en'], ['tip %s is done in %s.' % (q['en'], other['en']),
-                                           'enter "%s" map %d @%s,%s' % (other['en'], oe[0], fmt(oe[1]), fmt(oe[2]))], c)
-                    step('Inside %s' % (other['en'] if other else 'the dungeon'), ['complete %d%s' % (i, title(i))], c)
+                        body.append('enter "%s" map %d @%s,%s' % (other['en'], oe[0], fmt(oe[1]), fmt(oe[2])))
+                    body.append('complete %d%s' % (i, title(i)))
+                    step(other['en'] if other else q['en'], body, c)
                 elif q.get('hasobj'):
                     step(q['en'], ['complete %d%s' % (i, title(i))], c)
 
@@ -373,47 +387,50 @@ def build(aid, side):
         if not run_qs and not later_inside:
             continue
 
-        # 4. the run
+        # 4. the run. Polestar's data has no places inside instances: what is picked
+        # up or handed in inside goes in the tip; quests picked up inside are handed in
+        # outside behind `when onquest`.
         runs += 1
-        if ent:
-            step(name if runs == 1 else '%s, again' % name,
-                 ['enter "%s" map %d @%s,%s' % (name, ent[0], fmt(ent[1]), fmt(ent[2]))])
-        body = []
-        # hand-ins that need nothing (breadcrumbs, deliveries) first: they can gate what is offered inside
-        done_inside = []
-        for i in run_qs:
-            f = finish_of(Q[i])
-            if inside(f, aid) and not Q[i].get('hasobj') and i not in later_inside:
-                c = cond(Q[i], side)
-                body.append('turnin %d%s%s%s' % (i, title(i), goal_mod(f, 'turnin'), (' only ' + ','.join(c)) if c else ''))
-                done_inside.append(i)
+        picks, gives = [], []
         for i in later_inside:
             s = start_of(Q[i])
-            if s and s[0] == 'item':
-                body.append('accept %d%s item %d -- Starts from %s' % (i, title(i), s[1], ename(s)))
-            else:
-                body.append('accept %d%s' % (i, title(i)))
+            src = ('%s (item)' % ename(s)) if s and s[0] == 'item' else ename(s)
+            picks.append('%s from %s' % (Q[i]['en'], src))
+        for i in sorted(set(run_qs) | set(later_inside)):
+            f = finish_of(Q[i])
+            if inside(f, aid):
+                gives.append('%s to %s' % (Q[i]['en'], ename(f)))
+        parts = []
+        if picks:
+            parts.append('pick up ' + '; '.join(picks))
+        if gives:
+            parts.append('hand in ' + '; '.join(gives))
+        body = []
+        if parts:
+            body.append('tip Inside: %s.' % ' / '.join(parts))
+        if ent:
+            body.append('enter "%s" map %d @%s,%s' % (name, ent[0], fmt(ent[1]), fmt(ent[2])))
         for i in run_qs:
-            if not Q[i].get('hasobj'):
-                continue
+            if i in later_inside:
+                continue  # never accepted by a goal of the guide
             c = cond(Q[i], side)
             body.append('complete %d%s%s' % (i, title(i), (' only ' + ','.join(c)) if c else ''))
-        for i in run_qs:
-            f = finish_of(Q[i])
-            if inside(f, aid) and i not in done_inside:
-                c = cond(Q[i], side)
-                body.append('turnin %d%s%s%s' % (i, title(i), goal_mod(f, 'turnin'), (' only ' + ','.join(c)) if c else ''))
-        step('Inside %s' % name, body)
+        step(name if runs == 1 else '%s, again' % name, body)
 
         # 5. hand in the run's quests
         groups = {}
         for i in run_qs:
             f = finish_of(Q[i])
-            if inside(f, aid):
+            if inside(f, aid) or i in later_inside:
                 continue
             groups.setdefault((f, cond(Q[i], side)), []).append(i)
         for (f, c), ids in sorted(groups.items(), key=lambda kv: sort_key(kv[0][0])):
             step(ename(f), ['turnin %d%s%s' % (i, title(i), goal_mod(f, 'turnin')) for i in ids], c, map_of(f))
+        for i in later_inside:
+            f = finish_of(Q[i])
+            if f and not inside(f, aid):
+                step(ename(f), ['when onquest %d' % i, 'turnin %d%s%s' % (i, title(i), goal_mod(f, 'turnin'))],
+                     cond(Q[i], side), map_of(f))
 
     render()
     text = '\n'.join(lines).rstrip() + '\n'

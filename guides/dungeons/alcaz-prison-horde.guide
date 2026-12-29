@@ -7,14 +7,14 @@ levels 53-53
 coords live
 zone map 1445
 keywords dungeon quests, alcaz prison
-version 2
+version 1
 
 step Nazeer Bloodpike
-  tip Leads to No Orc Left Behind, The Honor of the Kor'kron, Thrall Needs to Know and 3 more.
+  tip Leads to No Orc Left Behind, A Little Payback, Blood Red Bandanas.
   accept 95284 "The Elite of the Elite" lvl 48
 
 step Sergeant Ulka
-  tip Leads to No Orc Left Behind, The Honor of the Kor'kron, Thrall Needs to Know and 3 more.
+  tip Leads to No Orc Left Behind, A Little Payback, Blood Red Bandanas.
   turnin 95284 "The Elite of the Elite"
   accept 95285 "Right Place, Wrong Time" lvl 48
 
@@ -28,16 +28,11 @@ step Sergeant Ulka
   accept 96334 "Blood Red Bandanas" lvl 48
 
 step Alcaz Prison
+  tip Inside: pick up The Man in the Iron Chains from Mason Connery / hand in No Orc Left Behind to Commander Folkar; The Man in the Iron Chains to Mason Connery.
   enter "Alcaz Prison" map 1445 @75.4,13.9
-
-step Inside Alcaz Prison
-  accept 96335 "The Man in the Iron Chains"
   complete 95309 "No Orc Left Behind"
   complete 96332 "A Little Payback"
   complete 96334 "Blood Red Bandanas"
-  complete 96335 "The Man in the Iron Chains"
-  turnin 95309 "No Orc Left Behind"
-  turnin 96335 "The Man in the Iron Chains"
 
 step Sergeant Ulka
   turnin 96332 "A Little Payback"
@@ -45,46 +40,3 @@ step Sergeant Ulka
 step Eitrigg
   zone map 1454
   turnin 96334 "Blood Red Bandanas"
-
-step Alcaz Prison, again
-  zone map 1445
-  enter "Alcaz Prison" map 1445 @75.4,13.9
-
-step Inside Alcaz Prison
-  accept 96337 "More Valuable Than Gold"
-  accept 95454 "The Honor of the Kor'kron"
-  complete 95454 "The Honor of the Kor'kron"
-  complete 96337 "More Valuable Than Gold"
-  turnin 95454 "The Honor of the Kor'kron" object 630604
-
-step Connery's Trunk
-  zone map 1436
-  turnin 96337 "More Valuable Than Gold" object 611086
-
-step Nazgrel
-  zone map 1454
-  accept 96376 "State Secrets" lvl 48
-
-step Alcaz Prison, again
-  zone map 1445
-  enter "Alcaz Prison" map 1445 @75.4,13.9
-
-step Inside Alcaz Prison
-  accept 96369 "Bad News for Folkar"
-  complete 96376 "State Secrets"
-  turnin 96369 "Bad News for Folkar"
-
-step Nazgrel
-  zone map 1454
-  turnin 96376 "State Secrets"
-
-step Alcaz Prison, again
-  zone map 1445
-  enter "Alcaz Prison" map 1445 @75.4,13.9
-
-step Inside Alcaz Prison
-  accept 95483 "Thrall Needs to Know"
-
-step Thrall
-  zone map 1454
-  turnin 95483 "Thrall Needs to Know"

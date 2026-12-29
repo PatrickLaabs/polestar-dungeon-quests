@@ -68,21 +68,15 @@ step Prospector Ironband
 
 step Uldaman
   zone map 1418
+  tip Inside: pick up The Shattered Necklace from Shattered Necklace (item); The Hidden Chamber from Baelog; The Platinum Discs from The Discs of Norgannon / hand in The Platinum Discs to The Discs of Norgannon; The Lost Dwarves to Baelog.
   enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  turnin 2398 "The Lost Dwarves"
-  accept 2198 "The Shattered Necklace" item 7666 -- Starts from Shattered Necklace
-  accept 2240 "The Hidden Chamber"
-  accept 2278 "The Platinum Discs"
   complete 17 "Uldaman Reagent Run"
   complete 704 "Agmond's Fate"
   complete 709 "Solution to Doom"
+  complete 721 "A Sign of Hope"
   complete 1360 "Reclaimed Treasures"
-  complete 2240 "The Hidden Chamber"
-  complete 2278 "The Platinum Discs"
+  complete 2398 "The Lost Dwarves"
   complete 2418 "Power Stones"
-  turnin 2278 "The Platinum Discs" object 131474
 
 step Hammertoe Grez
   turnin 721 "A Sign of Hope"
@@ -100,14 +94,16 @@ step Ghak Healtouch
 step Prospector Ironband
   turnin 704 "Agmond's Fate"
 
-step Talvash del Kissel
-  zone map 1455
-  turnin 2198 "The Shattered Necklace"
-
 step Krom Stoutarm
+  zone map 1455
   turnin 1360 "Reclaimed Treasures"
 
+step Talvash del Kissel
+  when onquest 2198
+  turnin 2198 "The Shattered Necklace"
+
 step Prospector Stormpike
+  when onquest 2240
   turnin 2240 "The Hidden Chamber"
 
 step Talvash del Kissel
@@ -119,9 +115,6 @@ step Hammertoe Grez
 
 step Uldaman, again
   enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  accept 2279 "The Platinum Discs"
   complete 722 "Amulet of Secrets"
   complete 2199 "Lore for a Price"
 
@@ -131,11 +124,6 @@ step Hammertoe Grez
 step Talvash del Kissel
   zone map 1455
   turnin 2199 "Lore for a Price"
-
-step High Explorer Magellas
-  turnin 2279 "The Platinum Discs"
-
-step Talvash del Kissel
   accept 2200 "Back to Uldaman" lvl 37
 
 step Hammertoe Grez
@@ -175,41 +163,11 @@ step Advisor Belgrum
 
 step Uldaman, again
   zone map 1418
+  tip Inside: hand in Back to Uldaman to Remains of a Paladin.
   enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  turnin 2200 "Back to Uldaman"
   complete 1139 "The Lost Tablets of Will"
+  complete 2200 "Back to Uldaman"
 
 step Advisor Belgrum
   zone map 1455
   turnin 1139 "The Lost Tablets of Will"
-
-step Uldaman, again
-  zone map 1418
-  enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  accept 2201 "Find the Gems"
-  complete 2201 "Find the Gems"
-  turnin 2201 "Find the Gems" object 112877
-
-step Uldaman, again
-  enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  accept 2204 "Restoring the Necklace"
-  complete 2204 "Restoring the Necklace"
-
-step Talvash del Kissel
-  zone map 1455
-  turnin 2204 "Restoring the Necklace"
-  accept 2361 "Restoring the Necklace" lvl 37
-
-step Uldaman, again
-  zone map 1418
-  enter "Uldaman" map 1418 @67.8,44.4
-
-step Talvash del Kissel
-  zone map 1455
-  turnin 2361 "Restoring the Necklace"

@@ -31,9 +31,10 @@ step Razorfen Kraul
   zone map 1413
   tip Going, Going, Guano! is done in Razorfen Kraul.
   enter "Razorfen Kraul" map 1413 @42.9,90.2
-
-step Inside Razorfen Kraul
   complete 1109 "Going, Going, Guano!"
+
+step Test of Faith
+  complete 1149 "Test of Faith"
 
 step Dorn Plainstalker
   zone map 1441
@@ -96,19 +97,12 @@ step Parqual Fintallas
 
 step Scarlet Monastery
   zone map 1420
+  tip Inside: pick up Vorrel's Revenge from Vorrel Sengutz.
   enter "Scarlet Monastery" map 1420 @82.6,33.8
-
-step Inside Scarlet Monastery
-  accept 1051 "Vorrel's Revenge"
   complete 1048 "Into The Scarlet Monastery"
   complete 1049 "Compendium of the Fallen" only Orc,Skyborne,Tauren,Troll
-  complete 1051 "Vorrel's Revenge"
   complete 1113 "Hearts of Zeal"
   complete 1160 "Test of Lore"
-
-step Monika Sengutz
-  zone map 1424
-  turnin 1051 "Vorrel's Revenge"
 
 step Sage Truthseeker
   only Orc,Skyborne,Tauren,Troll
@@ -124,3 +118,8 @@ step Varimathras
 
 step Parqual Fintallas
   turnin 1160 "Test of Lore"
+
+step Monika Sengutz
+  zone map 1424
+  when onquest 1051
+  turnin 1051 "Vorrel's Revenge"

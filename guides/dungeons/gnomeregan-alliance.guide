@@ -7,7 +7,7 @@ levels 27-35
 coords live
 zone map 1426
 keywords dungeon quests, gnomeregan
-version 2
+version 1
 
 step Ozzie Togglevolt
   accept 2926 "Gnogaine" lvl 20
@@ -45,30 +45,22 @@ step Mathiel
 
 step Gnomeregan
   zone map 1426
+  tip Inside: pick up A Fine Mess from Kernobee; Grime-Encrusted Ring from Grime-Encrusted Ring (item); The Sparklematic 5200! from The Sparklematic 5200 / hand in Grime-Encrusted Ring to The Sparklematic 5200; The Sparklematic 5200! to The Sparklematic 5200.
   enter "Gnomeregan" map 1426 @22,38.7
-
-step Inside Gnomeregan
-  accept 2904 "A Fine Mess"
-  accept 2945 "Grime-Encrusted Ring" item 9326 -- Starts from Grime-Encrusted Ring
-  accept 2951 "The Sparklematic 5200!"
-  complete 2904 "A Fine Mess"
   complete 2922 "Save Techbot's Brain!"
+  complete 2923 "Tinkmaster Overspark"
   complete 2924 "Essential Artificials"
+  complete 2925 "Klockmort's Essentials"
   complete 2926 "Gnogaine"
+  complete 2927 "The Day After"
   complete 2928 "Gyrodrillmatic Excavationators"
   complete 2929 "The Grand Betrayal"
   complete 2930 "Data Rescue"
-  complete 2951 "The Sparklematic 5200!"
-  turnin 2945 "Grime-Encrusted Ring" object 142487
-  turnin 2951 "The Sparklematic 5200!" object 142487
+  complete 2931 "Castpipe's Task"
 
 step Ozzie Togglevolt
   turnin 2926 "Gnogaine"
   turnin 2927 "The Day After"
-
-step Scooty
-  zone map 1434
-  turnin 2904 "A Fine Mess"
 
 step Shoni the Shilent
   zone map 1453
@@ -90,22 +82,18 @@ step Master Mechanic Castpipe
   turnin 2930 "Data Rescue"
   turnin 2931 "Castpipe's Task"
 
+step Scooty
+  zone map 1434
+  when onquest 2904
+  turnin 2904 "A Fine Mess"
+
 step Ozzie Togglevolt
   zone map 1426
   accept 2962 "The Only Cure is More Green Glow" lvl 20
 
 step Gnomeregan, again
   enter "Gnomeregan" map 1426 @22,38.7
-
-step Inside Gnomeregan
-  accept 2947 "Return of the Ring"
-  accept 2952 "The Sparklematic 5200!"
   complete 2962 "The Only Cure is More Green Glow"
-  turnin 2952 "The Sparklematic 5200!" object 142487
 
 step Ozzie Togglevolt
   turnin 2962 "The Only Cure is More Green Glow"
-
-step Talvash del Kissel
-  zone map 1455
-  turnin 2947 "Return of the Ring"

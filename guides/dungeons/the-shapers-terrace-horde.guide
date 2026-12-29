@@ -23,8 +23,6 @@ step Master Apothecary Faranell
 step The Shaper's Terrace
   zone map 1449
   enter "The Shaper's Terrace" map 1449 @48.2,5.5
-
-step Inside The Shaper's Terrace
   complete 95926 "The Dark Crystal"
   complete 95928 "Crystalline Elements"
   complete 97049 "Essence of Seeping Slimes"

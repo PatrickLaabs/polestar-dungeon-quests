@@ -7,7 +7,7 @@ levels 36-45
 coords live
 zone map 1413
 keywords dungeon quests, razorfen downs
-version 2
+version 1
 
 step Sutara Plainstalker
   zone map 1412
@@ -94,16 +94,12 @@ step Kog'thug the Brave
 
 step Razorfen Downs
   zone map 1413
+  tip Inside: pick up Scourge of the Downs from Belnistrasz; An Unholy Alliance from Small Scroll (item) / hand in Scourge of the Downs to Belnistrasz.
   enter "Razorfen Downs" map 1413 @49,93.9
-
-step Inside Razorfen Downs
-  accept 3523 "Scourge of the Downs"
-  accept 6522 "An Unholy Alliance" item 17008 -- Starts from Small Scroll
   complete 3341 "Bring the End"
   complete 6626 "A Host of Evil"
   complete 93604 "Agamaggan's Blood"
   complete 97196 "The Coldbringer's Eye"
-  turnin 3523 "Scourge of the Downs"
 
 step Sutara Plainstalker
   zone map 1412
@@ -113,11 +109,8 @@ step Myriam Moonsinger
   zone map 1413
   turnin 6626 "A Host of Evil"
 
-step Varimathras
-  zone map 1458
-  turnin 6522 "An Unholy Alliance"
-
 step Andrew Brownell
+  zone map 1458
   turnin 3341 "Bring the End"
 
 step Kog'thug the Brave
@@ -126,17 +119,16 @@ step Kog'thug the Brave
 
 step Varimathras
   zone map 1458
+  when onquest 6522
+  turnin 6522 "An Unholy Alliance"
+
+step Varimathras
   accept 6521 "An Unholy Alliance" lvl 28
 
 step Razorfen Downs, again
   zone map 1413
   enter "Razorfen Downs" map 1413 @49,93.9
-
-step Inside Razorfen Downs
-  accept 3525 "Extinguishing the Idol"
-  complete 3525 "Extinguishing the Idol"
   complete 6521 "An Unholy Alliance"
-  turnin 3525 "Extinguishing the Idol" object 152097
 
 step Varimathras
   zone map 1458

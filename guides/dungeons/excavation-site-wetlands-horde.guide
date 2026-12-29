@@ -19,11 +19,9 @@ step Borstan
 
 step Excavation Site: Wetlands
   zone map 1437
+  tip Inside: pick up Elder Knowledge from Titan Relic (item).
   enter "Excavation Site: Wetlands" map 1437 @50.7,61.1
-
-step Inside Excavation Site: Wetlands
-  accept 95664 "Elder Knowledge" item 270866 -- Starts from Titan Relic
-  complete 95664 "Elder Knowledge"
+  complete 95663 "Dragonmaw Rumors"
   complete 95697 "Changing Tastes"
 
 step Deathstalker Agent
@@ -35,7 +33,10 @@ step Borstan
 
 step Bashana Runetotem
   zone map 1456
+  when onquest 95664
   turnin 95664 "Elder Knowledge"
+
+step Bashana Runetotem
   accept 98823 "Earthen Echo" lvl 24
 
 step Deathstalker Agent
@@ -44,9 +45,8 @@ step Deathstalker Agent
 
 step Excavation Site: Wetlands, again
   enter "Excavation Site: Wetlands" map 1437 @50.7,61.1
-
-step Inside Excavation Site: Wetlands
   complete 95682 "Open the Maw"
+  complete 98823 "Earthen Echo"
 
 step Muln Earthfury
   zone map 1412

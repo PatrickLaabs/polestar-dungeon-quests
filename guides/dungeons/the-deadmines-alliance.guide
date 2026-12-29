@@ -145,8 +145,6 @@ step Alba Fairmoon
 
 step The Deadmines
   enter "The Deadmines" map 1436 @42.5,71.7
-
-step Inside The Deadmines
   complete 166 "The Defias Brotherhood"
   complete 167 "Oh Brother..."
   complete 168 "Collecting Memories"

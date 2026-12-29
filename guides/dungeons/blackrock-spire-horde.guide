@@ -7,7 +7,7 @@ levels 59-60
 coords live
 zone map 1428
 keywords dungeon quests, blackrock spire
-version 1
+version 2
 
 step Shadowmage Vivian Lagrave
   zone map 1418
@@ -402,7 +402,6 @@ step Blackrock Spire
 
 step Inside Blackrock Spire
   turnin 4981 "Operative Bijou"
-  turnin 7761 "Blackhand's Command" object 179880
   accept 4742 "Seal of Ascension"
   accept 4867 "Urok Doomhowl"
   accept 5047 "Pip Quickwit, At Your Service!"
@@ -423,6 +422,7 @@ step Inside Blackrock Spire
   complete 98325 "Blood and Thunder"
   turnin 4742 "Seal of Ascension"
   turnin 4867 "Urok Doomhowl"
+  turnin 7761 "Blackhand's Command" object 179880
 
 step Shadowmage Vivian Lagrave
   zone map 1418

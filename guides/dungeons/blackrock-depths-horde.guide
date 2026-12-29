@@ -7,7 +7,7 @@ levels 52-60
 coords live
 zone map 1427
 keywords dungeon quests, blackrock depths
-version 1
+version 2
 
 step Alaana Stormwalker
   zone map 1412
@@ -345,7 +345,6 @@ step Blackrock Depths
 
 step Inside Blackrock Depths
   turnin 3981 "Commander Gor'shak"
-  turnin 82062 "Ever After"
   accept 4083 "The Spectral Chalice"
   accept 4201 "The Love Potion"
   accept 7604 "A Binding Contract" item 18628 -- Starts from Thorium Brotherhood Contract
@@ -366,6 +365,7 @@ step Inside Blackrock Depths
   turnin 4083 "The Spectral Chalice" object 164869
   turnin 4201 "The Love Potion"
   turnin 7604 "A Binding Contract"
+  turnin 82062 "Ever After"
 
 step Alaana Stormwalker
   zone map 1412

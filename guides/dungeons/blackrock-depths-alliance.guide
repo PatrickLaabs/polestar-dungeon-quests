@@ -7,7 +7,7 @@ levels 52-60
 coords live
 zone map 1427
 keywords dungeon quests, blackrock depths
-version 1
+version 2
 
 step Enohar Thunderbrew
   zone map 1419
@@ -425,7 +425,6 @@ step Blackrock Depths
 step Inside Blackrock Depths
   turnin 4241 "Marshal Windsor"
   turnin 4341 "Kharan Mighthammer"
-  turnin 82062 "Ever After"
   accept 4083 "The Spectral Chalice"
   accept 4201 "The Love Potion"
   accept 7604 "A Binding Contract" item 18628 -- Starts from Thorium Brotherhood Contract
@@ -443,6 +442,7 @@ step Inside Blackrock Depths
   turnin 4083 "The Spectral Chalice" object 164869
   turnin 4201 "The Love Potion"
   turnin 7604 "A Binding Contract"
+  turnin 82062 "Ever After"
 
 step Anthion Harmon
   zone map 1423
@@ -497,9 +497,9 @@ step Blackrock Depths, again
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  turnin 4264 "A Crumpled Up Note"
   accept 4361 "The Bearer of Bad News"
   accept 4264 "A Crumpled Up Note" item 11446 -- Starts from A Crumpled Up Note
+  turnin 4264 "A Crumpled Up Note"
 
 step King Magni Bronzebeard
   zone map 1455

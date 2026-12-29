@@ -7,7 +7,7 @@ levels 59-60
 coords live
 zone map 1428
 keywords dungeon quests, blackrock spire
-version 1
+version 2
 
 step Ragged John
   accept 4866 "Mother's Milk" lvl 55
@@ -548,7 +548,6 @@ step Blackrock Spire
   enter "Blackrock Spire" map 1428 @32.9,25.3
 
 step Inside Blackrock Spire
-  turnin 7761 "Blackhand's Command" object 179880
   accept 4742 "Seal of Ascension"
   accept 4867 "Urok Doomhowl"
   accept 5001 "Bijou's Belongings"
@@ -572,6 +571,7 @@ step Inside Blackrock Spire
   turnin 4742 "Seal of Ascension"
   turnin 4867 "Urok Doomhowl"
   turnin 5001 "Bijou's Belongings"
+  turnin 7761 "Blackhand's Command" object 179880
 
 step Ragged John
   turnin 4866 "Mother's Milk"

@@ -7,7 +7,7 @@ levels 36-45
 coords live
 zone map 1413
 keywords dungeon quests, razorfen downs
-version 1
+version 2
 
 step Myriam Moonsinger
   accept 6626 "A Host of Evil" lvl 28
@@ -96,12 +96,12 @@ step Razorfen Downs
   enter "Razorfen Downs" map 1413 @49,93.9
 
 step Inside Razorfen Downs
-  turnin 3523 "Scourge of the Downs"
   accept 3523 "Scourge of the Downs"
   complete 3636 "Bring the Light"
   complete 6626 "A Host of Evil"
   complete 93604 "Agamaggan's Blood"
   complete 96773 "The Coldbringer's Eye"
+  turnin 3523 "Scourge of the Downs"
 
 step Myriam Moonsinger
   turnin 6626 "A Host of Evil"

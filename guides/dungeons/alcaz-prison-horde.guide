@@ -7,7 +7,7 @@ levels 53-53
 coords live
 zone map 1445
 keywords dungeon quests, alcaz prison
-version 1
+version 2
 
 step Nazeer Bloodpike
   tip Leads to No Orc Left Behind, The Honor of the Kor'kron, Thrall Needs to Know and 3 more.
@@ -70,9 +70,9 @@ step Alcaz Prison, again
   enter "Alcaz Prison" map 1445 @75.4,13.9
 
 step Inside Alcaz Prison
-  turnin 96369 "Bad News for Folkar"
   accept 96369 "Bad News for Folkar"
   complete 96376 "State Secrets"
+  turnin 96369 "Bad News for Folkar"
 
 step Nazgrel
   zone map 1454

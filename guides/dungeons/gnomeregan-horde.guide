@@ -7,7 +7,7 @@ levels 27-35
 coords live
 zone map 1426
 keywords dungeon quests, gnomeregan
-version 1
+version 2
 
 step Sovik
   zone map 1454
@@ -21,13 +21,13 @@ step Gnomeregan
   enter "Gnomeregan" map 1426 @22,38.7
 
 step Inside Gnomeregan
-  turnin 2945 "Grime-Encrusted Ring" object 142487
   accept 2904 "A Fine Mess"
   accept 2945 "Grime-Encrusted Ring" item 9326 -- Starts from Grime-Encrusted Ring
   accept 2951 "The Sparklematic 5200!"
   complete 2841 "Rig Wars"
   complete 2904 "A Fine Mess"
   complete 2951 "The Sparklematic 5200!"
+  turnin 2945 "Grime-Encrusted Ring" object 142487
   turnin 2951 "The Sparklematic 5200!" object 142487
 
 step Scooty
@@ -48,10 +48,10 @@ step Gnomeregan, again
   enter "Gnomeregan" map 1426 @22,38.7
 
 step Inside Gnomeregan
-  turnin 2952 "The Sparklematic 5200!" object 142487
   accept 2949 "Return of the Ring"
   accept 2952 "The Sparklematic 5200!"
   complete 2843 "Gnomer-gooooone!"
+  turnin 2952 "The Sparklematic 5200!" object 142487
 
 step Scooty
   zone map 1434

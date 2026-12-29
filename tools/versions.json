@@ -4,8 +4,8 @@
   "version": 1
  },
  "alcaz-prison-horde": {
-  "hash": "5203383d60abae63",
-  "version": 1
+  "hash": "b08668e36f39c50c",
+  "version": 2
  },
  "blackfathom-deeps-alliance": {
   "hash": "991b7dfad58408a4",
@@ -16,28 +16,28 @@
   "version": 1
  },
  "blackmaw-hold-alliance": {
-  "hash": "139c778d4076b819",
-  "version": 1
+  "hash": "294227c87e960acd",
+  "version": 2
  },
  "blackmaw-hold-horde": {
-  "hash": "64a5d6a0a5baf4be",
-  "version": 1
+  "hash": "749119c1e86a3c82",
+  "version": 2
  },
  "blackrock-depths-alliance": {
-  "hash": "cfdef517f27c8755",
-  "version": 1
+  "hash": "f9ce138280c732fb",
+  "version": 2
  },
  "blackrock-depths-horde": {
-  "hash": "424f044749f8fef2",
-  "version": 1
+  "hash": "501f19bcd7916163",
+  "version": 2
  },
  "blackrock-spire-alliance": {
-  "hash": "6435fc99ae1e15b3",
-  "version": 1
+  "hash": "5bdb91d34a38d510",
+  "version": 2
  },
  "blackrock-spire-horde": {
-  "hash": "3e08188bc157d44c",
-  "version": 1
+  "hash": "9727f63de97fa169",
+  "version": 2
  },
  "blackwing-lair-alliance": {
   "hash": "03b2d30fee333f3a",
@@ -72,12 +72,12 @@
   "version": 1
  },
  "gnomeregan-alliance": {
-  "hash": "7264f618ba53be88",
-  "version": 1
+  "hash": "ab36f42b2b5c3a91",
+  "version": 2
  },
  "gnomeregan-horde": {
-  "hash": "1dc9ac20b06b8821",
-  "version": 1
+  "hash": "c3d6250ed8d76a6b",
+  "version": 2
  },
  "hyjal-summit-alliance": {
   "hash": "d88ff512b8be8d28",
@@ -132,12 +132,12 @@
   "version": 1
  },
  "razorfen-downs-alliance": {
-  "hash": "781222d92f27cc11",
-  "version": 1
+  "hash": "d93b8b50b1f0aa4a",
+  "version": 2
  },
  "razorfen-downs-horde": {
-  "hash": "0e5815fe5dcab3ed",
-  "version": 1
+  "hash": "c10a15436f7ca38e",
+  "version": 2
  },
  "razorfen-kraul-alliance": {
   "hash": "2ff2582ad1902788",
@@ -184,20 +184,20 @@
   "version": 1
  },
  "stratholme-alliance": {
-  "hash": "2af73ee3d22b005e",
-  "version": 1
+  "hash": "bd1f2d7520238435",
+  "version": 2
  },
  "stratholme-horde": {
-  "hash": "f83e1a8c48f4c9e8",
-  "version": 1
+  "hash": "01a8de8c68f743ca",
+  "version": 2
  },
  "temple-of-ahnqiraj-alliance": {
-  "hash": "c62a6ddb1b1d142c",
-  "version": 1
+  "hash": "b4f6aa659ed42855",
+  "version": 2
  },
  "temple-of-ahnqiraj-horde": {
-  "hash": "99d26ae925b25c90",
-  "version": 1
+  "hash": "5b30f04205648c91",
+  "version": 2
  },
  "the-barrow-deeps-alliance": {
   "hash": "9327a5bdb1efaea3",
@@ -240,12 +240,12 @@
   "version": 1
  },
  "the-temple-of-atalhakkar-alliance": {
-  "hash": "22a485437fc682ae",
-  "version": 1
+  "hash": "789106ca61ed3170",
+  "version": 2
  },
  "the-temple-of-atalhakkar-horde": {
-  "hash": "c8f03ee405f21784",
-  "version": 1
+  "hash": "d4f0df7fd3284f00",
+  "version": 2
  },
  "uldaman-alliance": {
   "hash": "5476477f053a05eb",

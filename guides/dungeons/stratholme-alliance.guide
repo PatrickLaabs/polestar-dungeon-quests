@@ -7,7 +7,7 @@ levels 60-60
 coords live
 zone map 1423
 keywords dungeon quests, stratholme
-version 1
+version 2
 
 step Eva Sarkhoff
   zone map 1422
@@ -441,11 +441,11 @@ step Stratholme, again
   enter "Stratholme" map 1423 @26.6,10.6
 
 step Inside Stratholme
-  turnin 5125 "Aurius' Reckoning"
   accept 5125 "Aurius' Reckoning"
   accept 5262 "The Truth Comes Crashing Down" item 13250 -- Starts from Head of Balnazzar
   complete 5213 "The Active Agent"
   complete 8968 "The Left Piece of Lord Valthalak's Amulet" only Hunter,Rogue
+  turnin 5125 "Aurius' Reckoning"
 
 step Duke Nicholas Zverenhoff
   turnin 5262 "The Truth Comes Crashing Down"

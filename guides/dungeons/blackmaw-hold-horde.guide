@@ -7,7 +7,7 @@ levels 55-60
 coords live
 zone map 1447
 keywords dungeon quests, blackmaw hold
-version 1
+version 2
 
 step Muln Earthfury
   zone map 1412
@@ -99,7 +99,6 @@ step Blackmaw Hold
   enter "Blackmaw Hold" map 1447 @35,23.5
 
 step Inside Blackmaw Hold
-  turnin 92067 "Feeding Time!"
   accept 92067 "Feeding Time!"
   accept 92070 "A Lost Memento" item 249698 -- Starts from Feathered Charm Necklace
   complete 92065 "Blackmaw Reclamation"
@@ -109,6 +108,7 @@ step Inside Blackmaw Hold
   complete 92343 "Get to the Roots of It"
   complete 97198 "Blackmaw Magic"
   complete 97327 "Blackmaw Pouches"
+  turnin 92067 "Feeding Time!"
 
 step Muln Earthfury
   zone map 1412

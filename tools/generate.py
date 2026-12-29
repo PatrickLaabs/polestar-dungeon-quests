@@ -383,7 +383,7 @@ def build(aid, side):
         done_inside = []
         for i in run_qs:
             f = finish_of(Q[i])
-            if inside(f, aid) and not Q[i].get('hasobj'):
+            if inside(f, aid) and not Q[i].get('hasobj') and i not in later_inside:
                 c = cond(Q[i], side)
                 body.append('turnin %d%s%s%s' % (i, title(i), goal_mod(f, 'turnin'), (' only ' + ','.join(c)) if c else ''))
                 done_inside.append(i)

@@ -1,0 +1,282 @@
+{
+ "alcaz-prison-alliance": {
+  "hash": "56935dfeac0cca26",
+  "version": 1
+ },
+ "alcaz-prison-horde": {
+  "hash": "2f7b1cd3bca11777",
+  "version": 1
+ },
+ "blackfathom-deeps-alliance": {
+  "hash": "49bca553a52870ad",
+  "version": 1
+ },
+ "blackfathom-deeps-horde": {
+  "hash": "09af228bf624cdfd",
+  "version": 1
+ },
+ "blackmaw-hold-alliance": {
+  "hash": "651f35313356cf71",
+  "version": 1
+ },
+ "blackmaw-hold-horde": {
+  "hash": "e6a6243629a6ba42",
+  "version": 1
+ },
+ "blackrock-depths-alliance": {
+  "hash": "0562fae38e37bd81",
+  "version": 1
+ },
+ "blackrock-depths-horde": {
+  "hash": "7c8bf2958db8ba40",
+  "version": 1
+ },
+ "blackrock-spire-alliance": {
+  "hash": "ac70e655df03c7b7",
+  "version": 1
+ },
+ "blackrock-spire-horde": {
+  "hash": "e1cfed9946864ee6",
+  "version": 1
+ },
+ "blackwing-lair-alliance": {
+  "hash": "c5d40ac9e9b954a3",
+  "version": 1
+ },
+ "blackwing-lair-horde": {
+  "hash": "ae4906b479ef219e",
+  "version": 1
+ },
+ "city-of-dalaran-alliance": {
+  "hash": "ac25f3592bcd9348",
+  "version": 1
+ },
+ "city-of-dalaran-horde": {
+  "hash": "91c91f18e4691707",
+  "version": 1
+ },
+ "dire-maul-alliance": {
+  "hash": "e7ca0ce38ec948df",
+  "version": 1
+ },
+ "dire-maul-horde": {
+  "hash": "7c07ca6588bd4fe8",
+  "version": 1
+ },
+ "excavation-site-wetlands-alliance": {
+  "hash": "cb493e9f98941fac",
+  "version": 1
+ },
+ "excavation-site-wetlands-horde": {
+  "hash": "3c1dab7e39272831",
+  "version": 1
+ },
+ "gnomeregan-alliance": {
+  "hash": "a09720481228583c",
+  "version": 1
+ },
+ "gnomeregan-horde": {
+  "hash": "b823ef108c1de150",
+  "version": 1
+ },
+ "hyjal-summit-alliance": {
+  "hash": "0ac6664e66aab86c",
+  "version": 1
+ },
+ "hyjal-summit-horde": {
+  "hash": "cc1ec77eff942a74",
+  "version": 1
+ },
+ "kroldok-stronghold-alliance": {
+  "hash": "89a9196bc1626053",
+  "version": 1
+ },
+ "kroldok-stronghold-horde": {
+  "hash": "09187d80c141c9cd",
+  "version": 1
+ },
+ "maraudon-alliance": {
+  "hash": "d70661f8658cd514",
+  "version": 1
+ },
+ "maraudon-horde": {
+  "hash": "1549d50757af845c",
+  "version": 1
+ },
+ "molten-core-alliance": {
+  "hash": "ab754554e4222562",
+  "version": 1
+ },
+ "molten-core-horde": {
+  "hash": "08b5bd889234a9fc",
+  "version": 1
+ },
+ "naxxramas-alliance": {
+  "hash": "49bad5763cb3e4ba",
+  "version": 1
+ },
+ "naxxramas-horde": {
+  "hash": "fc83215a778ab400",
+  "version": 1
+ },
+ "onyxias-lair-alliance": {
+  "hash": "97811f2d21e4885e",
+  "version": 1
+ },
+ "onyxias-lair-horde": {
+  "hash": "b441191ca41c18f1",
+  "version": 1
+ },
+ "ragefire-chasm-horde": {
+  "hash": "1ad65ade37e134dc",
+  "version": 1
+ },
+ "razorfen-downs-alliance": {
+  "hash": "d35318a1935bfb88",
+  "version": 1
+ },
+ "razorfen-downs-horde": {
+  "hash": "e19059cb586defe5",
+  "version": 1
+ },
+ "razorfen-kraul-alliance": {
+  "hash": "c9a3444dfe5b6abf",
+  "version": 1
+ },
+ "razorfen-kraul-horde": {
+  "hash": "d9eda7d79ece2cfd",
+  "version": 1
+ },
+ "ruins-of-ahnqiraj-alliance": {
+  "hash": "d0aaa77aafe2736a",
+  "version": 1
+ },
+ "ruins-of-ahnqiraj-horde": {
+  "hash": "33092e85375c5199",
+  "version": 1
+ },
+ "ruins-of-lordaeron-alliance": {
+  "hash": "4ab4155ef5e7d0d9",
+  "version": 1
+ },
+ "ruins-of-lordaeron-horde": {
+  "hash": "b8ed9d1b045d770c",
+  "version": 1
+ },
+ "scarlet-monastery-alliance": {
+  "hash": "8713af45a680f9fe",
+  "version": 1
+ },
+ "scarlet-monastery-horde": {
+  "hash": "c7daf038101164e2",
+  "version": 1
+ },
+ "scholomance-alliance": {
+  "hash": "a14835d48629e3fb",
+  "version": 1
+ },
+ "scholomance-horde": {
+  "hash": "be96902353ca0bdd",
+  "version": 1
+ },
+ "shadowfang-keep-horde": {
+  "hash": "8ae228c5115ab30c",
+  "version": 1
+ },
+ "stratholme-alliance": {
+  "hash": "9e1ab90159518f50",
+  "version": 1
+ },
+ "stratholme-horde": {
+  "hash": "120ec57f867a4db7",
+  "version": 1
+ },
+ "temple-of-ahnqiraj-alliance": {
+  "hash": "5d6aed28d6e5c8fc",
+  "version": 1
+ },
+ "temple-of-ahnqiraj-horde": {
+  "hash": "c85aa85e1b9beca9",
+  "version": 1
+ },
+ "the-barrow-deeps-alliance": {
+  "hash": "2b2be0787256389d",
+  "version": 1
+ },
+ "the-barrow-deeps-horde": {
+  "hash": "c9cd6c3c6f623323",
+  "version": 1
+ },
+ "the-deadmines-alliance": {
+  "hash": "4cf6faed6d69157c",
+  "version": 1
+ },
+ "the-drowned-city-alliance": {
+  "hash": "319d371d1d471259",
+  "version": 1
+ },
+ "the-drowned-city-horde": {
+  "hash": "2c192495e5d8661d",
+  "version": 1
+ },
+ "the-hall-of-thanes-alliance": {
+  "hash": "f2f606f67adc7a61",
+  "version": 1
+ },
+ "the-hall-of-thanes-horde": {
+  "hash": "1d2a3657b98c1283",
+  "version": 1
+ },
+ "the-shapers-terrace-alliance": {
+  "hash": "8fbb6c93892a5633",
+  "version": 1
+ },
+ "the-shapers-terrace-horde": {
+  "hash": "6fcac185c623498d",
+  "version": 1
+ },
+ "the-stockade-alliance": {
+  "hash": "6891a32a6f6b53d7",
+  "version": 1
+ },
+ "the-temple-of-atalhakkar-alliance": {
+  "hash": "52bd3ac685ee5f5c",
+  "version": 1
+ },
+ "the-temple-of-atalhakkar-horde": {
+  "hash": "076ea45da5be76f0",
+  "version": 1
+ },
+ "uldaman-alliance": {
+  "hash": "300768da592f16de",
+  "version": 1
+ },
+ "uldaman-horde": {
+  "hash": "5cc8bae7e0765d92",
+  "version": 1
+ },
+ "wailing-caverns-alliance": {
+  "hash": "d53e5eccef3dfb66",
+  "version": 1
+ },
+ "wailing-caverns-horde": {
+  "hash": "6867d2d7afcf74f5",
+  "version": 1
+ },
+ "zulfarrak-alliance": {
+  "hash": "1e5012275b854043",
+  "version": 1
+ },
+ "zulfarrak-horde": {
+  "hash": "1d7a4cb81e5fa3e1",
+  "version": 1
+ },
+ "zulgurub-alliance": {
+  "hash": "92006bfad67de251",
+  "version": 1
+ },
+ "zulgurub-horde": {
+  "hash": "ca937c83e3ab08d7",
+  "version": 1
+ }
+}

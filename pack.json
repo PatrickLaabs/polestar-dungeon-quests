@@ -1,0 +1,10 @@
+{
+	"id": "dungeon-quest-guide",
+	"title": "Dungeon Quest Guide",
+	"author": "Patrick Laabs",
+	"version": "0.1.0",
+	"license": "GPL-3.0-or-later",
+	"website": "https://github.com/PatrickLaabs/polestar-dungeon-quests",
+	"source": "Generated from QuestieDB's Forever data: every dungeon's quests, prerequisites and objectives",
+	"notes": "One guide per dungeon: prerequisites, pick-ups, the run and the hand-ins"
+}

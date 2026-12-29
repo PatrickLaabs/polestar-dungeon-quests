@@ -61,6 +61,31 @@ jobs:
         with:
           name: pack
           path: dist
+      # WoWDeck, WowUp and other addon managers recognise a WoW Forever zip by
+      # "-forever" in the file name and by release.json (flavor "forever")
+      - name: Mark the zip for WoW Forever
+        run: |
+          SRC=$(ls dist/*.zip | head -n1)
+          BASE=$(basename "$SRC" .zip)
+          ZIP="dist/${BASE}-forever.zip"
+          mv "$SRC" "$ZIP"
+          INTERFACE=$(unzip -p "$ZIP" '*/*.toc' | sed -n 's/^## Interface: *//p' | head -n1 | tr -d '\r')
+          cat > dist/release.json <<EOF
+          {
+            "releases": [
+              {
+                "name": "Dungeon Quest Guide",
+                "version": "${GITHUB_REF_NAME}",
+                "filename": "$(basename "$ZIP")",
+                "nolib": false,
+                "metadata": [
+                  { "flavor": "forever", "interface": ${INTERFACE:-16001} }
+                ]
+              }
+            ]
+          }
+          EOF
+          cat dist/release.json
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -68,7 +93,7 @@ jobs:
         # a release made by hand on GitHub (which also makes the tag) gets the zip added
         run: |
           if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
-            gh release upload "$GITHUB_REF_NAME" dist/*.zip --clobber
+            gh release upload "$GITHUB_REF_NAME" dist/*.zip dist/release.json --clobber
           else
-            gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
+            gh release create "$GITHUB_REF_NAME" dist/*.zip dist/release.json --title "$GITHUB_REF_NAME" --generate-notes
           fi

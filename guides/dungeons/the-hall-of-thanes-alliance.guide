@@ -10,36 +10,38 @@ keywords dungeon quests, the hall of thanes
 version 1
 
 step Thom Filch
-  accept 96403 lvl 10
+  accept 96403 "Important Heirlooms" lvl 10
 
 step Afadra Dunwall
-  accept 96394 lvl 10
+  accept 96394 "The Restless Dead" lvl 10
 
 step Dark Iron Map
   tip Starts from Dark Iron Map.
   tip Leads to Old Ironforge Incursion.
-  accept 96391 item 274268 lvl 9
+  accept 96391 "Underground Map" item 274268 lvl 9
 
 step Earthseer Farsen
-  turnin 96391
-  accept 96393 lvl 9
+  zone map 1426
+  turnin 96391 "Underground Map"
+  accept 96393 "Old Ironforge Incursion" lvl 9
 
 step The Hall of Thanes
+  zone map 1455
   enter "The Hall of Thanes" map 1455 @28.3,47.6
 
 step Inside The Hall of Thanes
-  accept 96395
-  complete 96393
-  complete 96394
-  complete 96395
-  complete 96403
-  turnin 96395
+  accept 96395 "An Ancient Grudge"
+  complete 96393 "Old Ironforge Incursion"
+  complete 96394 "The Restless Dead"
+  complete 96395 "An Ancient Grudge"
+  complete 96403 "Important Heirlooms"
+  turnin 96395 "An Ancient Grudge"
 
 step Thom Filch
-  turnin 96403
+  turnin 96403 "Important Heirlooms"
 
 step Afadra Dunwall
-  turnin 96394
+  turnin 96394 "The Restless Dead"
 
 step King Magni Bronzebeard
-  turnin 96393
+  turnin 96393 "Old Ironforge Incursion"

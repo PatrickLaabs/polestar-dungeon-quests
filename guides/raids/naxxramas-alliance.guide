@@ -11,394 +11,421 @@ version 1
 
 step Archmage Angela Dosantos
   tip Leads to Echoes of War, Dreadnaught Breastplate, Dreadnaught Legplates and 88 more.
-  accept 9121 lvl 60
+  accept 9121 "The Dread Citadel - Naxxramas" lvl 60
 
 step The Dread Citadel - Naxxramas
-  complete 9121 map 1423 @48.6,57.2
+  complete 9121 "The Dread Citadel - Naxxramas" map 1423 @48.6,57.2
 
 step Archmage Angela Dosantos
-  turnin 9121
+  turnin 9121 "The Dread Citadel - Naxxramas"
 
 step Commander Eligor Dawnbringer
-  accept 9033 lvl 60
+  accept 9033 "Echoes of War" lvl 60
 
 step Naxxramas
   enter "Naxxramas" map 1423 @34.3,19.5
 
 step Inside Naxxramas
-  accept 9120 item 22520 -- Starts from The Phylactery of Kel'Thuzad
-  accept 9233 item 22719 -- Starts from Omarion's Handbook
-  complete 9033
-  complete 9120
-  complete 9233
+  accept 9120 "The Fall of Kel'Thuzad" item 22520 -- Starts from The Phylactery of Kel'Thuzad
+  accept 9233 "Omarion's Handbook" item 22719 -- Starts from Omarion's Handbook
+  complete 9033 "Echoes of War"
 
 step Craftsman Wilhelm
-  turnin 9233
+  turnin 9233 "Omarion's Handbook"
 
 step Commander Eligor Dawnbringer
-  turnin 9033
+  turnin 9033 "Echoes of War"
 
 step Father Inigo Montoy
-  turnin 9120
+  turnin 9120 "The Fall of Kel'Thuzad"
 
 step Father Inigo Montoy
   only Priest
-  accept 9111 lvl 60
-  accept 9112 lvl 60
-  accept 9113 lvl 60
-  accept 9114 lvl 60
-  accept 9115 lvl 60
-  accept 9116 lvl 60
-  accept 9117 lvl 60
-  accept 9118 lvl 60
+  zone map 1423
+  accept 9111 "Robe of Faith" lvl 60
+  accept 9112 "Leggings of Faith" lvl 60
+  accept 9113 "Circlet of Faith" lvl 60
+  accept 9114 "Shoulderpads of Faith" lvl 60
+  accept 9115 "Sandals of Faith" lvl 60
+  accept 9116 "Gloves of Faith" lvl 60
+  accept 9117 "Belt of Faith" lvl 60
+  accept 9118 "Bindings of Faith" lvl 60
 
 step Craftsman Wilhelm
-  accept 9232 lvl 60
-  accept 9237 lvl 60
+  zone map 1423
+  accept 9232 "The Only Song I Know..." lvl 60
+  accept 9237 "Glacial Cloak" lvl 60
 
 step Craftsman Wilhelm
   only Warrior,Paladin
-  accept 9234 lvl 60
-  accept 9235 lvl 60
-  accept 9236 lvl 60
+  zone map 1423
+  accept 9234 "Icebane Gauntlets" lvl 60
+  accept 9235 "Icebane Bracers" lvl 60
+  accept 9236 "Icebane Breastplate" lvl 60
 
 step Craftsman Wilhelm
   only Priest,Mage,Warlock
-  accept 9238 lvl 60
-  accept 9239 lvl 60
-  accept 9240 lvl 60
+  zone map 1423
+  accept 9238 "Glacial Wrists" lvl 60
+  accept 9239 "Glacial Gloves" lvl 60
+  accept 9240 "Glacial Vest" lvl 60
 
 step Craftsman Wilhelm
   only Rogue,Druid
-  accept 9241 lvl 60
-  accept 9242 lvl 60
-  accept 9243 lvl 60
+  zone map 1423
+  accept 9241 "Polar Bracers" lvl 60
+  accept 9242 "Polar Gloves" lvl 60
+  accept 9243 "Polar Tunic" lvl 60
 
 step Craftsman Wilhelm
   only Hunter,Shaman
-  accept 9244 lvl 60
-  accept 9245 lvl 60
-  accept 9246 lvl 60
+  zone map 1423
+  accept 9244 "Icy Scale Bracers" lvl 60
+  accept 9245 "Icy Scale Gauntlets" lvl 60
+  accept 9246 "Icy Scale Breastplate" lvl 60
 
 step Rimblat Earthshatter
   only Shaman
-  accept 9068 lvl 60
-  accept 9069 lvl 60
-  accept 9070 lvl 60
-  accept 9071 lvl 60
-  accept 9072 lvl 60
-  accept 9073 lvl 60
-  accept 9074 lvl 60
-  accept 9075 lvl 60
+  zone map 1423
+  accept 9068 "Earthshatter Tunic" lvl 60
+  accept 9069 "Earthshatter Legguards" lvl 60
+  accept 9070 "Earthshatter Headpiece" lvl 60
+  accept 9071 "Earthshatter Spaulders" lvl 60
+  accept 9072 "Earthshatter Boots" lvl 60
+  accept 9073 "Earthshatter Handguards" lvl 60
+  accept 9074 "Earthshatter Girdle" lvl 60
+  accept 9075 "Earthshatter Wristguards" lvl 60
 
 step Rayne
   only Druid
-  accept 9086 lvl 60
-  accept 9087 lvl 60
-  accept 9088 lvl 60
-  accept 9089 lvl 60
-  accept 9090 lvl 60
-  accept 9091 lvl 60
-  accept 9092 lvl 60
-  accept 9093 lvl 60
+  zone map 1423
+  accept 9086 "Dreamwalker Tunic" lvl 60
+  accept 9087 "Dreamwalker Legguards" lvl 60
+  accept 9088 "Dreamwalker Headpiece" lvl 60
+  accept 9089 "Dreamwalker Spaulders" lvl 60
+  accept 9090 "Dreamwalker Boots" lvl 60
+  accept 9091 "Dreamwalker Handguards" lvl 60
+  accept 9092 "Dreamwalker Girdle" lvl 60
+  accept 9093 "Dreamwalker Wristguards" lvl 60
 
 step Mataus the Wrathcaster
   only Warlock
-  accept 9103 lvl 60
-  accept 9104 lvl 60
-  accept 9105 lvl 60
-  accept 9106 lvl 60
-  accept 9107 lvl 60
-  accept 9108 lvl 60
-  accept 9109 lvl 60
-  accept 9110 lvl 60
+  zone map 1423
+  accept 9103 "Plagueheart Robe" lvl 60
+  accept 9104 "Plagueheart Leggings" lvl 60
+  accept 9105 "Plagueheart Circlet" lvl 60
+  accept 9106 "Plagueheart Shoulderpads" lvl 60
+  accept 9107 "Plagueheart Sandals" lvl 60
+  accept 9108 "Plagueheart Gloves" lvl 60
+  accept 9109 "Plagueheart Belt" lvl 60
+  accept 9110 "Plagueheart Bindings" lvl 60
 
 step Rohan the Assassin
   only Rogue
-  accept 9077 lvl 60
-  accept 9078 lvl 60
-  accept 9079 lvl 60
-  accept 9080 lvl 60
-  accept 9081 lvl 60
-  accept 9082 lvl 60
-  accept 9083 lvl 60
-  accept 9084 lvl 60
+  zone map 1423
+  accept 9077 "Bonescythe Breastplate" lvl 60
+  accept 9078 "Bonescythe Legplates" lvl 60
+  accept 9079 "Bonescythe Helmet" lvl 60
+  accept 9080 "Bonescythe Pauldrons" lvl 60
+  accept 9081 "Bonescythe Sabatons" lvl 60
+  accept 9082 "Bonescythe Gauntlets" lvl 60
+  accept 9083 "Bonescythe Waistguard" lvl 60
+  accept 9084 "Bonescythe Bracers" lvl 60
 
 step Commander Eligor Dawnbringer
   only Paladin
-  accept 9043 lvl 60
-  accept 9044 lvl 60
-  accept 9045 lvl 60
-  accept 9046 lvl 60
-  accept 9047 lvl 60
-  accept 9048 lvl 60
-  accept 9049 lvl 60
-  accept 9050 lvl 60
+  zone map 1423
+  accept 9043 "Redemption Tunic" lvl 60
+  accept 9044 "Redemption Legguards" lvl 60
+  accept 9045 "Redemption Headpiece" lvl 60
+  accept 9046 "Redemption Spaulders" lvl 60
+  accept 9047 "Redemption Boots" lvl 60
+  accept 9048 "Redemption Handguards" lvl 60
+  accept 9049 "Redemption Girdle" lvl 60
+  accept 9050 "Redemption Wristguards" lvl 60
 
 step Archmage Angela Dosantos
   only Mage
-  accept 9095 lvl 60
-  accept 9096 lvl 60
-  accept 9097 lvl 60
-  accept 9098 lvl 60
-  accept 9099 lvl 60
-  accept 9100 lvl 60
-  accept 9101 lvl 60
-  accept 9102 lvl 60
+  zone map 1423
+  accept 9095 "Frostfire Robe" lvl 60
+  accept 9096 "Frostfire Leggings" lvl 60
+  accept 9097 "Frostfire Circlet" lvl 60
+  accept 9098 "Frostfire Shoulderpads" lvl 60
+  accept 9099 "Frostfire Sandals" lvl 60
+  accept 9100 "Frostfire Gloves" lvl 60
+  accept 9101 "Frostfire Belt" lvl 60
+  accept 9102 "Frostfire Bindings" lvl 60
 
 step Huntsman Leopold
   only Hunter
-  accept 9054 lvl 60
-  accept 9055 lvl 60
-  accept 9056 lvl 60
-  accept 9057 lvl 60
-  accept 9058 lvl 60
-  accept 9059 lvl 60
-  accept 9060 lvl 60
-  accept 9061 lvl 60
+  zone map 1423
+  accept 9054 "Cryptstalker Tunic" lvl 60
+  accept 9055 "Cryptstalker Legguards" lvl 60
+  accept 9056 "Cryptstalker Headpiece" lvl 60
+  accept 9057 "Cryptstalker Spaulders" lvl 60
+  accept 9058 "Cryptstalker Boots" lvl 60
+  accept 9059 "Cryptstalker Handguards" lvl 60
+  accept 9060 "Cryptstalker Girdle" lvl 60
+  accept 9061 "Cryptstalker Wristguards" lvl 60
 
 step Korfax, Champion of the Light
   only Warrior
-  accept 9034 lvl 60
-  accept 9036 lvl 60
-  accept 9037 lvl 60
-  accept 9038 lvl 60
-  accept 9039 lvl 60
-  accept 9040 lvl 60
-  accept 9041 lvl 60
-  accept 9042 lvl 60
+  zone map 1423
+  accept 9034 "Dreadnaught Breastplate" lvl 60
+  accept 9036 "Dreadnaught Legplates" lvl 60
+  accept 9037 "Dreadnaught Helmet" lvl 60
+  accept 9038 "Dreadnaught Pauldrons" lvl 60
+  accept 9039 "Dreadnaught Sabatons" lvl 60
+  accept 9040 "Dreadnaught Gauntlets" lvl 60
+  accept 9041 "Dreadnaught Waistguard" lvl 60
+  accept 9042 "Dreadnaught Bracers" lvl 60
 
 step Korfax, Champion of the Light
-  accept 9229 lvl 60
+  zone map 1423
+  accept 9229 "The Fate of Ramaladni" lvl 60
 
 step Naxxramas, again
   enter "Naxxramas" map 1423 @34.3,19.5
 
 step Inside Naxxramas
-  complete 9034 only Warrior
-  complete 9036 only Warrior
-  complete 9037 only Warrior
-  complete 9038 only Warrior
-  complete 9039 only Warrior
-  complete 9040 only Warrior
-  complete 9041 only Warrior
-  complete 9042 only Warrior
-  complete 9043 only Paladin
-  complete 9044 only Paladin
-  complete 9045 only Paladin
-  complete 9046 only Paladin
-  complete 9047 only Paladin
-  complete 9048 only Paladin
-  complete 9049 only Paladin
-  complete 9050 only Paladin
-  complete 9054 only Hunter
-  complete 9055 only Hunter
-  complete 9056 only Hunter
-  complete 9057 only Hunter
-  complete 9058 only Hunter
-  complete 9059 only Hunter
-  complete 9060 only Hunter
-  complete 9061 only Hunter
-  complete 9068 only Shaman
-  complete 9069 only Shaman
-  complete 9070 only Shaman
-  complete 9071 only Shaman
-  complete 9072 only Shaman
-  complete 9073 only Shaman
-  complete 9074 only Shaman
-  complete 9075 only Shaman
-  complete 9077 only Rogue
-  complete 9078 only Rogue
-  complete 9079 only Rogue
-  complete 9080 only Rogue
-  complete 9081 only Rogue
-  complete 9082 only Rogue
-  complete 9083 only Rogue
-  complete 9084 only Rogue
-  complete 9086 only Druid
-  complete 9087 only Druid
-  complete 9088 only Druid
-  complete 9089 only Druid
-  complete 9090 only Druid
-  complete 9091 only Druid
-  complete 9092 only Druid
-  complete 9093 only Druid
-  complete 9095 only Mage
-  complete 9096 only Mage
-  complete 9097 only Mage
-  complete 9098 only Mage
-  complete 9099 only Mage
-  complete 9100 only Mage
-  complete 9101 only Mage
-  complete 9102 only Mage
-  complete 9103 only Warlock
-  complete 9104 only Warlock
-  complete 9105 only Warlock
-  complete 9106 only Warlock
-  complete 9107 only Warlock
-  complete 9108 only Warlock
-  complete 9109 only Warlock
-  complete 9110 only Warlock
-  complete 9111 only Priest
-  complete 9112 only Priest
-  complete 9113 only Priest
-  complete 9114 only Priest
-  complete 9115 only Priest
-  complete 9116 only Priest
-  complete 9117 only Priest
-  complete 9118 only Priest
-  complete 9229
-  complete 9232
-  complete 9234 only Warrior,Paladin
-  complete 9235 only Warrior,Paladin
-  complete 9236 only Warrior,Paladin
-  complete 9237
-  complete 9238 only Priest,Mage,Warlock
-  complete 9239 only Priest,Mage,Warlock
-  complete 9240 only Priest,Mage,Warlock
-  complete 9241 only Rogue,Druid
-  complete 9242 only Rogue,Druid
-  complete 9243 only Rogue,Druid
-  complete 9244 only Hunter,Shaman
-  complete 9245 only Hunter,Shaman
-  complete 9246 only Hunter,Shaman
+  complete 9034 "Dreadnaught Breastplate" only Warrior
+  complete 9036 "Dreadnaught Legplates" only Warrior
+  complete 9037 "Dreadnaught Helmet" only Warrior
+  complete 9038 "Dreadnaught Pauldrons" only Warrior
+  complete 9039 "Dreadnaught Sabatons" only Warrior
+  complete 9040 "Dreadnaught Gauntlets" only Warrior
+  complete 9041 "Dreadnaught Waistguard" only Warrior
+  complete 9042 "Dreadnaught Bracers" only Warrior
+  complete 9043 "Redemption Tunic" only Paladin
+  complete 9044 "Redemption Legguards" only Paladin
+  complete 9045 "Redemption Headpiece" only Paladin
+  complete 9046 "Redemption Spaulders" only Paladin
+  complete 9047 "Redemption Boots" only Paladin
+  complete 9048 "Redemption Handguards" only Paladin
+  complete 9049 "Redemption Girdle" only Paladin
+  complete 9050 "Redemption Wristguards" only Paladin
+  complete 9054 "Cryptstalker Tunic" only Hunter
+  complete 9055 "Cryptstalker Legguards" only Hunter
+  complete 9056 "Cryptstalker Headpiece" only Hunter
+  complete 9057 "Cryptstalker Spaulders" only Hunter
+  complete 9058 "Cryptstalker Boots" only Hunter
+  complete 9059 "Cryptstalker Handguards" only Hunter
+  complete 9060 "Cryptstalker Girdle" only Hunter
+  complete 9061 "Cryptstalker Wristguards" only Hunter
+  complete 9068 "Earthshatter Tunic" only Shaman
+  complete 9069 "Earthshatter Legguards" only Shaman
+  complete 9070 "Earthshatter Headpiece" only Shaman
+  complete 9071 "Earthshatter Spaulders" only Shaman
+  complete 9072 "Earthshatter Boots" only Shaman
+  complete 9073 "Earthshatter Handguards" only Shaman
+  complete 9074 "Earthshatter Girdle" only Shaman
+  complete 9075 "Earthshatter Wristguards" only Shaman
+  complete 9077 "Bonescythe Breastplate" only Rogue
+  complete 9078 "Bonescythe Legplates" only Rogue
+  complete 9079 "Bonescythe Helmet" only Rogue
+  complete 9080 "Bonescythe Pauldrons" only Rogue
+  complete 9081 "Bonescythe Sabatons" only Rogue
+  complete 9082 "Bonescythe Gauntlets" only Rogue
+  complete 9083 "Bonescythe Waistguard" only Rogue
+  complete 9084 "Bonescythe Bracers" only Rogue
+  complete 9086 "Dreamwalker Tunic" only Druid
+  complete 9087 "Dreamwalker Legguards" only Druid
+  complete 9088 "Dreamwalker Headpiece" only Druid
+  complete 9089 "Dreamwalker Spaulders" only Druid
+  complete 9090 "Dreamwalker Boots" only Druid
+  complete 9091 "Dreamwalker Handguards" only Druid
+  complete 9092 "Dreamwalker Girdle" only Druid
+  complete 9093 "Dreamwalker Wristguards" only Druid
+  complete 9095 "Frostfire Robe" only Mage
+  complete 9096 "Frostfire Leggings" only Mage
+  complete 9097 "Frostfire Circlet" only Mage
+  complete 9098 "Frostfire Shoulderpads" only Mage
+  complete 9099 "Frostfire Sandals" only Mage
+  complete 9100 "Frostfire Gloves" only Mage
+  complete 9101 "Frostfire Belt" only Mage
+  complete 9102 "Frostfire Bindings" only Mage
+  complete 9103 "Plagueheart Robe" only Warlock
+  complete 9104 "Plagueheart Leggings" only Warlock
+  complete 9105 "Plagueheart Circlet" only Warlock
+  complete 9106 "Plagueheart Shoulderpads" only Warlock
+  complete 9107 "Plagueheart Sandals" only Warlock
+  complete 9108 "Plagueheart Gloves" only Warlock
+  complete 9109 "Plagueheart Belt" only Warlock
+  complete 9110 "Plagueheart Bindings" only Warlock
+  complete 9111 "Robe of Faith" only Priest
+  complete 9112 "Leggings of Faith" only Priest
+  complete 9113 "Circlet of Faith" only Priest
+  complete 9114 "Shoulderpads of Faith" only Priest
+  complete 9115 "Sandals of Faith" only Priest
+  complete 9116 "Gloves of Faith" only Priest
+  complete 9117 "Belt of Faith" only Priest
+  complete 9118 "Bindings of Faith" only Priest
+  complete 9229 "The Fate of Ramaladni"
+  complete 9232 "The Only Song I Know..."
+  complete 9234 "Icebane Gauntlets" only Warrior,Paladin
+  complete 9235 "Icebane Bracers" only Warrior,Paladin
+  complete 9236 "Icebane Breastplate" only Warrior,Paladin
+  complete 9237 "Glacial Cloak"
+  complete 9238 "Glacial Wrists" only Priest,Mage,Warlock
+  complete 9239 "Glacial Gloves" only Priest,Mage,Warlock
+  complete 9240 "Glacial Vest" only Priest,Mage,Warlock
+  complete 9241 "Polar Bracers" only Rogue,Druid
+  complete 9242 "Polar Gloves" only Rogue,Druid
+  complete 9243 "Polar Tunic" only Rogue,Druid
+  complete 9244 "Icy Scale Bracers" only Hunter,Shaman
+  complete 9245 "Icy Scale Gauntlets" only Hunter,Shaman
+  complete 9246 "Icy Scale Breastplate" only Hunter,Shaman
 
 step Craftsman Wilhelm
-  turnin 9232
-  turnin 9237
+  turnin 9232 "The Only Song I Know..."
+  turnin 9237 "Glacial Cloak"
 
 step Craftsman Wilhelm
   only Warrior,Paladin
-  turnin 9234
-  turnin 9235
-  turnin 9236
+  zone map 1423
+  turnin 9234 "Icebane Gauntlets"
+  turnin 9235 "Icebane Bracers"
+  turnin 9236 "Icebane Breastplate"
 
 step Craftsman Wilhelm
   only Priest,Mage,Warlock
-  turnin 9238
-  turnin 9239
-  turnin 9240
+  zone map 1423
+  turnin 9238 "Glacial Wrists"
+  turnin 9239 "Glacial Gloves"
+  turnin 9240 "Glacial Vest"
 
 step Craftsman Wilhelm
   only Rogue,Druid
-  turnin 9241
-  turnin 9242
-  turnin 9243
+  zone map 1423
+  turnin 9241 "Polar Bracers"
+  turnin 9242 "Polar Gloves"
+  turnin 9243 "Polar Tunic"
 
 step Craftsman Wilhelm
   only Hunter,Shaman
-  turnin 9244
-  turnin 9245
-  turnin 9246
+  zone map 1423
+  turnin 9244 "Icy Scale Bracers"
+  turnin 9245 "Icy Scale Gauntlets"
+  turnin 9246 "Icy Scale Breastplate"
 
 step Rimblat Earthshatter
   only Shaman
-  turnin 9068
-  turnin 9069
-  turnin 9070
-  turnin 9071
-  turnin 9072
-  turnin 9073
-  turnin 9074
-  turnin 9075
+  zone map 1423
+  turnin 9068 "Earthshatter Tunic"
+  turnin 9069 "Earthshatter Legguards"
+  turnin 9070 "Earthshatter Headpiece"
+  turnin 9071 "Earthshatter Spaulders"
+  turnin 9072 "Earthshatter Boots"
+  turnin 9073 "Earthshatter Handguards"
+  turnin 9074 "Earthshatter Girdle"
+  turnin 9075 "Earthshatter Wristguards"
 
 step Rayne
   only Druid
-  turnin 9086
-  turnin 9087
-  turnin 9088
-  turnin 9089
-  turnin 9090
-  turnin 9091
-  turnin 9092
-  turnin 9093
+  zone map 1423
+  turnin 9086 "Dreamwalker Tunic"
+  turnin 9087 "Dreamwalker Legguards"
+  turnin 9088 "Dreamwalker Headpiece"
+  turnin 9089 "Dreamwalker Spaulders"
+  turnin 9090 "Dreamwalker Boots"
+  turnin 9091 "Dreamwalker Handguards"
+  turnin 9092 "Dreamwalker Girdle"
+  turnin 9093 "Dreamwalker Wristguards"
 
 step Mataus the Wrathcaster
   only Warlock
-  turnin 9103
-  turnin 9104
-  turnin 9105
-  turnin 9106
-  turnin 9107
-  turnin 9108
-  turnin 9109
-  turnin 9110
+  zone map 1423
+  turnin 9103 "Plagueheart Robe"
+  turnin 9104 "Plagueheart Leggings"
+  turnin 9105 "Plagueheart Circlet"
+  turnin 9106 "Plagueheart Shoulderpads"
+  turnin 9107 "Plagueheart Sandals"
+  turnin 9108 "Plagueheart Gloves"
+  turnin 9109 "Plagueheart Belt"
+  turnin 9110 "Plagueheart Bindings"
 
 step Rohan the Assassin
   only Rogue
-  turnin 9077
-  turnin 9078
-  turnin 9079
-  turnin 9080
-  turnin 9081
-  turnin 9082
-  turnin 9083
-  turnin 9084
+  zone map 1423
+  turnin 9077 "Bonescythe Breastplate"
+  turnin 9078 "Bonescythe Legplates"
+  turnin 9079 "Bonescythe Helmet"
+  turnin 9080 "Bonescythe Pauldrons"
+  turnin 9081 "Bonescythe Sabatons"
+  turnin 9082 "Bonescythe Gauntlets"
+  turnin 9083 "Bonescythe Waistguard"
+  turnin 9084 "Bonescythe Bracers"
 
 step Commander Eligor Dawnbringer
   only Paladin
-  turnin 9043
-  turnin 9044
-  turnin 9045
-  turnin 9046
-  turnin 9047
-  turnin 9048
-  turnin 9049
-  turnin 9050
+  zone map 1423
+  turnin 9043 "Redemption Tunic"
+  turnin 9044 "Redemption Legguards"
+  turnin 9045 "Redemption Headpiece"
+  turnin 9046 "Redemption Spaulders"
+  turnin 9047 "Redemption Boots"
+  turnin 9048 "Redemption Handguards"
+  turnin 9049 "Redemption Girdle"
+  turnin 9050 "Redemption Wristguards"
 
 step Father Inigo Montoy
   only Priest
-  turnin 9111
-  turnin 9112
-  turnin 9113
-  turnin 9114
-  turnin 9115
-  turnin 9116
-  turnin 9117
-  turnin 9118
+  zone map 1423
+  turnin 9111 "Robe of Faith"
+  turnin 9112 "Leggings of Faith"
+  turnin 9113 "Circlet of Faith"
+  turnin 9114 "Shoulderpads of Faith"
+  turnin 9115 "Sandals of Faith"
+  turnin 9116 "Gloves of Faith"
+  turnin 9117 "Belt of Faith"
+  turnin 9118 "Bindings of Faith"
 
 step Archmage Angela Dosantos
   only Mage
-  turnin 9095
-  turnin 9096
-  turnin 9097
-  turnin 9098
-  turnin 9099
-  turnin 9100
-  turnin 9101
-  turnin 9102
+  zone map 1423
+  turnin 9095 "Frostfire Robe"
+  turnin 9096 "Frostfire Leggings"
+  turnin 9097 "Frostfire Circlet"
+  turnin 9098 "Frostfire Shoulderpads"
+  turnin 9099 "Frostfire Sandals"
+  turnin 9100 "Frostfire Gloves"
+  turnin 9101 "Frostfire Belt"
+  turnin 9102 "Frostfire Bindings"
 
 step Huntsman Leopold
   only Hunter
-  turnin 9054
-  turnin 9055
-  turnin 9056
-  turnin 9057
-  turnin 9058
-  turnin 9059
-  turnin 9060
-  turnin 9061
+  zone map 1423
+  turnin 9054 "Cryptstalker Tunic"
+  turnin 9055 "Cryptstalker Legguards"
+  turnin 9056 "Cryptstalker Headpiece"
+  turnin 9057 "Cryptstalker Spaulders"
+  turnin 9058 "Cryptstalker Boots"
+  turnin 9059 "Cryptstalker Handguards"
+  turnin 9060 "Cryptstalker Girdle"
+  turnin 9061 "Cryptstalker Wristguards"
 
 step Korfax, Champion of the Light
   only Warrior
-  turnin 9034
-  turnin 9036
-  turnin 9037
-  turnin 9038
-  turnin 9039
-  turnin 9040
-  turnin 9041
-  turnin 9042
+  zone map 1423
+  turnin 9034 "Dreadnaught Breastplate"
+  turnin 9036 "Dreadnaught Legplates"
+  turnin 9037 "Dreadnaught Helmet"
+  turnin 9038 "Dreadnaught Pauldrons"
+  turnin 9039 "Dreadnaught Sabatons"
+  turnin 9040 "Dreadnaught Gauntlets"
+  turnin 9041 "Dreadnaught Waistguard"
+  turnin 9042 "Dreadnaught Bracers"
 
 step Korfax, Champion of the Light
-  turnin 9229
-  accept 9230 lvl 60
+  zone map 1423
+  turnin 9229 "The Fate of Ramaladni"
+  accept 9230 "Ramaladni's Icy Grasp" lvl 60
 
 step Naxxramas, again
   enter "Naxxramas" map 1423 @34.3,19.5
 
 step Inside Naxxramas
-  complete 9230
+  complete 9230 "Ramaladni's Icy Grasp"
 
 step Korfax, Champion of the Light
-  turnin 9230
+  turnin 9230 "Ramaladni's Icy Grasp"

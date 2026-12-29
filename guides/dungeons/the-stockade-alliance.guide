@@ -10,67 +10,79 @@ keywords dungeon quests, the stockade
 version 1
 
 step Councilman Millstipe
-  accept 377 lvl 22
+  zone map 1431
+  accept 377 "Crime and Punishment" lvl 22
 
 step Guard Berton
-  accept 386 lvl 22
+  zone map 1433
+  accept 386 "What Comes Around..." lvl 22
 
 step Motley Garmason
+  zone map 1437
   tip Leads to The Fury Runs Deep.
-  accept 303 lvl 22
+  accept 303 "The Dark Iron War" lvl 22
 
 step Warden Thelwater
-  accept 387 lvl 22
+  zone map 1453
+  accept 387 "Quell the Uprising" lvl 22
 
 step Nikova Raskol
-  accept 388 lvl 22
+  accept 388 "The Color of Blood" lvl 22
 
 step An Unsent Letter
   tip Starts from An Unsent Letter.
   tip Leads to The Stockade Riots.
-  accept 373 item 2874 lvl 16
+  accept 373 "The Unsent Letter" item 2874 lvl 16
 
 step The Dark Iron War
-  complete 303 map 1437 @48.2,16.9
+  zone map 1437
+  complete 303 "The Dark Iron War" map 1437 @48.2,16.9
 
 step Motley Garmason
-  turnin 303
+  turnin 303 "The Dark Iron War"
 
 step Baros Alexston
+  zone map 1453
   tip Leads to The Stockade Riots.
-  turnin 373
-  accept 389 lvl 16
+  turnin 373 "The Unsent Letter"
+  accept 389 "Bazil Thredd" lvl 16
 
 step Motley Garmason
-  accept 378 lvl 22
+  zone map 1437
+  accept 378 "The Fury Runs Deep" lvl 22
 
 step Warden Thelwater
-  turnin 389
-  accept 391 lvl 16
+  zone map 1453
+  turnin 389 "Bazil Thredd"
+  accept 391 "The Stockade Riots" lvl 16
 
 step The Stockade
   enter "The Stockade" map 1453 @52.4,70
 
 step Inside The Stockade
-  complete 377
-  complete 378
-  complete 386
-  complete 387
-  complete 388
-  complete 391
+  complete 377 "Crime and Punishment"
+  complete 378 "The Fury Runs Deep"
+  complete 386 "What Comes Around..."
+  complete 387 "Quell the Uprising"
+  complete 388 "The Color of Blood"
+  complete 391 "The Stockade Riots"
 
 step Councilman Millstipe
-  turnin 377
+  zone map 1431
+  turnin 377 "Crime and Punishment"
 
 step Guard Berton
-  turnin 386
+  zone map 1433
+  turnin 386 "What Comes Around..."
 
 step Motley Garmason
-  turnin 378
+  zone map 1437
+  turnin 378 "The Fury Runs Deep"
 
 step Warden Thelwater
-  turnin 387
-  turnin 391
+  zone map 1453
+  turnin 387 "Quell the Uprising"
+  turnin 391 "The Stockade Riots"
 
 step Nikova Raskol
-  turnin 388
+  turnin 388 "The Color of Blood"

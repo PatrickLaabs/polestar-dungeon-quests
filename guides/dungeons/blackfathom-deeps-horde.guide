@@ -10,49 +10,45 @@ keywords dungeon quests, blackfathom deeps
 version 1
 
 step Je'neu Sancrea
-  accept 6563 lvl 17
-  accept 6921 lvl 21
+  accept 6563 "The Essence of Aku'Mai" lvl 17
+  accept 6921 "Amongst the Ruins" lvl 21
 
 step Tsunaman
-  accept 6562 lvl 17
-
-step Dawnwatcher Shaedlass
-  accept 1198 lvl 18
+  zone map 1442
+  accept 6562 "Trouble in the Deeps" lvl 17
 
 step Blackfathom Deeps
+  zone map 1440
   enter "Blackfathom Deeps" map 1440 @14.5,14.2
 
 step Inside Blackfathom Deeps
-  accept 6561
-  accept 6564 item 16790 -- Starts from Damp Note
-  accept 6922 item 16782 -- Starts from Strange Water Globe
-  complete 1198
-  complete 6561
-  complete 6562
-  complete 6563
-  complete 6564
-  complete 6921
-  complete 6922
-  turnin 1198
+  accept 6561 "Blackfathom Villainy"
+  accept 6564 "Allegiance to the Old Gods" item 16790 -- Starts from Damp Note
+  accept 6922 "Baron Aquanis" item 16782 -- Starts from Strange Water Globe
+  complete 6561 "Blackfathom Villainy"
+  complete 6563 "The Essence of Aku'Mai"
+  complete 6921 "Amongst the Ruins"
 
 step Je'neu Sancrea
-  turnin 6562
-  turnin 6563
-  turnin 6564
-  turnin 6921
-  turnin 6922
+  turnin 6562 "Trouble in the Deeps"
+  turnin 6563 "The Essence of Aku'Mai"
+  turnin 6564 "Allegiance to the Old Gods"
+  turnin 6921 "Amongst the Ruins"
+  turnin 6922 "Baron Aquanis"
 
 step Bashana Runetotem
-  turnin 6561
+  zone map 1456
+  turnin 6561 "Blackfathom Villainy"
 
 step Je'neu Sancrea
-  accept 6565 lvl 17
+  zone map 1440
+  accept 6565 "Allegiance to the Old Gods" lvl 17
 
 step Blackfathom Deeps, again
   enter "Blackfathom Deeps" map 1440 @14.5,14.2
 
 step Inside Blackfathom Deeps
-  complete 6565
+  complete 6565 "Allegiance to the Old Gods"
 
 step Je'neu Sancrea
-  turnin 6565
+  turnin 6565 "Allegiance to the Old Gods"

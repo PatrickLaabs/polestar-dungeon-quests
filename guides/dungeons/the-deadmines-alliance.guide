@@ -11,144 +11,162 @@ version 1
 
 step Alba Fairmoon
   tip Leads to Destruction in Deadmines.
-  accept 92742 lvl 9
-  accept 92744 lvl 9
+  accept 92742 "Testing the Wells" lvl 9
+  accept 92744 "Murloc Gills" lvl 9
 
 step Gryan Stoutmantle
   tip Leads to The Defias Brotherhood, Red Silk Bandanas.
-  accept 65 lvl 14
+  accept 65 "The Defias Brotherhood" lvl 14
 
 step Shoni the Shilent
-  accept 2040 lvl 15
+  zone map 1453
+  accept 2040 "Underground Assault" lvl 15
 
 step Wilder Thistlenettle
-  accept 167 lvl 15
-  accept 168 lvl 14
+  accept 167 "Oh Brother..." lvl 15
+  accept 168 "Collecting Memories" lvl 14
 
 step Testing the Wells
-  complete 92742 map 1436 @56.6,18.7
+  zone map 1436
+  complete 92742 "Testing the Wells" map 1436 @56.6,18.7
 
 step Murloc Gills
-  complete 92744 map 1436 @35.1,17.5
+  complete 92744 "Murloc Gills" map 1436 @35.1,17.5
 
 step Wiley the Black
-  turnin 65
+  zone map 1433
+  turnin 65 "The Defias Brotherhood"
 
 step Alba Fairmoon
+  zone map 1436
   tip Leads to Destruction in Deadmines.
-  turnin 92742
-  turnin 92744
-  accept 92745 lvl 9
+  turnin 92742 "Testing the Wells"
+  turnin 92744 "Murloc Gills"
+  accept 92745 "The State of the Mines" lvl 9
 
 step Wiley the Black
+  zone map 1433
   tip Leads to The Defias Brotherhood, Red Silk Bandanas.
-  accept 132 lvl 14
+  accept 132 "The Defias Brotherhood" lvl 14
 
 step The State of the Mines
-  complete 92745 map 1436 @45.3,20
+  zone map 1436
+  complete 92745 "The State of the Mines" map 1436 @45.3,20
 
 step Alba Fairmoon
-  turnin 92745
+  turnin 92745 "The State of the Mines"
 
 step Gryan Stoutmantle
   tip Leads to The Defias Brotherhood, Red Silk Bandanas.
-  turnin 132
-  accept 135 lvl 14
+  turnin 132 "The Defias Brotherhood"
+  accept 135 "The Defias Brotherhood" lvl 14
 
 step Alba Fairmoon
   tip Leads to Destruction in Deadmines.
-  accept 92747 lvl 9
+  accept 92747 "Moonbrook Espionage" lvl 9
 
 step Moonbrook Espionage
-  complete 92747 map 1436 @43.1,68.8
+  complete 92747 "Moonbrook Espionage" map 1436 @43.1,68.8
 
 step Alba Fairmoon
-  turnin 92747
+  turnin 92747 "Moonbrook Espionage"
 
 step Master Mathias Shaw
+  zone map 1453
   tip Leads to The Defias Brotherhood, Red Silk Bandanas.
-  turnin 135
-  accept 141 lvl 14
+  turnin 135 "The Defias Brotherhood"
+  accept 141 "The Defias Brotherhood" lvl 14
 
 step Alba Fairmoon
+  zone map 1436
   tip Leads to Destruction in Deadmines.
-  accept 92748 lvl 9
+  accept 92748 "Explosive Consultation" lvl 9
 
 step Gryan Stoutmantle
-  turnin 141
+  turnin 141 "The Defias Brotherhood"
 
 step Sprite Jumpsprocket
+  zone map 1453
   tip Leads to Destruction in Deadmines.
-  turnin 92748
-  accept 92749 lvl 9
-  accept 92750 lvl 9
+  turnin 92748 "Explosive Consultation"
+  accept 92749 "A Dynamite Plan" lvl 9
+  accept 92750 "Detonation at a Distance" lvl 9
 
 step Gryan Stoutmantle
+  zone map 1436
   tip Leads to The Defias Brotherhood, Red Silk Bandanas.
-  accept 142 lvl 14
+  accept 142 "The Defias Brotherhood" lvl 14
 
 step The Defias Brotherhood
-  complete 142 map 1436 @45.1,69.3
+  complete 142 "The Defias Brotherhood" map 1436 @45.1,69.3
+
+step A Dynamite Plan
+  complete 92749 "A Dynamite Plan"
 
 step Gryan Stoutmantle
-  turnin 142
+  turnin 142 "The Defias Brotherhood"
 
 step Sprite Jumpsprocket
-  turnin 92749
+  zone map 1453
+  turnin 92749 "A Dynamite Plan"
 
 step Jasper Fel
   tip Leads to Destruction in Deadmines.
-  turnin 92750
-  accept 92751 lvl 9
+  turnin 92750 "Detonation at a Distance"
+  accept 92751 "Detonation at a Distance" lvl 9
 
 step The Defias Traitor
+  zone map 1436
   tip Leads to The Defias Brotherhood, Red Silk Bandanas.
-  accept 155 lvl 14
+  accept 155 "The Defias Brotherhood" lvl 14
 
 step The Defias Brotherhood
-  complete 155 map 1436 @42.5,71.5
+  complete 155 "The Defias Brotherhood" map 1436 @42.5,71.5
 
 step Gryan Stoutmantle
-  turnin 155
+  turnin 155 "The Defias Brotherhood"
 
 step Sprite Jumpsprocket
+  zone map 1453
   tip Leads to Destruction in Deadmines.
-  turnin 92751
-  accept 92752 lvl 9
+  turnin 92751 "Detonation at a Distance"
+  accept 92752 "Explosive Consultation" lvl 9
 
 step Gryan Stoutmantle
-  accept 166 lvl 14
+  zone map 1436
+  accept 166 "The Defias Brotherhood" lvl 14
 
 step Scout Riell
-  accept 214 lvl 14
+  accept 214 "Red Silk Bandanas" lvl 14
 
 step Alba Fairmoon
-  turnin 92752
-  accept 92753 lvl 9
+  turnin 92752 "Explosive Consultation"
+  accept 92753 "Destruction in Deadmines" lvl 9
 
 step The Deadmines
   enter "The Deadmines" map 1436 @42.5,71.7
 
 step Inside The Deadmines
-  complete 166
-  complete 167
-  complete 168
-  complete 214
-  complete 2040
-  complete 92753
+  complete 166 "The Defias Brotherhood"
+  complete 167 "Oh Brother..."
+  complete 168 "Collecting Memories"
+  complete 214 "Red Silk Bandanas"
+  complete 2040 "Underground Assault"
+  complete 92753 "Destruction in Deadmines"
 
 step Alba Fairmoon
-  turnin 92753
+  turnin 92753 "Destruction in Deadmines"
 
 step Gryan Stoutmantle
-  turnin 166
+  turnin 166 "The Defias Brotherhood"
 
 step Scout Riell
-  turnin 214
+  turnin 214 "Red Silk Bandanas"
 
 step Shoni the Shilent
-  turnin 2040
+  zone map 1453
+  turnin 2040 "Underground Assault"
 
 step Wilder Thistlenettle
-  turnin 167
-  turnin 168
+  turnin 167 "Oh Brother..."
+  turnin 168 "Collecting Memories"

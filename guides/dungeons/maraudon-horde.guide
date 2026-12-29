@@ -10,125 +10,137 @@ keywords dungeon quests, maraudon
 version 1
 
 step Olana Brighthoof
-  accept 96776 lvl 43
+  zone map 1412
+  accept 96776 "An'she's Radiance" lvl 43
 
 step Vark Battlescar
-  accept 7029 lvl 41
+  zone map 1443
+  accept 7029 "Vyletongue Corruption" lvl 41
 
 step Selendra
-  accept 7064 lvl 45
+  accept 7064 "Corruption of Earth and Seed" lvl 45
 
 step Cavindra
-  accept 7044 lvl 41
+  accept 7044 "Legends of Maraudon" lvl 41
 
 step Centaur Pariah
-  accept 7067 lvl 39
+  accept 7067 "The Pariah's Instructions" lvl 39
 
 step Willow
-  accept 7028 lvl 41
+  accept 7028 "Twisted Evils" lvl 41
 
 step Uthel'nay
-  accept 7068 lvl 39
+  zone map 1454
+  accept 7068 "Shadowshard Fragments" lvl 39
 
 step Shen'dralar Pylon
+  zone map 2652
   tip Leads to Rot and Regret.
-  accept 92914 object 577959 lvl 35
+  accept 92914 "Strange Pylons" object 577959 lvl 35
 
 step Strange Pylons
-  complete 92914 map 2652 @43.7,34.7
+  complete 92914 "Strange Pylons" map 2652 @43.7,34.7
 
 step Mordent Evenshade
   tip Leads to Rot and Regret.
-  turnin 92914
-  accept 96010 lvl 35
+  turnin 92914 "Strange Pylons"
+  accept 96010 "Fragments of the Pylons" lvl 35
 
 step Fragments of the Pylons
-  complete 96010 map 1443 @68.1,78.9
+  zone map 1443
+  complete 96010 "Fragments of the Pylons" map 1443 @68.1,78.9
 
 step Mordent Evenshade
+  zone map 2652
   tip Leads to Rot and Regret.
-  turnin 96010
-  accept 96018 lvl 35
+  turnin 96010 "Fragments of the Pylons"
+  accept 96018 "Powering the Pylons" lvl 35
 
 step Powering the Pylons
-  complete 96018 map 2652 @43.7,34.7
+  complete 96018 "Powering the Pylons" map 2652 @43.7,34.7
 
 step Mordent Evenshade
   tip Leads to Rot and Regret.
-  turnin 96018
-  accept 93016 lvl 35
+  turnin 96018 "Powering the Pylons"
+  accept 93016 "A Brief History Lesson" lvl 35
 
 step A Brief History Lesson
-  complete 93016 map 2652 @35.2,46.6
+  complete 93016 "A Brief History Lesson" map 2652 @35.2,46.6
 
 step Mordent Evenshade
   tip Leads to Rot and Regret.
-  turnin 93016
-  accept 93394 lvl 35
+  turnin 93016 "A Brief History Lesson"
+  accept 93394 "Meeting the Magister" lvl 35
 
 step Magister Kirandis
-  turnin 93394
+  turnin 93394 "Meeting the Magister"
 
 step Mithera
   tip Leads to Rot and Regret.
-  accept 93341 lvl 35
+  accept 93341 "Forlorn Gardens" lvl 35
 
 step Forlorn Gardens
-  complete 93341 map 2652 @70.3,79.7
+  complete 93341 "Forlorn Gardens" map 2652 @70.3,79.7
 
 step Mithera
   tip Leads to Rot and Regret.
-  turnin 93341
-  accept 93594 lvl 35
+  turnin 93341 "Forlorn Gardens"
+  accept 93594 "Word of the Woods" lvl 35
 
 step Woodwyrd
-  turnin 93594
-  accept 93404 lvl 35
+  turnin 93594 "Word of the Woods"
+  accept 93404 "Rot and Regret" lvl 35
 
 step Maraudon
+  zone map 1443
   enter "Maraudon" map 1443 @29.1,62.5
 
 step Inside Maraudon
-  accept 7066
-  complete 7028
-  complete 7029
-  complete 7044
-  complete 7064
-  complete 7066
-  complete 7067
-  complete 7068
-  complete 93404
-  complete 96776
-  turnin 7044
+  accept 7066 "Seed of Life"
+  complete 7028 "Twisted Evils"
+  complete 7029 "Vyletongue Corruption"
+  complete 7044 "Legends of Maraudon"
+  complete 7064 "Corruption of Earth and Seed"
+  complete 7067 "The Pariah's Instructions"
+  complete 7068 "Shadowshard Fragments"
+  complete 93404 "Rot and Regret"
+  complete 96776 "An'she's Radiance"
+  turnin 7044 "Legends of Maraudon"
 
 step Olana Brighthoof
-  turnin 96776
+  zone map 1412
+  turnin 96776 "An'she's Radiance"
 
 step Vark Battlescar
-  turnin 7029
+  zone map 1443
+  turnin 7029 "Vyletongue Corruption"
 
 step Selendra
-  turnin 7064
+  turnin 7064 "Corruption of Earth and Seed"
 
 step Centaur Pariah
-  turnin 7067
+  turnin 7067 "The Pariah's Instructions"
 
 step Willow
-  turnin 7028
+  turnin 7028 "Twisted Evils"
 
 step Keeper Remulos
-  turnin 7066
+  zone map 1450
+  turnin 7066 "Seed of Life"
 
 step Uthel'nay
-  turnin 7068
+  zone map 1454
+  turnin 7068 "Shadowshard Fragments"
 
 step Woodwyrd
-  turnin 93404
+  zone map 2652
+  turnin 93404 "Rot and Regret"
 
 step Maraudon, again
+  zone map 1443
   enter "Maraudon" map 1443 @29.1,62.5
 
 step Inside Maraudon
-  accept 7046
-  complete 7046
-  turnin 7046
+  accept 7046 "The Scepter of Celebras"
+  complete 7046 "The Scepter of Celebras"
+  turnin 7046 "The Scepter of Celebras"

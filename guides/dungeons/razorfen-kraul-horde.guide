@@ -10,30 +10,35 @@ keywords dungeon quests, razorfen kraul
 version 1
 
 step Mebok Mizzyrix
-  accept 1221 lvl 20
+  accept 1221 "Blueleaf Tubers" lvl 20
 
 step Auld Stonespire
-  accept 1102 lvl 29
+  zone map 1456
+  accept 1102 "A Vengeful Fate" lvl 29
 
 step Master Apothecary Faranell
-  accept 1109 lvl 30
+  zone map 1458
+  accept 1109 "Going, Going, Guano!" lvl 30
 
 step Razorfen Kraul
+  zone map 1413
   enter "Razorfen Kraul" map 1413 @42.9,90.2
 
 step Inside Razorfen Kraul
-  accept 1144
-  complete 1102
-  complete 1109
-  complete 1144
-  complete 1221
-  turnin 1144
+  accept 1144 "Willix the Importer"
+  complete 1102 "A Vengeful Fate"
+  complete 1109 "Going, Going, Guano!"
+  complete 1144 "Willix the Importer"
+  complete 1221 "Blueleaf Tubers"
+  turnin 1144 "Willix the Importer"
 
 step Mebok Mizzyrix
-  turnin 1221
+  turnin 1221 "Blueleaf Tubers"
 
 step Auld Stonespire
-  turnin 1102
+  zone map 1456
+  turnin 1102 "A Vengeful Fate"
 
 step Master Apothecary Faranell
-  turnin 1109
+  zone map 1458
+  turnin 1109 "Going, Going, Guano!"

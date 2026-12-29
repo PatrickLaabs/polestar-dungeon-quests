@@ -10,60 +10,70 @@ keywords dungeon quests, blackwing lair
 version 1
 
 step Baristolth of the Shifting Sands
+  zone map 1451
   tip Leads to Only One May Rise, Nefarius's Corruption.
-  accept 8286 lvl 60
+  accept 8286 "What Tomorrow Brings" lvl 60
 
 step What Tomorrow Brings
-  complete 8286 map 1446 @65.3,50
+  zone map 1446
+  complete 8286 "What Tomorrow Brings" map 1446 @65.3,50
 
 step Baristolth of the Shifting Sands
-  turnin 8286
-  accept 8288 lvl 60
+  zone map 1451
+  turnin 8286 "What Tomorrow Brings"
+  accept 8288 "Only One May Rise" lvl 60
 
 step Blackwing Lair
+  zone map 1428
   enter "Blackwing Lair" map 1428 @29.4,38.3
 
 step Inside Blackwing Lair
-  complete 8288
+  complete 8288 "Only One May Rise"
 
 step Baristolth of the Shifting Sands
+  zone map 1451
   tip Leads to Nefarius's Corruption.
-  turnin 8288
-  accept 8301 lvl 60
+  turnin 8288 "Only One May Rise"
+  accept 8301 "The Path of the Righteous" lvl 60
 
 step The Path of the Righteous
-  complete 8301 map 1451 @23.6,60.1
+  complete 8301 "The Path of the Righteous" map 1451 @23.6,60.1
 
 step Baristolth of the Shifting Sands
   tip Leads to Nefarius's Corruption.
-  turnin 8301
-  accept 8303 lvl 60
+  turnin 8301 "The Path of the Righteous"
+  accept 8303 "Anachronos" lvl 60
 
 step Anachronos
+  zone map 1446
   tip Leads to Nefarius's Corruption.
-  turnin 8303
-  accept 8305 lvl 60
+  turnin 8303 "Anachronos"
+  accept 8305 "Long Forgotten Memories" lvl 60
 
 step Crystalline Tear
+  zone map 1451
   tip Leads to Nefarius's Corruption.
-  turnin 8305 object 180633
-  accept 8519 object 180633 lvl 60
+  turnin 8305 "Long Forgotten Memories" object 180633
+  accept 8519 "A Pawn on the Eternal Board" object 180633 lvl 60
 
 step A Pawn on the Eternal Board
-  complete 8519 map 1451 @29,92.1
+  complete 8519 "A Pawn on the Eternal Board" map 1451 @29,92.1
 
 step Anachronos
+  zone map 1446
   tip Leads to Nefarius's Corruption.
-  turnin 8519
-  accept 8555 lvl 60
-  turnin 8555
+  turnin 8519 "A Pawn on the Eternal Board"
+  accept 8555 "The Charge of the Dragonflights" lvl 60
+  turnin 8555 "The Charge of the Dragonflights"
 
 step Blackwing Lair, again
+  zone map 1428
   enter "Blackwing Lair" map 1428 @29.4,38.3
 
 step Inside Blackwing Lair
-  accept 8730
-  complete 8730
+  accept 8730 "Nefarius's Corruption"
+  complete 8730 "Nefarius's Corruption"
 
 step Anachronos
-  turnin 8730
+  zone map 1446
+  turnin 8730 "Nefarius's Corruption"

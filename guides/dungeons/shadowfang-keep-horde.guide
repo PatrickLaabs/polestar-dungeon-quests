@@ -10,25 +10,27 @@ keywords dungeon quests, shadowfang keep
 version 1
 
 step High Executor Hadrec
-  accept 1098 lvl 18
+  accept 1098 "Deathstalkers in Shadowfang" lvl 18
 
 step Dalar Dawnweaver
-  accept 1014 lvl 18
+  accept 1014 "Arugal Must Die" lvl 18
 
 step Keeper Bel'dugur
-  accept 1013 lvl 16
+  zone map 1458
+  accept 1013 "The Book of Ur" lvl 16
 
 step Shadowfang Keep
+  zone map 1421
   enter "Shadowfang Keep" map 1421 @44.8,67.8
 
 step Inside Shadowfang Keep
-  complete 1013
-  complete 1014
-  complete 1098
-  turnin 1098
+  turnin 1098 "Deathstalkers in Shadowfang"
+  complete 1013 "The Book of Ur"
+  complete 1014 "Arugal Must Die"
 
 step Dalar Dawnweaver
-  turnin 1014
+  turnin 1014 "Arugal Must Die"
 
 step Keeper Bel'dugur
-  turnin 1013
+  zone map 1458
+  turnin 1013 "The Book of Ur"

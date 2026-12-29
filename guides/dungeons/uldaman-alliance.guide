@@ -10,193 +10,206 @@ keywords dungeon quests, uldaman
 version 1
 
 step Rigglefuzz
-  accept 2418 lvl 30
+  accept 2418 "Power Stones" lvl 30
 
 step Theldurin the Lost
-  accept 709 lvl 30
+  accept 709 "Solution to Doom" lvl 30
 
 step Crumpled Map
   tip Leads to A Sign of Hope, Amulet of Secrets, The Lost Tablets of Will.
-  accept 720 object 2868 lvl 35
+  accept 720 "A Sign of Hope" object 2868 lvl 35
 
 step Ghak Healtouch
+  zone map 1432
   tip Leads to Uldaman Reagent Run.
-  accept 2500 lvl 36
+  accept 2500 "Badlands Reagent Run" lvl 36
 
 step Prospector Ironband
   tip Leads to Agmond's Fate.
-  accept 738 lvl 30
+  accept 738 "Find Agmond" lvl 30
 
 step Krom Stoutarm
-  accept 1360 lvl 33
+  zone map 1455
+  accept 1360 "Reclaimed Treasures" lvl 33
 
 step Prospector Stormpike
-  accept 2398 lvl 35
+  accept 2398 "The Lost Dwarves" lvl 35
 
 step Badlands Reagent Run
-  complete 2500 map 1418 @16.2,60.1
+  zone map 1418
+  complete 2500 "Badlands Reagent Run" map 1418 @16.2,60.1
 
 step Battered Dwarven Skeleton
-  turnin 738 object 2875
+  turnin 738 "Find Agmond" object 2875
 
 step Prospector Ryedol
-  turnin 720
+  turnin 720 "A Sign of Hope"
 
 step Ghak Healtouch
-  turnin 2500
-  accept 17 lvl 38
+  zone map 1432
+  turnin 2500 "Badlands Reagent Run"
+  accept 17 "Uldaman Reagent Run" lvl 38
 
 step Battered Dwarven Skeleton
+  zone map 1418
   tip Leads to Agmond's Fate.
-  accept 739 object 2875 lvl 30
+  accept 739 "Murdaloc" object 2875 lvl 30
 
 step Prospector Ryedol
-  accept 721 lvl 35
+  accept 721 "A Sign of Hope" lvl 35
 
 step Murdaloc
-  complete 739 map 1418 @49.6,66.3
+  complete 739 "Murdaloc" map 1418 @49.6,66.3
 
 step Prospector Ironband
-  turnin 739
-  accept 704 lvl 30
+  zone map 1432
+  turnin 739 "Murdaloc"
+  accept 704 "Agmond's Fate" lvl 30
 
 step Uldaman
+  zone map 1418
   enter "Uldaman" map 1418 @67.8,44.4
 
 step Inside Uldaman
-  accept 2198 item 7666 -- Starts from Shattered Necklace
-  accept 2240
-  accept 2278
-  complete 17
-  complete 704
-  complete 709
-  complete 721
-  complete 1360
-  complete 2198
-  complete 2240
-  complete 2278
-  complete 2398
-  complete 2418
-  turnin 2278 object 131474
-  turnin 2398
+  turnin 2398 "The Lost Dwarves"
+  accept 2198 "The Shattered Necklace" item 7666 -- Starts from Shattered Necklace
+  accept 2240 "The Hidden Chamber"
+  accept 2278 "The Platinum Discs"
+  complete 17 "Uldaman Reagent Run"
+  complete 704 "Agmond's Fate"
+  complete 709 "Solution to Doom"
+  complete 1360 "Reclaimed Treasures"
+  complete 2240 "The Hidden Chamber"
+  complete 2278 "The Platinum Discs"
+  complete 2418 "Power Stones"
+  turnin 2278 "The Platinum Discs" object 131474
 
 step Hammertoe Grez
-  turnin 721
+  turnin 721 "A Sign of Hope"
 
 step Rigglefuzz
-  turnin 2418
+  turnin 2418 "Power Stones"
 
 step Theldurin the Lost
-  turnin 709
+  turnin 709 "Solution to Doom"
 
 step Ghak Healtouch
-  turnin 17
+  zone map 1432
+  turnin 17 "Uldaman Reagent Run"
 
 step Prospector Ironband
-  turnin 704
+  turnin 704 "Agmond's Fate"
 
 step Talvash del Kissel
-  turnin 2198
+  zone map 1455
+  turnin 2198 "The Shattered Necklace"
 
 step Krom Stoutarm
-  turnin 1360
+  turnin 1360 "Reclaimed Treasures"
 
 step Prospector Stormpike
-  turnin 2240
+  turnin 2240 "The Hidden Chamber"
 
 step Talvash del Kissel
-  accept 2199 lvl 37
+  accept 2199 "Lore for a Price" lvl 37
 
 step Hammertoe Grez
-  accept 722 lvl 35
+  zone map 1418
+  accept 722 "Amulet of Secrets" lvl 35
 
 step Uldaman, again
   enter "Uldaman" map 1418 @67.8,44.4
 
 step Inside Uldaman
-  accept 2279
-  complete 722
-  complete 2199
-  complete 2279
+  accept 2279 "The Platinum Discs"
+  complete 722 "Amulet of Secrets"
+  complete 2199 "Lore for a Price"
 
 step Hammertoe Grez
-  turnin 722
+  turnin 722 "Amulet of Secrets"
 
 step Talvash del Kissel
-  turnin 2199
+  zone map 1455
+  turnin 2199 "Lore for a Price"
 
 step High Explorer Magellas
-  turnin 2279
+  turnin 2279 "The Platinum Discs"
 
 step Talvash del Kissel
-  accept 2200 lvl 37
+  accept 2200 "Back to Uldaman" lvl 37
 
 step Hammertoe Grez
+  zone map 1418
   tip Leads to The Lost Tablets of Will.
-  accept 723 lvl 35
+  accept 723 "Prospect of Faith" lvl 35
 
 step Prospector Ryedol
   tip Leads to The Lost Tablets of Will.
-  turnin 723
-  accept 724 lvl 35
+  turnin 723 "Prospect of Faith"
+  accept 724 "Prospect of Faith" lvl 35
 
 step Historian Karnik
+  zone map 1455
   tip Leads to The Lost Tablets of Will.
-  turnin 724
-  accept 725 lvl 35
+  turnin 724 "Prospect of Faith"
+  accept 725 "Passing Word of a Threat" lvl 35
 
 step Advisor Belgrum
   tip Leads to The Lost Tablets of Will.
-  turnin 725
-  accept 726 lvl 35
+  turnin 725 "Passing Word of a Threat"
+  accept 726 "Passing Word of a Threat" lvl 35
 
 step Historian Karnik
   tip Leads to The Lost Tablets of Will.
-  turnin 726
-  accept 762 lvl 35
+  turnin 726 "Passing Word of a Threat"
+  accept 762 "An Ambassador of Evil" lvl 35
 
 step An Ambassador of Evil
-  complete 762 map 1418 @42.1,28.9
+  zone map 1418
+  complete 762 "An Ambassador of Evil" map 1418 @42.1,28.9
 
 step Advisor Belgrum
-  turnin 762
-  accept 1139 lvl 35
+  zone map 1455
+  turnin 762 "An Ambassador of Evil"
+  accept 1139 "The Lost Tablets of Will" lvl 35
 
 step Uldaman, again
+  zone map 1418
   enter "Uldaman" map 1418 @67.8,44.4
 
 step Inside Uldaman
-  complete 1139
-  complete 2200
-  turnin 2200
+  turnin 2200 "Back to Uldaman"
+  complete 1139 "The Lost Tablets of Will"
 
 step Advisor Belgrum
-  turnin 1139
+  zone map 1455
+  turnin 1139 "The Lost Tablets of Will"
+
+step Uldaman, again
+  zone map 1418
+  enter "Uldaman" map 1418 @67.8,44.4
+
+step Inside Uldaman
+  accept 2201 "Find the Gems"
+  complete 2201 "Find the Gems"
+  turnin 2201 "Find the Gems" object 112877
 
 step Uldaman, again
   enter "Uldaman" map 1418 @67.8,44.4
 
 step Inside Uldaman
-  accept 2201
-  complete 2201
-  turnin 2201 object 112877
-
-step Uldaman, again
-  enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  accept 2204
-  complete 2204
+  accept 2204 "Restoring the Necklace"
+  complete 2204 "Restoring the Necklace"
 
 step Talvash del Kissel
-  turnin 2204
-  accept 2361 lvl 37
+  zone map 1455
+  turnin 2204 "Restoring the Necklace"
+  accept 2361 "Restoring the Necklace" lvl 37
 
 step Uldaman, again
+  zone map 1418
   enter "Uldaman" map 1418 @67.8,44.4
 
-step Inside Uldaman
-  complete 2361
-
 step Talvash del Kissel
-  turnin 2361
+  zone map 1455
+  turnin 2361 "Restoring the Necklace"

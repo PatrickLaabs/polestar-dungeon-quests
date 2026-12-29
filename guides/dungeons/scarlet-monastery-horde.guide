@@ -10,102 +10,117 @@ keywords dungeon quests, scarlet monastery
 version 1
 
 step Dorn Plainstalker
+  zone map 1441
   tip Leads to Test of Lore.
-  accept 1149 lvl 25
+  accept 1149 "Test of Faith" lvl 25
 
 step Sage Truthseeker
   only Orc,Skyborne,Tauren,Troll
-  accept 1049 lvl 28
+  zone map 1456
+  accept 1049 "Compendium of the Fallen" lvl 28
 
 step Master Apothecary Faranell
+  zone map 1458
   tip Leads to Hearts of Zeal.
-  accept 1109 lvl 30
+  accept 1109 "Going, Going, Guano!" lvl 30
 
 step Varimathras
-  accept 1048 lvl 33
+  accept 1048 "Into The Scarlet Monastery" lvl 33
 
 step Razorfen Kraul
+  zone map 1413
   tip Going, Going, Guano! is done in Razorfen Kraul.
   enter "Razorfen Kraul" map 1413 @42.9,90.2
 
 step Inside Razorfen Kraul
-  complete 1109
+  complete 1109 "Going, Going, Guano!"
 
 step Dorn Plainstalker
-  turnin 1149
+  zone map 1441
+  turnin 1149 "Test of Faith"
 
 step Master Apothecary Faranell
-  turnin 1109
-  accept 1113 lvl 30
+  zone map 1458
+  turnin 1109 "Going, Going, Guano!"
+  accept 1113 "Hearts of Zeal" lvl 30
 
 step Dorn Plainstalker
+  zone map 1441
   tip Leads to Test of Lore.
-  accept 1150 lvl 25
+  accept 1150 "Test of Endurance" lvl 25
 
 step Test of Endurance
-  complete 1150 map 1441 @26.3,55.5
+  complete 1150 "Test of Endurance" map 1441 @26.3,55.5
 
 step Dorn Plainstalker
   tip Leads to Test of Lore.
-  turnin 1150
-  accept 1151 lvl 25
+  turnin 1150 "Test of Endurance"
+  accept 1151 "Test of Strength" lvl 25
 
 step Test of Strength
-  complete 1151 map 1441 @17.1,38.1
+  complete 1151 "Test of Strength" map 1441 @17.1,38.1
 
 step Dorn Plainstalker
   tip Leads to Test of Lore.
-  turnin 1151
-  accept 1152 lvl 25
+  turnin 1151 "Test of Strength"
+  accept 1152 "Test of Lore" lvl 25
 
 step Braug Dimspirit
+  zone map 1442
   tip Leads to Test of Lore.
-  turnin 1152
-  accept 1154 lvl 25
+  turnin 1152 "Test of Lore"
+  accept 1154 "Test of Lore" lvl 25
 
 step Test of Lore
-  complete 1154 map 1440 @75.6,74.4
+  zone map 1440
+  complete 1154 "Test of Lore" map 1440 @75.6,74.4
 
 step Braug Dimspirit
+  zone map 1442
   tip Leads to Test of Lore.
-  turnin 1154
-  accept 6627 lvl 25
+  turnin 1154 "Test of Lore"
+  accept 6627 "Test of Lore" lvl 25
 
 step Test of Lore
-  complete 6627 map 1442 @78.8,45.7
+  complete 6627 "Test of Lore" map 1442 @78.8,45.7
 
 step Braug Dimspirit
   tip Leads to Test of Lore.
-  turnin 6627
-  accept 1159 lvl 25
+  turnin 6627 "Test of Lore"
+  accept 1159 "Test of Lore" lvl 25
 
 step Parqual Fintallas
-  turnin 1159
-  accept 1160 lvl 25
+  zone map 1458
+  turnin 1159 "Test of Lore"
+  accept 1160 "Test of Lore" lvl 25
 
 step Scarlet Monastery
+  zone map 1420
   enter "Scarlet Monastery" map 1420 @82.6,33.8
 
 step Inside Scarlet Monastery
-  accept 1051
-  complete 1048
-  complete 1049 only Orc,Skyborne,Tauren,Troll
-  complete 1051
-  complete 1113
-  complete 1160
+  accept 1051 "Vorrel's Revenge"
+  complete 1048 "Into The Scarlet Monastery"
+  complete 1049 "Compendium of the Fallen" only Orc,Skyborne,Tauren,Troll
+  complete 1051 "Vorrel's Revenge"
+  complete 1113 "Hearts of Zeal"
+  complete 1160 "Test of Lore"
 
 step Monika Sengutz
-  turnin 1051
+  zone map 1424
+  turnin 1051 "Vorrel's Revenge"
 
 step Sage Truthseeker
   only Orc,Skyborne,Tauren,Troll
-  turnin 1049
+  zone map 1456
+  turnin 1049 "Compendium of the Fallen"
 
 step Master Apothecary Faranell
-  turnin 1113
+  zone map 1458
+  turnin 1113 "Hearts of Zeal"
 
 step Varimathras
-  turnin 1048
+  turnin 1048 "Into The Scarlet Monastery"
 
 step Parqual Fintallas
-  turnin 1160
+  turnin 1160 "Test of Lore"

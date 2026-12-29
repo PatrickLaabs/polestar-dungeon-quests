@@ -10,98 +10,101 @@ keywords dungeon quests, excavation site wetlands
 version 1
 
 step Dorin Songblade
-  accept 95772 lvl 24
+  zone map 1433
+  accept 95772 "Songblade Search" lvl 24
 
 step James Halloran
+  zone map 1437
   tip Leads to Highland Hides.
-  accept 484 lvl 18
+  accept 484 "Young Crocolisk Skins" lvl 18
 
 step Caitlin Grassman
-  accept 95647 lvl 24
+  accept 95647 "Lost in the Thicket Things" lvl 24
 
 step Rethiel the Greenwarden
   tip Leads to Horrors in the Highland.
-  accept 276 lvl 20
+  accept 276 "Tramping Paws" lvl 20
 
 step Llana
-  accept 95737 lvl 24
+  zone map 1440
+  accept 95737 "Seeking Caitlin" lvl 24
 
 step Tramping Paws
-  complete 276 map 1437 @59.3,73
+  zone map 1437
+  complete 276 "Tramping Paws" map 1437 @59.3,73
 
 step Young Crocolisk Skins
-  complete 484 map 1437 @64.5,71.6
+  complete 484 "Young Crocolisk Skins" map 1437 @64.5,71.6
 
 step James Halloran
-  turnin 484
+  turnin 484 "Young Crocolisk Skins"
 
 step Rethiel the Greenwarden
   tip Leads to Horrors in the Highland.
-  turnin 276
-  accept 277 lvl 20
+  turnin 276 "Tramping Paws"
+  accept 277 "Fire Taboo" lvl 20
 
 step James Halloran
-  accept 98815 lvl 24
+  accept 98815 "Highland Hides" lvl 24
 
 step Fire Taboo
-  complete 277 map 1437 @34.9,31.1
+  complete 277 "Fire Taboo" map 1437 @34.9,31.1
 
 step Rethiel the Greenwarden
   tip Leads to Horrors in the Highland.
-  turnin 277
-  accept 275 lvl 20
+  turnin 277 "Fire Taboo"
+  accept 275 "Blisters on the Land" lvl 20
 
 step Blisters on the Land
-  complete 275 map 1437 @25.9,35.1
+  complete 275 "Blisters on the Land" map 1437 @25.9,35.1
 
 step Rethiel the Greenwarden
-  turnin 275
-  accept 95646 lvl 24
+  turnin 275 "Blisters on the Land"
+  accept 95646 "Horrors in the Highland" lvl 24
 
 step Excavation Site: Wetlands
   enter "Excavation Site: Wetlands" map 1437 @50.7,61.1
 
 step Inside Excavation Site: Wetlands
-  accept 95810 item 270865 -- Starts from Titan Relic
-  complete 95646
-  complete 95647
-  complete 95737
-  complete 95772
-  complete 95810
-  complete 98815
-  turnin 95647
-  turnin 95772
+  turnin 95772 "Songblade Search"
+  accept 95810 "Lost Relic Carry" item 270865 -- Starts from Titan Relic
+  complete 95646 "Horrors in the Highland"
+  complete 95647 "Lost in the Thicket Things"
+  complete 95810 "Lost Relic Carry"
+  complete 98815 "Highland Hides"
+  turnin 95647 "Lost in the Thicket Things"
 
 step James Halloran
-  turnin 98815
+  turnin 98815 "Highland Hides"
 
 step Caitlin Grassman
-  turnin 95737
+  turnin 95737 "Seeking Caitlin"
 
 step Prospector Whelgar
-  turnin 95810
+  turnin 95810 "Lost Relic Carry"
 
 step Rethiel the Greenwarden
-  turnin 95646
+  turnin 95646 "Horrors in the Highland"
 
 step Prospector Whelgar
-  accept 98824 lvl 24
+  accept 98824 "Prehistoric Prism" lvl 24
 
 step Excavation Site: Wetlands, again
   enter "Excavation Site: Wetlands" map 1437 @50.7,61.1
 
 step Inside Excavation Site: Wetlands
-  accept 95795
-  accept 95809
-  complete 95795
-  complete 95809
-  complete 98824
+  accept 95795 "Fallen in the Fen"
+  accept 95809 "Heartwoven"
+  complete 98824 "Prehistoric Prism"
 
 step Dorin Songblade
-  turnin 95795
+  zone map 1433
+  turnin 95795 "Fallen in the Fen"
 
 step Caitlin Grassman
-  turnin 95809
+  zone map 1437
+  turnin 95809 "Heartwoven"
 
 step High Explorer Magellas
-  turnin 98824
+  zone map 1455
+  turnin 98824 "Prehistoric Prism"

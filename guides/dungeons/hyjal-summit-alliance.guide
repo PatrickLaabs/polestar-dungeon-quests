@@ -13,22 +13,22 @@ step Hyjal Summit
   enter "Hyjal Summit" map 2482 @89.6,32.7
 
 step Inside Hyjal Summit
-  accept 93314
-  complete 93314
-  turnin 93314
+  accept 93314 "The Gods of the Summit"
+  complete 93314 "The Gods of the Summit"
+  turnin 93314 "The Gods of the Summit"
 
 step Hyjal Summit, again
   enter "Hyjal Summit" map 2482 @89.6,32.7
 
 step Inside Hyjal Summit
-  accept 99600
-  complete 99600
-  turnin 99600
+  accept 99600 "The Darkness Below"
+  complete 99600 "The Darkness Below"
+  turnin 99600 "The Darkness Below"
 
 step Hyjal Summit, again
   enter "Hyjal Summit" map 2482 @89.6,32.7
 
 step Inside Hyjal Summit
-  accept 99602
-  complete 99602
-  turnin 99602
+  accept 99602 "The Wild King Must Die"
+  complete 99602 "The Wild King Must Die"
+  turnin 99602 "The Wild King Must Die"

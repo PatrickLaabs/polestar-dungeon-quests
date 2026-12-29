@@ -11,170 +11,169 @@ version 1
 
 step Krom'rosh
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  accept 93786 lvl 35
-  accept 93787 lvl 36
+  accept 93786 "A Message in Blood" lvl 35
+  accept 93787 "Food for the Taking" lvl 36
 
 step A Message in Blood
-  complete 93786 map 2548 @45.8,80.9
+  complete 93786 "A Message in Blood" map 2548 @45.8,80.9
 
 step Food for the Taking
-  complete 93787 map 2548 @45.9,81.6
+  complete 93787 "Food for the Taking" map 2548 @45.9,81.6
 
 step Krom'rosh
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 93786
-  turnin 93787
-  accept 94483 lvl 36
+  turnin 93786 "A Message in Blood"
+  turnin 93787 "Food for the Taking"
+  accept 94483 "Show Them How It's Done" lvl 36
 
 step Show Them How It's Done
-  complete 94483 map 2548 @47.8,67.2
+  complete 94483 "Show Them How It's Done" map 2548 @47.8,67.2
 
 step Krom'rosh
-  turnin 94483
+  turnin 94483 "Show Them How It's Done"
 
 step Tran'gul
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  accept 94672 lvl 36
-  accept 94680 lvl 36
+  accept 94672 "Encroaching Twilight" lvl 36
+  accept 94680 "Twilight Missives" lvl 36
 
 step Encroaching Twilight
-  complete 94672 map 2548 @48.4,47.9
+  complete 94672 "Encroaching Twilight" map 2548 @48.4,47.9
 
 step Twilight Missives
-  complete 94680 map 2548 @47.3,47.9
+  complete 94680 "Twilight Missives" map 2548 @47.3,47.9
 
 step Tran'gul
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 94672
-  turnin 94680
-  accept 94727 lvl 36
+  turnin 94672 "Encroaching Twilight"
+  turnin 94680 "Twilight Missives"
+  accept 94727 "Digging for Answers" lvl 36
 
 step Digging for Answers
-  complete 94727 map 2548 @50,47
+  complete 94727 "Digging for Answers" map 2548 @50,47
 
 step Clubtoe
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 94727
-  accept 95417 lvl 36
-  accept 95602 lvl 36
+  turnin 94727 "Digging for Answers"
+  accept 95417 "The Purple Ones" lvl 36
+  accept 95602 "Sickening Lights" lvl 36
 
 step Sickening Lights
-  complete 95602 map 2548 @47.3,50.1
+  complete 95602 "Sickening Lights" map 2548 @47.3,50.1
 
 step Clubtoe
-  turnin 95602
+  turnin 95602 "Sickening Lights"
 
 step Twilight Brute
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 95417
-  accept 95601 lvl 36
+  turnin 95417 "The Purple Ones"
+  accept 95601 "The Purple Ones" lvl 36
 
 step The Purple Ones
-  complete 95601 map 2548 @47.9,50
+  complete 95601 "The Purple Ones" map 2548 @47.9,50
 
 step Clubtoe
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 95601
-  accept 95427 lvl 36
+  turnin 95601 "The Purple Ones"
+  accept 95427 "Twilight No More!" lvl 36
 
 step Twilight No More!
-  complete 95427 map 2548 @44.9,51.2
+  complete 95427 "Twilight No More!" map 2548 @44.9,51.2
 
 step Clubtoe
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 95427
-  accept 95418 lvl 36
+  turnin 95427 "Twilight No More!"
+  accept 95418 "Spread the Word" lvl 36
 
 step Tran'gul
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 95418
-  accept 95420 lvl 36
+  turnin 95418 "Spread the Word"
+  accept 95420 "Land of Giants" lvl 36
 
 step Clugfist
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 95420
-  accept 95424 lvl 36
-  accept 95425 lvl 36
+  turnin 95420 "Land of Giants"
+  accept 95424 "Might Makes Right" lvl 36
+  accept 95425 "Unworthy Champion" lvl 36
 
 step Might Makes Right
-  complete 95424 map 2548 @76.1,28.5
+  complete 95424 "Might Makes Right" map 2548 @76.1,28.5
 
 step Unworthy Champion
-  complete 95425 map 2548 @73.9,26.7
+  complete 95425 "Unworthy Champion" map 2548 @73.9,26.7
 
 step Clugfist
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 95424
-  turnin 95425
-  accept 95428 lvl 36
+  turnin 95424 "Might Makes Right"
+  turnin 95425 "Unworthy Champion"
+  accept 95428 "Clugfist's Decree" lvl 36
 
 step Krom'rosh
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 95428
-  accept 94744 lvl 38
+  turnin 95428 "Clugfist's Decree"
+  accept 94744 "The Wayward Warrior" lvl 38
 
 step Da'grosh
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 94744
-  accept 94745 lvl 38
-  accept 94748 lvl 38
+  turnin 94744 "The Wayward Warrior"
+  accept 94745 "Carving a Path" lvl 38
+  accept 94748 "Break Their Chains" lvl 38
 
 step Carving a Path
-  complete 94745 map 2548 @29.4,43.2
+  complete 94745 "Carving a Path" map 2548 @29.4,43.2
 
 step Break Their Chains
-  complete 94748 map 2548 @28.1,42.4
+  complete 94748 "Break Their Chains" map 2548 @28.1,42.4
 
 step Da'grosh
   tip Leads to Eye of Mugg, Tome of Twilight, A Token of Vengeance.
-  turnin 94745
-  turnin 94748
-  accept 94768 lvl 38
+  turnin 94745 "Carving a Path"
+  turnin 94748 "Break Their Chains"
+  accept 94768 "Bring Me His Head" lvl 38
 
 step Bring Me His Head
-  complete 94768 map 2548 @25.9,44.2
+  complete 94768 "Bring Me His Head" map 2548 @25.9,44.2
 
 step Da'grosh
   tip Leads to Eye of Mugg, Tome of Twilight.
-  turnin 94768
-  accept 94975 lvl 38
-  accept 95278 lvl 38
+  turnin 94768 "Bring Me His Head"
+  accept 94975 "A Token of Vengeance" lvl 38
+  accept 95278 "It Is Time, Brother..." lvl 38
 
 step Krom'rosh
-  turnin 95278
-  accept 94968 lvl 40
+  turnin 95278 "It Is Time, Brother..."
+  accept 94968 "Eye of Mugg" lvl 40
 
 step Tran'gul
-  accept 94972 lvl 39
+  accept 94972 "Tome of Twilight" lvl 39
 
 step Krol'dok Stronghold
   enter "Krol'dok Stronghold" map 2548 @37.5,38.2
 
 step Inside Krol'dok Stronghold
-  accept 94973 item 267137 -- Starts from Krol'dok Moulding
-  complete 94968
-  complete 94972
-  complete 94973
-  complete 94975
+  accept 94973 "Krol'dok Moulding" item 267137 -- Starts from Krol'dok Moulding
+  complete 94968 "Eye of Mugg"
+  complete 94972 "Tome of Twilight"
+  complete 94975 "A Token of Vengeance"
 
 step Da'grosh
-  turnin 94975
+  turnin 94975 "A Token of Vengeance"
 
 step Krom'rosh
-  turnin 94968
+  turnin 94968 "Eye of Mugg"
 
 step Tran'gul
-  turnin 94972
+  turnin 94972 "Tome of Twilight"
 
 step Kreza Darkthorn
-  turnin 94973
-  accept 94974 lvl 38
+  turnin 94973 "Krol'dok Moulding"
+  accept 94974 "Key Ingredients" lvl 38
 
 step Krol'dok Stronghold, again
   enter "Krol'dok Stronghold" map 2548 @37.5,38.2
 
 step Inside Krol'dok Stronghold
-  complete 94974
+  complete 94974 "Key Ingredients"
 
 step Kreza Darkthorn
-  turnin 94974
+  turnin 94974 "Key Ingredients"

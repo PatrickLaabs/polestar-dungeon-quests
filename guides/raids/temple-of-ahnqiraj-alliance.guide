@@ -11,237 +11,286 @@ version 1
 
 step Warden Haro
   only Warrior
-  accept 8558 lvl 60
+  zone map 1451
+  accept 8558 "Sickle of Unyielding Strength" lvl 60
 
 step Warden Haro
   only Priest
-  accept 8705 lvl 60
+  zone map 1451
+  accept 8705 "Gavel of Infinite Wisdom" lvl 60
 
 step Warden Haro
   only Mage
-  accept 8707 lvl 60
+  zone map 1451
+  accept 8707 "Blade of Vaulted Secrets" lvl 60
 
 step Warden Haro
   only Druid
-  accept 8708 lvl 60
+  zone map 1451
+  accept 8708 "Mace of Unending Life" lvl 60
 
 step Warden Haro
   only Rogue
-  accept 8709 lvl 60
+  zone map 1451
+  accept 8709 "Dagger of Veiled Shadows" lvl 60
 
 step Warden Haro
   only Warlock
-  accept 8710 lvl 60
+  zone map 1451
+  accept 8710 "Kris of Unspoken Names" lvl 60
 
 step Warden Haro
   only Paladin
-  accept 8711 lvl 60
+  zone map 1451
+  accept 8711 "Blade of Eternal Justice" lvl 60
 
 step Warden Haro
   only Hunter
-  accept 8712 lvl 60
+  zone map 1451
+  accept 8712 "Scythe of the Unseen Path" lvl 60
 
 step Keyl Swiftclaw
   only Warrior
-  accept 8557 lvl 60
+  zone map 1451
+  accept 8557 "Drape of Unyielding Strength" lvl 60
 
 step Keyl Swiftclaw
   only Priest
-  accept 8689 lvl 60
+  zone map 1451
+  accept 8689 "Shroud of Infinite Wisdom" lvl 60
 
 step Keyl Swiftclaw
   only Mage
-  accept 8691 lvl 60
+  zone map 1451
+  accept 8691 "Drape of Vaulted Secrets" lvl 60
 
 step Keyl Swiftclaw
   only Druid
-  accept 8692 lvl 60
+  zone map 1451
+  accept 8692 "Cloak of Unending Life" lvl 60
 
 step Keyl Swiftclaw
   only Rogue
-  accept 8693 lvl 60
+  zone map 1451
+  accept 8693 "Cloak of Veiled Shadows" lvl 60
 
 step Keyl Swiftclaw
   only Warlock
-  accept 8694 lvl 60
+  zone map 1451
+  accept 8694 "Shroud of Unspoken Names" lvl 60
 
 step Keyl Swiftclaw
   only Paladin
-  accept 8695 lvl 60
+  zone map 1451
+  accept 8695 "Cape of Eternal Justice" lvl 60
 
 step Keyl Swiftclaw
   only Hunter
-  accept 8696 lvl 60
+  zone map 1451
+  accept 8696 "Cloak of the Unseen Path" lvl 60
 
 step Windcaller Yessendra
   only Warrior
-  accept 8556 lvl 60
+  zone map 1451
+  accept 8556 "Signet of Unyielding Strength" lvl 60
 
 step Windcaller Yessendra
   only Priest
-  accept 8697 lvl 60
+  zone map 1451
+  accept 8697 "Ring of Infinite Wisdom" lvl 60
 
 step Windcaller Yessendra
   only Mage
-  accept 8699 lvl 60
+  zone map 1451
+  accept 8699 "Band of Vaulted Secrets" lvl 60
 
 step Windcaller Yessendra
   only Druid
-  accept 8700 lvl 60
+  zone map 1451
+  accept 8700 "Band of Unending Life" lvl 60
 
 step Windcaller Yessendra
   only Rogue
-  accept 8701 lvl 60
+  zone map 1451
+  accept 8701 "Band of Veiled Shadows" lvl 60
 
 step Windcaller Yessendra
   only Warlock
-  accept 8702 lvl 60
+  zone map 1451
+  accept 8702 "Ring of Unspoken Names" lvl 60
 
 step Windcaller Yessendra
   only Paladin
-  accept 8703 lvl 60
+  zone map 1451
+  accept 8703 "Ring of Eternal Justice" lvl 60
 
 step Windcaller Yessendra
   only Hunter
-  accept 8704 lvl 60
+  zone map 1451
+  accept 8704 "Signet of the Unseen Path" lvl 60
 
 step Temple of Ahn'Qiraj
+  zone map 1451
   enter "Temple of Ahn'Qiraj" map 1451 @28.6,92.3
 
 step Inside Temple of Ahn'Qiraj
-  accept 8579
-  accept 8801 item 21221 -- Starts from Eye of C'Thun
-  complete 8556 only Warrior
-  complete 8557 only Warrior
-  complete 8558 only Warrior
-  complete 8579
-  complete 8689 only Priest
-  complete 8691 only Mage
-  complete 8692 only Druid
-  complete 8693 only Rogue
-  complete 8694 only Warlock
-  complete 8695 only Paladin
-  complete 8696 only Hunter
-  complete 8697 only Priest
-  complete 8699 only Mage
-  complete 8700 only Druid
-  complete 8701 only Rogue
-  complete 8702 only Warlock
-  complete 8703 only Paladin
-  complete 8704 only Hunter
-  complete 8705 only Priest
-  complete 8707 only Mage
-  complete 8708 only Druid
-  complete 8709 only Rogue
-  complete 8710 only Warlock
-  complete 8711 only Paladin
-  complete 8712 only Hunter
-  complete 8801
-  turnin 8579
-  turnin 8801
+  turnin 8801 "C'Thun's Legacy"
+  accept 8579 "Mortal Champions"
+  accept 8801 "C'Thun's Legacy" item 21221 -- Starts from Eye of C'Thun
+  complete 8556 "Signet of Unyielding Strength" only Warrior
+  complete 8557 "Drape of Unyielding Strength" only Warrior
+  complete 8558 "Sickle of Unyielding Strength" only Warrior
+  complete 8579 "Mortal Champions"
+  complete 8689 "Shroud of Infinite Wisdom" only Priest
+  complete 8691 "Drape of Vaulted Secrets" only Mage
+  complete 8692 "Cloak of Unending Life" only Druid
+  complete 8693 "Cloak of Veiled Shadows" only Rogue
+  complete 8694 "Shroud of Unspoken Names" only Warlock
+  complete 8695 "Cape of Eternal Justice" only Paladin
+  complete 8696 "Cloak of the Unseen Path" only Hunter
+  complete 8697 "Ring of Infinite Wisdom" only Priest
+  complete 8699 "Band of Vaulted Secrets" only Mage
+  complete 8700 "Band of Unending Life" only Druid
+  complete 8701 "Band of Veiled Shadows" only Rogue
+  complete 8702 "Ring of Unspoken Names" only Warlock
+  complete 8703 "Ring of Eternal Justice" only Paladin
+  complete 8704 "Signet of the Unseen Path" only Hunter
+  complete 8705 "Gavel of Infinite Wisdom" only Priest
+  complete 8707 "Blade of Vaulted Secrets" only Mage
+  complete 8708 "Mace of Unending Life" only Druid
+  complete 8709 "Dagger of Veiled Shadows" only Rogue
+  complete 8710 "Kris of Unspoken Names" only Warlock
+  complete 8711 "Blade of Eternal Justice" only Paladin
+  complete 8712 "Scythe of the Unseen Path" only Hunter
+  turnin 8579 "Mortal Champions"
 
 step Warden Haro
   only Warrior
-  turnin 8558
+  zone map 1451
+  turnin 8558 "Sickle of Unyielding Strength"
 
 step Warden Haro
   only Priest
-  turnin 8705
+  zone map 1451
+  turnin 8705 "Gavel of Infinite Wisdom"
 
 step Warden Haro
   only Mage
-  turnin 8707
+  zone map 1451
+  turnin 8707 "Blade of Vaulted Secrets"
 
 step Warden Haro
   only Druid
-  turnin 8708
+  zone map 1451
+  turnin 8708 "Mace of Unending Life"
 
 step Warden Haro
   only Rogue
-  turnin 8709
+  zone map 1451
+  turnin 8709 "Dagger of Veiled Shadows"
 
 step Warden Haro
   only Warlock
-  turnin 8710
+  zone map 1451
+  turnin 8710 "Kris of Unspoken Names"
 
 step Warden Haro
   only Paladin
-  turnin 8711
+  zone map 1451
+  turnin 8711 "Blade of Eternal Justice"
 
 step Warden Haro
   only Hunter
-  turnin 8712
+  zone map 1451
+  turnin 8712 "Scythe of the Unseen Path"
 
 step Keyl Swiftclaw
   only Warrior
-  turnin 8557
+  zone map 1451
+  turnin 8557 "Drape of Unyielding Strength"
 
 step Keyl Swiftclaw
   only Priest
-  turnin 8689
+  zone map 1451
+  turnin 8689 "Shroud of Infinite Wisdom"
 
 step Keyl Swiftclaw
   only Mage
-  turnin 8691
+  zone map 1451
+  turnin 8691 "Drape of Vaulted Secrets"
 
 step Keyl Swiftclaw
   only Druid
-  turnin 8692
+  zone map 1451
+  turnin 8692 "Cloak of Unending Life"
 
 step Keyl Swiftclaw
   only Rogue
-  turnin 8693
+  zone map 1451
+  turnin 8693 "Cloak of Veiled Shadows"
 
 step Keyl Swiftclaw
   only Warlock
-  turnin 8694
+  zone map 1451
+  turnin 8694 "Shroud of Unspoken Names"
 
 step Keyl Swiftclaw
   only Paladin
-  turnin 8695
+  zone map 1451
+  turnin 8695 "Cape of Eternal Justice"
 
 step Keyl Swiftclaw
   only Hunter
-  turnin 8696
+  zone map 1451
+  turnin 8696 "Cloak of the Unseen Path"
 
 step Windcaller Yessendra
   only Warrior
-  turnin 8556
+  zone map 1451
+  turnin 8556 "Signet of Unyielding Strength"
 
 step Windcaller Yessendra
   only Priest
-  turnin 8697
+  zone map 1451
+  turnin 8697 "Ring of Infinite Wisdom"
 
 step Windcaller Yessendra
   only Mage
-  turnin 8699
+  zone map 1451
+  turnin 8699 "Band of Vaulted Secrets"
 
 step Windcaller Yessendra
   only Druid
-  turnin 8700
+  zone map 1451
+  turnin 8700 "Band of Unending Life"
 
 step Windcaller Yessendra
   only Rogue
-  turnin 8701
+  zone map 1451
+  turnin 8701 "Band of Veiled Shadows"
 
 step Windcaller Yessendra
   only Warlock
-  turnin 8702
+  zone map 1451
+  turnin 8702 "Ring of Unspoken Names"
 
 step Windcaller Yessendra
   only Paladin
-  turnin 8703
+  zone map 1451
+  turnin 8703 "Ring of Eternal Justice"
 
 step Windcaller Yessendra
   only Hunter
-  turnin 8704
+  zone map 1451
+  turnin 8704 "Signet of the Unseen Path"
 
 step Temple of Ahn'Qiraj, again
+  zone map 1451
   enter "Temple of Ahn'Qiraj" map 1451 @28.6,92.3
 
 step Inside Temple of Ahn'Qiraj
-  accept 8802
-  complete 8802
+  accept 8802 "The Savior of Kalimdor"
 
 step Anachronos
-  turnin 8802
+  zone map 1446
+  turnin 8802 "The Savior of Kalimdor"

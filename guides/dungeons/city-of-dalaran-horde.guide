@@ -10,59 +10,69 @@ keywords dungeon quests, city of dalaran
 version 1
 
 step Magus Wordeen Voidglare
+  zone map 1424
   tip Leads to Heart of Disruption.
-  accept 544 lvl 30
-  accept 93680 lvl 30
+  accept 544 "Prison Break In" lvl 30
+  accept 93680 "Key to the City" lvl 30
 
 step Melisara
-  accept 96986 lvl 24
+  accept 96986 "The Grave Knight" lvl 24
 
 step Doctor Martin Felben
-  accept 96988 lvl 24
+  zone map 1458
+  accept 96988 "Source of Power" lvl 24
 
 step Prison Break In
-  complete 544 map 1416 @19.3,88.7
+  zone map 1416
+  complete 544 "Prison Break In" map 1416 @19.3,88.7
 
 step Key to the City
-  complete 93680 map 1416 @16.3,89.3
+  complete 93680 "Key to the City" map 1416 @16.3,89.3
 
 step Magus Wordeen Voidglare
+  zone map 1424
   tip Leads to Heart of Disruption.
-  turnin 544
-  turnin 93680
-  accept 545 lvl 30
+  turnin 544 "Prison Break In"
+  turnin 93680 "Key to the City"
+  accept 545 "Dalaran Patrols" lvl 30
 
 step Dalaran Patrols
-  complete 545 map 1416 @24.6,57.9
+  zone map 1416
+  complete 545 "Dalaran Patrols" map 1416 @24.6,57.9
 
 step Magus Wordeen Voidglare
+  zone map 1424
   tip Leads to Heart of Disruption.
-  turnin 545
-  accept 92434 lvl 30
+  turnin 545 "Dalaran Patrols"
+  accept 92434 "Blood in the Streets" lvl 30
 
 step Blood in the Streets
-  complete 92434 map 1421 @68.6,45.1
+  zone map 1421
+  complete 92434 "Blood in the Streets" map 1421 @68.6,45.1
 
 step Image of Archmage Modera
-  turnin 92434
-  accept 96984 lvl 24
+  turnin 92434 "Blood in the Streets"
+  accept 96984 "Heart of Disruption" lvl 24
 
 step City of Dalaran
+  zone map 1416
   enter "City of Dalaran" map 1416 @8.5,59.2
 
 step Inside City of Dalaran
-  accept 96987
-  complete 96984
-  complete 96986
-  complete 96987
-  complete 96988
-  turnin 96987
+  accept 96987 "Opportunistic Education"
+  complete 96984 "Heart of Disruption"
+  complete 96986 "The Grave Knight"
+  complete 96987 "Opportunistic Education"
+  complete 96988 "Source of Power"
+  turnin 96987 "Opportunistic Education"
 
 step Magus Wordeen Voidglare
-  turnin 96984
+  zone map 1424
+  turnin 96984 "Heart of Disruption"
 
 step Melisara
-  turnin 96986
+  turnin 96986 "The Grave Knight"
 
 step Doctor Martin Felben
-  turnin 96988
+  zone map 1458
+  turnin 96988 "Source of Power"

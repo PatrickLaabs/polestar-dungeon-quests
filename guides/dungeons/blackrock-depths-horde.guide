@@ -10,423 +10,494 @@ keywords dungeon quests, blackrock depths
 version 1
 
 step Alaana Stormwalker
-  accept 97197 lvl 46
+  zone map 1412
+  accept 97197 "Fragment of the Firelands" lvl 46
 
 step Shadowmage Vivian Lagrave
-  accept 4134 lvl 50
+  zone map 1418
+  accept 4134 "Lost Thunderbrew Recipe" lvl 50
 
 step Hierophant Theodora Mulvadania
   tip Leads to The Rise of the Machines.
-  accept 4061 lvl 52
+  accept 4061 "The Rise of the Machines" lvl 52
 
 step Thunderheart
   tip Leads to Disharmony of Fire, Commander Gor'shak, What Is Going On? and 5 more.
-  accept 3906 lvl 48
+  accept 3906 "Disharmony of Flame" lvl 48
 
 step WANTED
-  accept 4081 object 164867 lvl 48
+  accept 4081 "KILL ON SIGHT: Dark Iron Dwarves" object 164867 lvl 48
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3441 lvl 40
+  accept 3441 "Divine Retribution" lvl 40
 
 step Franclorn Forgewright
-  accept 3801 lvl 48
+  zone map 1428
+  accept 3801 "Dark Iron Legacy" lvl 48
 
 step Maxwort Uberglint
-  accept 4123 lvl 50
+  accept 4123 "The Heart of the Mountain" lvl 50
 
 step Yuka Screwspigot
-  accept 4136 lvl 48
+  accept 4136 "Ribbly Screwspigot" lvl 48
 
 step Yorba Screwspigot
-  accept 4324 lvl 48
+  zone map 1446
+  accept 4324 "Yuka Screwspigot" lvl 48
 
 step Mokvar
   only Druid
+  zone map 1454
   tip Leads to The Challenge.
-  accept 84155 lvl 58
+  accept 84155 "An Earnest Proposition" lvl 58
 
 step Apothecary Zinge
-  accept 4133 lvl 50
+  zone map 1458
+  accept 4133 "Vivian Lagrave" lvl 50
 
 step Divine Retribution
-  complete 3441 map 1427 @39.1,39
+  zone map 1427
+  complete 3441 "Divine Retribution" map 1427 @39.1,39
+
+step Disharmony of Flame
+  complete 3906 "Disharmony of Flame"
 
 step The Rise of the Machines
-  complete 4061 map 1428 @58.7,37.6
+  zone map 1428
+  complete 4061 "The Rise of the Machines" map 1428 @58.7,37.6
 
 step An Earnest Proposition
   only Druid
-  complete 84155 map 1451 @29.4,78.6
+  zone map 1451
+  complete 84155 "An Earnest Proposition" map 1451 @29.4,78.6
 
 step Hierophant Theodora Mulvadania
-  turnin 4061
+  zone map 1418
+  turnin 4061 "The Rise of the Machines"
 
 step Thunderheart
-  turnin 3906
+  turnin 3906 "Disharmony of Flame"
 
 step Velarok Windblade
-  turnin 3441
+  zone map 1427
+  turnin 3441 "Divine Retribution"
 
 step Mokvar
   only Druid
-  turnin 84155
+  zone map 1454
+  turnin 84155 "An Earnest Proposition"
 
 step Mokvar
+  zone map 1454
   tip Leads to The Challenge.
-  accept 8923 lvl 58
+  accept 8923 "A Supernatural Device" lvl 58
 
 step Shadowmage Vivian Lagrave
-  accept 7201 lvl 48
+  zone map 1418
+  accept 7201 "The Last Element" lvl 48
 
 step Hierophant Theodora Mulvadania
   tip Leads to The Rise of the Machines.
-  accept 4062 lvl 52
+  accept 4062 "The Rise of the Machines" lvl 52
 
 step Thunderheart
-  accept 3907 lvl 48
+  accept 3907 "Disharmony of Fire" lvl 48
 
 step Galamav the Marksman
-  accept 3981 lvl 48
+  accept 3981 "Commander Gor'shak" lvl 48
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3442 lvl 40
+  accept 3442 "The Flawless Flame" lvl 40
 
 step The Flawless Flame
-  complete 3442 map 1427 @52.7,50.5
+  complete 3442 "The Flawless Flame" map 1427 @52.7,50.5
 
 step Lotwil Veriatus
-  turnin 4062
+  zone map 1418
+  turnin 4062 "The Rise of the Machines"
 
 step Velarok Windblade
-  turnin 3442
+  zone map 1427
+  turnin 3442 "The Flawless Flame"
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Challenge.
-  turnin 8923
-  accept 8921 lvl 58
+  turnin 8923 "A Supernatural Device"
+  accept 8921 "The Ectoplasmic Distiller" lvl 58
 
 step Lotwil Veriatus
-  accept 4063 lvl 52
+  zone map 1418
+  accept 4063 "The Rise of the Machines" lvl 52
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3443 lvl 40
+  accept 3443 "Forging the Shaft" lvl 40
 
 step Forging the Shaft
-  complete 3443 map 1427 @40.9,35.7
+  complete 3443 "Forging the Shaft" map 1427 @40.9,35.7
 
 step The Ectoplasmic Distiller
-  complete 8921 map 1428 @45.3,43.4
+  zone map 1428
+  complete 8921 "The Ectoplasmic Distiller" map 1428 @45.3,43.4
 
 step Velarok Windblade
-  turnin 3443
+  zone map 1427
+  turnin 3443 "Forging the Shaft"
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Challenge.
-  turnin 8921
-  accept 8924 lvl 58
+  turnin 8921 "The Ectoplasmic Distiller"
+  accept 8924 "Hunting for Ectoplasm" lvl 58
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3452 lvl 40
+  accept 3452 "The Flame's Casing" lvl 40
 
 step The Flame's Casing
-  complete 3452 map 1427 @19.9,38.1
+  complete 3452 "The Flame's Casing" map 1427 @19.9,38.1
 
 step Hunting for Ectoplasm
-  complete 8924 map 1451 @62.4,53
+  zone map 1451
+  complete 8924 "Hunting for Ectoplasm" map 1451 @62.4,53
 
 step Velarok Windblade
-  turnin 3452
+  zone map 1427
+  turnin 3452 "The Flame's Casing"
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Challenge.
-  turnin 8924
-  accept 8925 lvl 58
+  turnin 8924 "Hunting for Ectoplasm"
+  accept 8925 "A Portable Power Source" lvl 58
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3453 lvl 40
+  accept 3453 "The Torch of Retribution" lvl 40
 
 step The Torch of Retribution
-  complete 3453 map 1427 @39.1,39
+  complete 3453 "The Torch of Retribution" map 1427 @39.1,39
 
 step A Portable Power Source
-  complete 8925 map 1428 @35.4,57.8
+  zone map 1428
+  complete 8925 "A Portable Power Source" map 1428 @35.4,57.8
 
 step Velarok Windblade
-  turnin 3453
+  zone map 1427
+  turnin 3453 "The Torch of Retribution"
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Challenge.
-  turnin 8925
-  accept 8928 lvl 58
+  turnin 8925 "A Portable Power Source"
+  accept 8928 "A Shifty Merchant" lvl 58
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3454 lvl 40
+  accept 3454 "The Torch of Retribution" lvl 40
+
+step A Shifty Merchant
+  complete 8928 "A Shifty Merchant"
 
 step Torch of Retribution
-  turnin 3454 object 149047
+  turnin 3454 "The Torch of Retribution" object 149047
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Challenge.
-  turnin 8928
-  accept 8978 lvl 58
+  turnin 8928 "A Shifty Merchant"
+  accept 8978 "Return to Mokvar" lvl 58
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3462 lvl 40
+  accept 3462 "Squire Maltrake" lvl 40
 
 step Squire Maltrake
-  turnin 3462
+  turnin 3462 "Squire Maltrake"
 
 step Mokvar
-  turnin 8978
+  zone map 1454
+  turnin 8978 "Return to Mokvar"
 
 step Mokvar
   only Druid
+  zone map 1454
   tip Leads to The Challenge.
-  accept 84171 lvl 58
+  accept 84171 "Just Compensation" lvl 58
 
 step Squire Maltrake
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3463 lvl 40
+  accept 3463 "Set Them Ablaze!" lvl 40
 
 step Set Them Ablaze!
-  complete 3463 map 1427 @35.7,60.7
+  complete 3463 "Set Them Ablaze!" map 1427 @35.7,60.7
+
+step Just Compensation
+  only Druid
+  complete 84171 "Just Compensation"
 
 step Squire Maltrake
-  turnin 3463
+  turnin 3463 "Set Them Ablaze!"
 
 step Mokvar
   only Druid
-  turnin 84171
+  zone map 1454
+  turnin 84171 "Just Compensation"
 
 step Mokvar
+  zone map 1454
   tip Leads to The Challenge.
-  accept 8930 lvl 58
+  accept 8930 "In Search of Anthion" lvl 58
 
 step Hoard of the Black Dragonflight
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3481 object 149502 lvl 40
-  turnin 3481 object 149502
+  accept 3481 "Trinkets..." object 149502 lvl 40
+  turnin 3481 "Trinkets..." object 149502
 
 step Anthion Harmon
+  zone map 1423
   tip Leads to The Challenge.
-  turnin 8930
-  accept 8945 lvl 58
+  turnin 8930 "In Search of Anthion"
+  accept 8945 "Dead Man's Plea" lvl 58
 
 step Cyrus Therepentous
+  zone map 1428
   tip Leads to A Taste of Flame.
-  accept 4022 lvl 52
+  accept 4022 "A Taste of Flame" lvl 52
 
 step A Taste of Flame
-  complete 4022 map 1428 @94.4,31.8
+  complete 4022 "A Taste of Flame" map 1428 @94.4,31.8
 
 step Stratholme
+  zone map 1423
   tip Dead Man's Plea is done in Stratholme.
   enter "Stratholme" map 1423 @26.6,10.6
 
 step Inside Stratholme
-  complete 8945
+  complete 8945 "Dead Man's Plea"
 
 step Cyrus Therepentous
-  turnin 4022
+  zone map 1428
+  turnin 4022 "A Taste of Flame"
 
 step Ysida Harmon
   tip Leads to The Challenge.
-  turnin 8945
-  accept 8946 lvl 58
+  turnin 8945 "Dead Man's Plea"
+  accept 8946 "Proof of Life" lvl 58
 
 step Cyrus Therepentous
-  accept 4024 lvl 52
+  accept 4024 "A Taste of Flame" lvl 52
+
+step Anthion Harmon
+  zone map 1423
+  tip Leads to The Challenge.
+  turnin 8946 "Proof of Life"
+  accept 8947 "Anthion's Strange Request" lvl 58
+
+step Anthion's Strange Request
+  complete 8947 "Anthion's Strange Request"
 
 step Anthion Harmon
   tip Leads to The Challenge.
-  turnin 8946
-  accept 8947 lvl 58
-  turnin 8947
-  accept 8948 lvl 58
-
-step Dire Maul
-  tip Anthion's Old Friend is done in Dire Maul.
-  enter "Dire Maul" map 1444 @59.2,45.1
-
-step Inside Dire Maul
-  complete 8948
+  turnin 8947 "Anthion's Strange Request"
+  accept 8948 "Anthion's Old Friend" lvl 58
 
 step Falrin Treeshaper
   tip Leads to The Challenge.
-  turnin 8948
-  accept 8949 lvl 58
+  turnin 8948 "Anthion's Old Friend"
+  accept 8949 "Falrin's Vendetta" lvl 58
 
 step Falrin's Vendetta
-  complete 8949 map 1444 @59.4,43.4
+  zone map 1444
+  complete 8949 "Falrin's Vendetta" map 1444 @59.4,43.4
 
 step Falrin Treeshaper
   tip Leads to The Challenge.
-  turnin 8949
-  accept 8950 lvl 58
+  turnin 8949 "Falrin's Vendetta"
+  accept 8950 "The Instigator's Enchantment" lvl 58
 
 step Dire Maul
   tip The Instigator's Enchantment is done in Dire Maul.
   enter "Dire Maul" map 1444 @59.2,45.1
 
 step Inside Dire Maul
-  complete 8950
+  complete 8950 "The Instigator's Enchantment"
 
 step Falrin Treeshaper
-  turnin 8950
-  accept 9015 lvl 58
+  turnin 8950 "The Instigator's Enchantment"
+  accept 9015 "The Challenge" lvl 58
 
 step Blackrock Depths
+  zone map 1427
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  accept 4083
-  accept 4201
-  accept 7604 item 18628 -- Starts from Thorium Brotherhood Contract
-  accept 82062
-  complete 3801
-  complete 3907
-  complete 3981
-  complete 4024
-  complete 4063
-  complete 4081
-  complete 4083
-  complete 4123
-  complete 4133
-  complete 4134
-  complete 4136
-  complete 4201
-  complete 4324
-  complete 7201
-  complete 7604
-  complete 9015
-  complete 82062
-  complete 97197
-  turnin 3981
-  turnin 4083 object 164869
-  turnin 4201
-  turnin 7604
-  turnin 82062
+  turnin 3981 "Commander Gor'shak"
+  turnin 82062 "Ever After"
+  accept 4083 "The Spectral Chalice"
+  accept 4201 "The Love Potion"
+  accept 7604 "A Binding Contract" item 18628 -- Starts from Thorium Brotherhood Contract
+  accept 82062 "Ever After"
+  complete 3907 "Disharmony of Fire"
+  complete 4024 "A Taste of Flame"
+  complete 4063 "The Rise of the Machines"
+  complete 4081 "KILL ON SIGHT: Dark Iron Dwarves"
+  complete 4083 "The Spectral Chalice"
+  complete 4123 "The Heart of the Mountain"
+  complete 4134 "Lost Thunderbrew Recipe"
+  complete 4136 "Ribbly Screwspigot"
+  complete 4201 "The Love Potion"
+  complete 7201 "The Last Element"
+  complete 7604 "A Binding Contract"
+  complete 9015 "The Challenge"
+  complete 97197 "Fragment of the Firelands"
+  turnin 4083 "The Spectral Chalice" object 164869
+  turnin 4201 "The Love Potion"
+  turnin 7604 "A Binding Contract"
 
 step Alaana Stormwalker
-  turnin 97197
+  zone map 1412
+  turnin 97197 "Fragment of the Firelands"
 
 step Shadowmage Vivian Lagrave
-  turnin 4133
-  turnin 4134
-  turnin 7201
+  zone map 1418
+  turnin 4133 "Vivian Lagrave"
+  turnin 4134 "Lost Thunderbrew Recipe"
+  turnin 7201 "The Last Element"
 
 step Thunderheart
-  turnin 3907
+  turnin 3907 "Disharmony of Fire"
 
 step Warlord Goretooth
-  turnin 4081
+  turnin 4081 "KILL ON SIGHT: Dark Iron Dwarves"
 
 step Lotwil Veriatus
-  turnin 4063
+  turnin 4063 "The Rise of the Machines"
 
 step Anthion Harmon
-  turnin 9015
+  zone map 1423
+  turnin 9015 "The Challenge"
 
 step Franclorn Forgewright
-  turnin 3801
+  zone map 1428
+  turnin 3801 "Dark Iron Legacy"
 
 step Maxwort Uberglint
-  turnin 4123
+  turnin 4123 "The Heart of the Mountain"
 
 step Yuka Screwspigot
-  turnin 4136
-  turnin 4324
+  turnin 4136 "Ribbly Screwspigot"
+  turnin 4324 "Yuka Screwspigot"
 
 step Cyrus Therepentous
-  turnin 4024
+  turnin 4024 "A Taste of Flame"
 
 step KILL ON SIGHT
-  accept 4082 object 164868 lvl 50
+  zone map 1418
+  accept 4082 "KILL ON SIGHT: High Ranking Dark Iron Officials" object 164868 lvl 50
 
 step Franclorn Forgewright
-  accept 3802 lvl 48
+  zone map 1428
+  accept 3802 "Dark Iron Legacy" lvl 48
 
 step Blackrock Depths, again
+  zone map 1427
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  accept 3982
-  complete 3802
-  complete 3982
-  complete 4082
-  turnin 3802 object 164689
-  turnin 3982
+  accept 3982 "What Is Going On?"
+  complete 3802 "Dark Iron Legacy"
+  complete 3982 "What Is Going On?"
+  complete 4082 "KILL ON SIGHT: High Ranking Dark Iron Officials"
+  turnin 3802 "Dark Iron Legacy" object 164689
+  turnin 3982 "What Is Going On?"
 
 step Warlord Goretooth
-  turnin 4082
+  zone map 1418
+  turnin 4082 "KILL ON SIGHT: High Ranking Dark Iron Officials"
 
 step Lexlort
-  accept 4122 lvl 52
+  accept 4122 "Grark Lorkrub" lvl 52
 
 step Blackrock Depths, again
+  zone map 1427
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  accept 4001
-  complete 4001
-  complete 4122
+  accept 4001 "What Is Going On?"
+  complete 4001 "What Is Going On?"
 
 step Grark Lorkrub
-  turnin 4122
+  zone map 1428
+  turnin 4122 "Grark Lorkrub"
 
 step Thrall
-  turnin 4001
+  zone map 1454
+  turnin 4001 "What Is Going On?"
 
 step Grark Lorkrub
-  accept 4121 lvl 52
+  zone map 1428
+  accept 4121 "Precarious Predicament" lvl 52
 
 step Thrall
-  accept 4002 lvl 48
+  zone map 1454
+  accept 4002 "The Eastern Kingdoms" lvl 48
 
 step Blackrock Depths, again
+  zone map 1427
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  complete 4002
-  complete 4121
+  complete 4121 "Precarious Predicament"
 
 step Lexlort
-  turnin 4121
+  zone map 1418
+  turnin 4121 "Precarious Predicament"
 
 step Thrall
-  turnin 4002
+  zone map 1454
+  turnin 4002 "The Eastern Kingdoms"
 
 step Warlord Goretooth
-  accept 4132 lvl 52
+  zone map 1418
+  accept 4132 "Operation: Death to Angerforge" lvl 52
 
 step Thrall
-  accept 4003 lvl 48
+  zone map 1454
+  accept 4003 "The Royal Rescue" lvl 48
 
 step Blackrock Depths, again
+  zone map 1427
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  complete 4003
-  complete 4132
-  turnin 4003
+  complete 4003 "The Royal Rescue"
+  complete 4132 "Operation: Death to Angerforge"
+  turnin 4003 "The Royal Rescue"
 
 step Warlord Goretooth
-  turnin 4132
+  zone map 1418
+  turnin 4132 "Operation: Death to Angerforge"
 
 step Blackrock Depths, again
+  zone map 1427
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  accept 4004
-  complete 4004
+  accept 4004 "The Princess Saved?"
 
 step Thrall
-  turnin 4004
+  zone map 1454
+  turnin 4004 "The Princess Saved?"

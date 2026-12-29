@@ -10,117 +10,116 @@ keywords dungeon quests, kroldok stronghold
 version 1
 
 step Ranath Nightstride
-  accept 96771 lvl 37
+  zone map 1416
+  accept 96771 "Vengeance of the Highborne" lvl 37
 
 step Ashe Amberhall
+  zone map 2548
   tip Leads to Eye of Mugg, Twilight Mementos, Tome of Twilight and 2 more.
-  accept 94879 lvl 36
-  accept 94881 lvl 36
+  accept 94879 "Scraps of Knowledge" lvl 36
+  accept 94881 "Curious Trinkets" lvl 36
 
 step Scraps of Knowledge
-  complete 94879 map 2548 @46.5,49.6
+  complete 94879 "Scraps of Knowledge" map 2548 @46.5,49.6
 
 step Curious Trinkets
-  complete 94881 map 2548 @47.6,47.9
+  complete 94881 "Curious Trinkets" map 2548 @47.6,47.9
 
 step Ashe Amberhall
   tip Leads to Tome of Twilight.
-  turnin 94879
-  turnin 94881
-  accept 94907 lvl 36
+  turnin 94879 "Scraps of Knowledge"
+  turnin 94881 "Curious Trinkets"
+  accept 94907 "A Small Favor" lvl 36
 
 step Demar Brant
   tip Leads to Eye of Mugg, Twilight Mementos, Lingering Essence and 1 more.
-  accept 94886 lvl 38
+  accept 94886 "The Western Front" lvl 38
 
 step A Small Favor
-  complete 94907 map 2548 @26.6,47.8
+  complete 94907 "A Small Favor" map 2548 @26.6,47.8
 
 step Sergeant Riftan
-  turnin 94886
+  turnin 94886 "The Western Front"
 
 step Ashe Amberhall
-  turnin 94907
-  accept 94984 lvl 39
+  turnin 94907 "A Small Favor"
+  accept 94984 "Tome of Twilight" lvl 39
 
 step Sergeant Riftan
   tip Leads to Eye of Mugg, Twilight Mementos, Lingering Essence and 1 more.
-  accept 94888 lvl 38
-  accept 94889 lvl 38
+  accept 94888 "No Soldier Left Behind" lvl 38
+  accept 94889 "Carving a Path" lvl 38
 
 step No Soldier Left Behind
-  complete 94888 map 2548 @28,41.9
+  complete 94888 "No Soldier Left Behind" map 2548 @28,41.9
 
 step Carving a Path
-  complete 94889 map 2548 @29.4,43.2
+  complete 94889 "Carving a Path" map 2548 @29.4,43.2
 
 step Sergeant Riftan
   tip Leads to Eye of Mugg, Twilight Mementos, Lingering Essence and 1 more.
-  turnin 94888
-  turnin 94889
-  accept 94890 lvl 38
+  turnin 94888 "No Soldier Left Behind"
+  turnin 94889 "Carving a Path"
+  accept 94890 "Bring Me His Head" lvl 38
 
 step Bring Me His Head
-  complete 94890 map 2548 @25.9,44.2
+  complete 94890 "Bring Me His Head" map 2548 @25.9,44.2
 
 step Sergeant Riftan
-  turnin 94890
-  accept 94983 lvl 38
+  turnin 94890 "Bring Me His Head"
+  accept 94983 "Twilight Mementos" lvl 38
 
 step Demar Brant
-  accept 94982 lvl 40
+  accept 94982 "Eye of Mugg" lvl 40
 
 step Krol'dok Stronghold
   enter "Krol'dok Stronghold" map 2548 @37.5,38.2
 
 step Inside Krol'dok Stronghold
-  accept 94980 item 267138 -- Starts from Krol'dok Moulding
-  complete 94980
-  complete 94982
-  complete 94983
-  complete 94984
-  complete 96771
+  accept 94980 "Krol'dok Moulding" item 267138 -- Starts from Krol'dok Moulding
+  complete 94982 "Eye of Mugg"
+  complete 94983 "Twilight Mementos"
+  complete 94984 "Tome of Twilight"
+  complete 96771 "Vengeance of the Highborne"
 
 step Ranath Nightstride
-  turnin 96771
+  zone map 1416
+  turnin 96771 "Vengeance of the Highborne"
 
 step Sergeant Riftan
-  turnin 94983
+  zone map 2548
+  turnin 94983 "Twilight Mementos"
 
 step Alphonse Dumas
-  turnin 94980
+  turnin 94980 "Krol'dok Moulding"
 
 step Demar Brant
-  turnin 94982
+  turnin 94982 "Eye of Mugg"
 
 step Ashe Amberhall
-  turnin 94984
+  turnin 94984 "Tome of Twilight"
 
 step Alphonse Dumas
-  accept 94981 lvl 38
+  accept 94981 "Key Ingredients" lvl 38
 
 step Sergeant Riftan
-  accept 94997 lvl 38
+  accept 94997 "Lingering Essence" lvl 38
 
 step Krol'dok Stronghold, again
   enter "Krol'dok Stronghold" map 2548 @37.5,38.2
 
 step Inside Krol'dok Stronghold
-  complete 94981
-  complete 94997
+  complete 94981 "Key Ingredients"
 
 step Alphonse Dumas
-  turnin 94981
+  turnin 94981 "Key Ingredients"
 
 step Ashe Amberhall
-  turnin 94997
-  accept 94998 lvl 38
+  turnin 94997 "Lingering Essence"
+  accept 94998 "Curios of Curiosity" lvl 38
 
 step Krol'dok Stronghold, again
   enter "Krol'dok Stronghold" map 2548 @37.5,38.2
 
-step Inside Krol'dok Stronghold
-  complete 94998
-
 step Melanie Sable
-  turnin 94998
+  turnin 94998 "Curios of Curiosity"

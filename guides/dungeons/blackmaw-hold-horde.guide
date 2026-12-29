@@ -10,130 +10,139 @@ keywords dungeon quests, blackmaw hold
 version 1
 
 step Muln Earthfury
-  accept 97198 lvl 52
+  zone map 1412
+  accept 97198 "Blackmaw Magic" lvl 52
 
 step Jediga
+  zone map 1447
   tip Leads to Get to the Roots of It.
-  accept 92346 lvl 45
+  accept 92346 "Beneath Nordrassil" lvl 45
 
 step Lorekeeper Nok
-  accept 92066 lvl 47
+  accept 92066 "The Twin Bears" lvl 47
 
 step Ekkal
   tip Leads to Blackmaw Reclamation, Blackmaw Pouches.
-  accept 86746 lvl 47
-  accept 97327 lvl 55
+  accept 86746 "The Legashi Threat" lvl 47
+  accept 97327 "Blackmaw Pouches" lvl 55
 
 step Ogtinc
-  accept 92069 lvl 45
+  accept 92069 "Claws That Rend, Tusks that Gore" lvl 45
 
 step The Legashi Threat
-  complete 86746 map 1447 @58.7,21.5
+  complete 86746 "The Legashi Threat" map 1447 @58.7,21.5
 
 step Ekkal
-  turnin 86746
+  turnin 86746 "The Legashi Threat"
 
 step Nara Wildmane
-  turnin 92346
-  accept 92343 lvl 45
+  zone map 1456
+  turnin 92346 "Beneath Nordrassil"
+  accept 92343 "Get to the Roots of It" lvl 45
 
 step Ekkal
+  zone map 1447
   tip Leads to Blackmaw Reclamation.
-  accept 86752 lvl 47
+  accept 86752 "Report to Rageroar" lvl 47
 
 step Gatekeeper Rageroar
   tip Leads to Blackmaw Reclamation.
-  turnin 86752
-  accept 86791 lvl 47
+  turnin 86752 "Report to Rageroar"
+  accept 86791 "Missing Blackmaw Scouts" lvl 47
 
 step Korsa
   tip Leads to Blackmaw Reclamation.
-  turnin 86791
-  accept 86777 lvl 47
-  accept 86792 lvl 47
+  turnin 86791 "Missing Blackmaw Scouts"
+  accept 86777 "Master Feardred" lvl 47
+  accept 86792 "Thinning Their Forces" lvl 47
 
 step Master Feardred
-  complete 86777 map 1447 @61.7,25.4
+  complete 86777 "Master Feardred" map 1447 @61.7,25.4
 
 step Thinning Their Forces
-  complete 86792 map 1447 @65.6,18
+  complete 86792 "Thinning Their Forces" map 1447 @65.6,18
 
 step Korsa
   tip Leads to Blackmaw Reclamation.
-  turnin 86777
-  turnin 86792
-  accept 86797 lvl 47
+  turnin 86777 "Master Feardred"
+  turnin 86792 "Thinning Their Forces"
+  accept 86797 "Return to Rageroar" lvl 47
 
 step Gatekeeper Rageroar
   tip Leads to Blackmaw Reclamation.
-  turnin 86797
-  accept 86798 lvl 47
+  turnin 86797 "Return to Rageroar"
+  accept 86798 "Timbermaw Reinforcements" lvl 47
 
 step Gorn One Eye
+  zone map 1448
   tip Leads to Blackmaw Reclamation.
-  turnin 86798
-  accept 87346 lvl 47
+  turnin 86798 "Timbermaw Reinforcements"
+  accept 87346 "Chieftain Bloodmaw" lvl 47
 
 step Chieftain Bloodmaw
-  complete 87346 map 1448 @62.8,7.7
+  complete 87346 "Chieftain Bloodmaw" map 1448 @62.8,7.7
 
 step Gorn One Eye
   tip Leads to Blackmaw Reclamation.
-  turnin 87346
-  accept 86814 lvl 47
+  turnin 87346 "Chieftain Bloodmaw"
+  accept 86814 "Blackmaw Counter-Offensive" lvl 47
 
 step Blackmaw Counter-Offensive
-  complete 86814 map 1447 @66.8,18.8
+  zone map 1447
+  complete 86814 "Blackmaw Counter-Offensive" map 1447 @66.8,18.8
 
 step Gatekeeper Rageroar
-  turnin 86814
-  accept 92065 lvl 47
+  turnin 86814 "Blackmaw Counter-Offensive"
+  accept 92065 "Blackmaw Reclamation" lvl 47
 
 step Blackmaw Hold
   enter "Blackmaw Hold" map 1447 @35,23.5
 
 step Inside Blackmaw Hold
-  accept 92067
-  accept 92070 item 249698 -- Starts from Feathered Charm Necklace
-  complete 92065
-  complete 92066
-  complete 92067
-  complete 92069
-  complete 92070
-  complete 92343
-  complete 97198
-  complete 97327
-  turnin 92067
+  turnin 92067 "Feeding Time!"
+  accept 92067 "Feeding Time!"
+  accept 92070 "A Lost Memento" item 249698 -- Starts from Feathered Charm Necklace
+  complete 92065 "Blackmaw Reclamation"
+  complete 92066 "The Twin Bears"
+  complete 92069 "Claws That Rend, Tusks that Gore"
+  complete 92070 "A Lost Memento"
+  complete 92343 "Get to the Roots of It"
+  complete 97198 "Blackmaw Magic"
+  complete 97327 "Blackmaw Pouches"
 
 step Muln Earthfury
-  turnin 97198
+  zone map 1412
+  turnin 97198 "Blackmaw Magic"
 
 step Lorekeeper Nok
-  turnin 92066
+  zone map 1447
+  turnin 92066 "The Twin Bears"
 
 step Ekkal
-  turnin 97327
+  turnin 97327 "Blackmaw Pouches"
 
 step Gatekeeper Rageroar
-  turnin 92065
+  turnin 92065 "Blackmaw Reclamation"
 
 step Ogtinc
-  turnin 92069
+  turnin 92069 "Claws That Rend, Tusks that Gore"
 
 step Unele
-  turnin 92070
+  turnin 92070 "A Lost Memento"
 
 step Nara Wildmane
-  turnin 92343
+  zone map 1456
+  turnin 92343 "Get to the Roots of It"
 
 step Ekkal
-  accept 96246 lvl 55
+  zone map 1447
+  accept 96246 "Blackmaw Pouches" lvl 55
 
 step Blackmaw Hold, again
   enter "Blackmaw Hold" map 1447 @35,23.5
 
 step Inside Blackmaw Hold
-  complete 96246
+  complete 96246 "Blackmaw Pouches"
 
 step Ekkal
-  turnin 96246
+  turnin 96246 "Blackmaw Pouches"

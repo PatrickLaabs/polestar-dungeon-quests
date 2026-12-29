@@ -358,6 +358,8 @@ for qid in sorted(want):
         rep=1 if (field(row, SPECIAL) or 0) & 1 else None,
         skill=1 if field(row, REQSKILL) else None,
         obj=objectives_of(qid, row),
+        hasobj=bool(any(as_list(field(row, OBJECTIVES)) or []) or field(row, TRIGGER)),
+        bc=field(row, BREADCRUMB_FOR) or None,
     )
 
 # pre1 lists may reference quests we dropped (no name) -> filter

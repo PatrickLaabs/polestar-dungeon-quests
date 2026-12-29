@@ -10,399 +10,460 @@ keywords dungeon quests, scholomance
 version 1
 
 step Weldon Barov
-  accept 5343 lvl 52
+  accept 5343 "Barov Family Fortune" lvl 52
 
 step Eva Sarkhoff
-  accept 5382 lvl 55
+  accept 5382 "Doctor Theolen Krastinov, the Butcher" lvl 55
 
 step Betina Bigglezink
-  accept 5529 lvl 55
+  zone map 1423
+  accept 5529 "Plagued Hatchlings" lvl 55
 
 step Tinkee Steamboil
+  zone map 1428
   tip Leads to Dawn's Gambit, Betina Bigglezink.
-  accept 4726 lvl 50
+  accept 4726 "Broodling Essence" lvl 50
 
 step Deliana
   only Druid
+  zone map 1455
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 84147 lvl 58
+  accept 84147 "An Earnest Proposition" lvl 58
 
 step Broodling Essence
-  complete 4726 map 1428 @88.5,32.4
+  zone map 1428
+  complete 4726 "Broodling Essence" map 1428 @88.5,32.4
 
 step An Earnest Proposition
   only Druid
-  complete 84147 map 1452 @55.2,13.3
+  zone map 1452
+  complete 84147 "An Earnest Proposition" map 1452 @55.2,13.3
 
 step Tinkee Steamboil
-  turnin 4726
+  zone map 1428
+  turnin 4726 "Broodling Essence"
 
 step Deliana
   only Druid
-  turnin 84147
+  zone map 1455
+  turnin 84147 "An Earnest Proposition"
 
 step Deliana
+  zone map 1455
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 8922 lvl 58
+  accept 8922 "A Supernatural Device" lvl 58
 
 step Tinkee Steamboil
+  zone map 1428
   tip Leads to Dawn's Gambit, Betina Bigglezink.
-  accept 4808 lvl 50
+  accept 4808 "Felnok Steelspring" lvl 50
 
 step Mux Manascrambler
-  turnin 8922
+  zone map 1446
+  turnin 8922 "A Supernatural Device"
 
 step Felnok Steelspring
+  zone map 1452
   tip Leads to Dawn's Gambit, Betina Bigglezink.
-  turnin 4808
-  accept 4809 lvl 50
+  turnin 4808 "Felnok Steelspring"
+  accept 4809 "Chillwind Horns" lvl 50
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 8921 lvl 58
+  accept 8921 "The Ectoplasmic Distiller" lvl 58
 
 step Chillwind Horns
-  complete 4809 map 1452 @58.4,21
+  zone map 1452
+  complete 4809 "Chillwind Horns" map 1452 @58.4,21
 
 step The Ectoplasmic Distiller
-  complete 8921 map 1428 @45.3,43.4
+  zone map 1428
+  complete 8921 "The Ectoplasmic Distiller" map 1428 @45.3,43.4
 
 step Mux Manascrambler
-  turnin 8921
+  zone map 1446
+  turnin 8921 "The Ectoplasmic Distiller"
 
 step Felnok Steelspring
+  zone map 1452
   tip Leads to Dawn's Gambit, Betina Bigglezink.
-  turnin 4809
-  accept 4810 lvl 50
+  turnin 4809 "Chillwind Horns"
+  accept 4810 "Return to Tinkee" lvl 50
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 8924 lvl 58
+  accept 8924 "Hunting for Ectoplasm" lvl 58
 
 step Hunting for Ectoplasm
-  complete 8924 map 1451 @62.4,53
+  zone map 1451
+  complete 8924 "Hunting for Ectoplasm" map 1451 @62.4,53
 
 step Tinkee Steamboil
-  turnin 4810
+  zone map 1428
+  turnin 4810 "Return to Tinkee"
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8924
-  accept 8925 lvl 58
+  turnin 8924 "Hunting for Ectoplasm"
+  accept 8925 "A Portable Power Source" lvl 58
 
 step Tinkee Steamboil
+  zone map 1428
   tip Leads to Dawn's Gambit, Betina Bigglezink.
-  accept 4734 lvl 57
+  accept 4734 "Egg Freezing" lvl 57
 
 step Blackrock Spire
   tip Egg Freezing is done in Blackrock Spire.
   enter "Blackrock Spire" map 1428 @32.9,25.3
 
 step Inside Blackrock Spire
-  complete 4734
+  complete 4734 "Egg Freezing"
 
 step A Portable Power Source
-  complete 8925 map 1428 @35.4,57.8
+  complete 8925 "A Portable Power Source" map 1428 @35.4,57.8
 
 step Tinkee Steamboil
-  turnin 4734
+  turnin 4734 "Egg Freezing"
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8925
-  accept 8928 lvl 58
+  turnin 8925 "A Portable Power Source"
+  accept 8928 "A Shifty Merchant" lvl 58
 
 step Tinkee Steamboil
+  zone map 1428
   tip Leads to Dawn's Gambit, Betina Bigglezink.
-  accept 4735 lvl 57
+  accept 4735 "Egg Collection" lvl 57
 
 step Blackrock Spire
   tip Egg Collection is done in Blackrock Spire.
   enter "Blackrock Spire" map 1428 @32.9,25.3
 
 step Inside Blackrock Spire
-  complete 4735
+  complete 4735 "Egg Collection"
+
+step A Shifty Merchant
+  complete 8928 "A Shifty Merchant"
 
 step Tinkee Steamboil
-  turnin 4735
+  turnin 4735 "Egg Collection"
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8928
-  accept 8977 lvl 58
+  turnin 8928 "A Shifty Merchant"
+  accept 8977 "Return to Deliana" lvl 58
 
 step Tinkee Steamboil
+  zone map 1428
   tip Leads to Dawn's Gambit, Betina Bigglezink.
-  accept 5522 lvl 57
+  accept 5522 "Leonid Barthalomew" lvl 57
 
 step Leonid Barthalomew the Revered
-  turnin 5522
+  zone map 1423
+  turnin 5522 "Leonid Barthalomew"
 
 step Deliana
-  turnin 8977
+  zone map 1455
+  turnin 8977 "Return to Deliana"
 
 step Deliana
   only Druid
+  zone map 1455
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 84163 lvl 58
+  accept 84163 "Just Compensation" lvl 58
 
 step Leonid Barthalomew the Revered
-  accept 5531 lvl 57
+  zone map 1423
+  accept 5531 "Betina Bigglezink" lvl 57
+
+step Just Compensation
+  only Druid
+  complete 84163 "Just Compensation"
 
 step Deliana
   only Druid
-  turnin 84163
+  zone map 1455
+  turnin 84163 "Just Compensation"
 
 step Deliana
+  zone map 1455
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 8929 lvl 58
+  accept 8929 "In Search of Anthion" lvl 58
 
 step Anthion Harmon
+  zone map 1423
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8929
-  accept 8945 lvl 58
+  turnin 8929 "In Search of Anthion"
+  accept 8945 "Dead Man's Plea" lvl 58
 
 step Stratholme
   tip Dead Man's Plea is done in Stratholme.
   enter "Stratholme" map 1423 @26.6,10.6
 
 step Inside Stratholme
-  complete 8945
+  complete 8945 "Dead Man's Plea"
 
 step Ysida Harmon
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8945
-  accept 8946 lvl 58
+  turnin 8945 "Dead Man's Plea"
+  accept 8946 "Proof of Life" lvl 58
 
 step Anthion Harmon
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8946
-  accept 8947 lvl 58
-  turnin 8947
-  accept 8948 lvl 58
+  turnin 8946 "Proof of Life"
+  accept 8947 "Anthion's Strange Request" lvl 58
 
-step Dire Maul
-  tip Anthion's Old Friend is done in Dire Maul.
-  enter "Dire Maul" map 1444 @59.2,45.1
+step Anthion's Strange Request
+  complete 8947 "Anthion's Strange Request"
 
-step Inside Dire Maul
-  complete 8948
+step Anthion Harmon
+  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
+  turnin 8947 "Anthion's Strange Request"
+  accept 8948 "Anthion's Old Friend" lvl 58
 
 step Falrin Treeshaper
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8948
-  accept 8949 lvl 58
+  turnin 8948 "Anthion's Old Friend"
+  accept 8949 "Falrin's Vendetta" lvl 58
 
 step Falrin's Vendetta
-  complete 8949 map 1444 @59.4,43.4
+  zone map 1444
+  complete 8949 "Falrin's Vendetta" map 1444 @59.4,43.4
 
 step Falrin Treeshaper
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8949
-  accept 8950 lvl 58
+  turnin 8949 "Falrin's Vendetta"
+  accept 8950 "The Instigator's Enchantment" lvl 58
 
 step Dire Maul
   tip The Instigator's Enchantment is done in Dire Maul.
   enter "Dire Maul" map 1444 @59.2,45.1
 
 step Inside Dire Maul
-  complete 8950
+  complete 8950 "The Instigator's Enchantment"
 
 step Falrin Treeshaper
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8950
-  accept 9015 lvl 58
+  turnin 8950 "The Instigator's Enchantment"
+  accept 9015 "The Challenge" lvl 58
 
 step Blackrock Depths
+  zone map 1427
   tip The Challenge is done in Blackrock Depths.
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  complete 9015
+  complete 9015 "The Challenge"
 
 step Anthion Harmon
-  turnin 9015
+  zone map 1423
+  turnin 9015 "The Challenge"
 
 step Anthion Harmon
   only Druid
+  zone map 1423
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 84179 lvl 58
+  accept 84179 "Anthion's Parting Words" lvl 58
 
 step Anthion Harmon
   only Warlock
+  zone map 1423
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 84185 lvl 58
+  accept 84185 "Anthion's Parting Words" lvl 58
+
+step Anthion's Parting Words
+  only Druid
+  complete 84179 "Anthion's Parting Words"
+
+step Anthion's Parting Words
+  only Warlock
+  complete 84185 "Anthion's Parting Words"
 
 step Deliana
   only Druid
-  turnin 84179
+  zone map 1455
+  turnin 84179 "Anthion's Parting Words"
 
 step Deliana
   only Warlock
-  turnin 84185
+  zone map 1455
+  turnin 84185 "Anthion's Parting Words"
 
 step Mokvar
+  zone map 1454
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 8960 lvl 58
+  accept 8960 "Bodley's Unfortunate Fate" lvl 58
 
 step Bodley
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8960
-  accept 8961 lvl 58
+  turnin 8960 "Bodley's Unfortunate Fate"
+  accept 8961 "Three Kings of Flame" lvl 58
 
 step Three Kings of Flame
-  complete 8961 map 1428 @73.1,67.6
+  zone map 1428
+  complete 8961 "Three Kings of Flame" map 1428 @73.1,67.6
 
 step Bodley
-  turnin 8961
+  turnin 8961 "Three Kings of Flame"
 
 step Bodley
   only Warrior,Mage
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 8962 lvl 58
+  accept 8962 "Components of Importance" lvl 58
 
 step Components of Importance
   only Warrior,Mage
-  complete 8962 map 1451 @62.2,80.1
+  zone map 1451
+  complete 8962 "Components of Importance" map 1451 @62.2,80.1
 
 step Bodley
   only Warrior,Mage
-  turnin 8962
+  turnin 8962 "Components of Importance"
 
 step Bodley
   only Paladin,Priest,Shaman
-  accept 8969 lvl 58
+  accept 8969 "The Left Piece of Lord Valthalak's Amulet" lvl 58
 
 step Scholomance
+  zone map 1422
   enter "Scholomance" map 1422 @69.7,73.2
 
 step Inside Scholomance
-  complete 5343
-  complete 5382
-  complete 5529
-  complete 5531
-  complete 8969 only Paladin,Priest,Shaman
+  complete 5343 "Barov Family Fortune"
+  complete 5382 "Doctor Theolen Krastinov, the Butcher"
+  complete 5529 "Plagued Hatchlings"
+  complete 8969 "The Left Piece of Lord Valthalak's Amulet" only Paladin,Priest,Shaman
 
 step Weldon Barov
-  turnin 5343
+  turnin 5343 "Barov Family Fortune"
 
 step Eva Sarkhoff
-  turnin 5382
+  turnin 5382 "Doctor Theolen Krastinov, the Butcher"
 
 step Betina Bigglezink
-  turnin 5529
-  turnin 5531
+  zone map 1423
+  turnin 5529 "Plagued Hatchlings"
+  turnin 5531 "Betina Bigglezink"
 
 step Bodley
   only Paladin,Priest,Shaman
-  turnin 8969
+  turnin 8969 "The Left Piece of Lord Valthalak's Amulet"
 
 step Eva Sarkhoff
-  accept 5515 lvl 55
+  zone map 1422
+  accept 5515 "Krastinov's Bag of Horrors" lvl 55
 
 step Betina Bigglezink
-  accept 4771 lvl 57
+  zone map 1423
+  accept 4771 "Dawn's Gambit" lvl 57
 
 step Bodley
   tip Leads to The Right Piece of Lord Valthalak's Amulet.
-  accept 8970 lvl 58
+  accept 8970 "I See Alcaz Island In Your Future..." lvl 58
 
 step I See Alcaz Island In Your Future...
-  complete 8970 map 1445 @76,18.4
+  zone map 1445
+  complete 8970 "I See Alcaz Island In Your Future..." map 1445 @76,18.4
 
 step Bodley
-  turnin 8970
+  turnin 8970 "I See Alcaz Island In Your Future..."
 
 step Bodley
   only Warrior,Rogue
   tip Leads to The Right Piece of Lord Valthalak's Amulet.
-  accept 8985 lvl 58
+  accept 8985 "More Components of Importance" lvl 58
 
 step More Components of Importance
   only Warrior,Rogue
-  complete 8985 map 1452 @66.6,57.3
+  zone map 1452
+  complete 8985 "More Components of Importance" map 1452 @66.6,57.3
 
 step Bodley
   only Warrior,Rogue
-  turnin 8985
+  turnin 8985 "More Components of Importance"
 
 step Bodley
   only Hunter,Warlock
-  accept 8992 lvl 58
+  accept 8992 "The Right Piece of Lord Valthalak's Amulet" lvl 58
 
 step Scholomance, again
+  zone map 1422
   enter "Scholomance" map 1422 @69.7,73.2
 
 step Inside Scholomance
-  complete 4771
-  complete 5515
-  complete 8992 only Hunter,Warlock
+  complete 4771 "Dawn's Gambit"
+  complete 5515 "Krastinov's Bag of Horrors"
+  complete 8992 "The Right Piece of Lord Valthalak's Amulet" only Hunter,Warlock
 
 step Eva Sarkhoff
-  turnin 5515
+  turnin 5515 "Krastinov's Bag of Horrors"
 
 step Betina Bigglezink
-  turnin 4771
+  zone map 1423
+  turnin 4771 "Dawn's Gambit"
 
 step Bodley
   only Hunter,Warlock
-  turnin 8992
+  turnin 8992 "The Right Piece of Lord Valthalak's Amulet"
 
 step Eva Sarkhoff
-  accept 5384 lvl 55
+  zone map 1422
+  accept 5384 "Kirtonos the Herald" lvl 55
 
 step Scholomance, again
   enter "Scholomance" map 1422 @69.7,73.2
 
 step Inside Scholomance
-  complete 5384
+  complete 5384 "Kirtonos the Herald"
 
 step Eva Sarkhoff
-  turnin 5384
+  turnin 5384 "Kirtonos the Herald"
 
 step Magistrate Marduke
   tip Leads to The Lich, Ras Frostwhisper.
-  accept 5461 lvl 57
+  accept 5461 "The Human, Ras Frostwhisper" lvl 57
 
 step The Human, Ras Frostwhisper
-  complete 5461 map 1417 @19.2,66.5
+  zone map 1417
+  complete 5461 "The Human, Ras Frostwhisper" map 1417 @19.2,66.5
 
 step Magistrate Marduke
+  zone map 1422
   tip Leads to The Lich, Ras Frostwhisper.
-  turnin 5461
-  accept 5462 lvl 57
+  turnin 5461 "The Human, Ras Frostwhisper"
+  accept 5462 "The Dying, Ras Frostwhisper" lvl 57
 
 step Leonid Barthalomew the Revered
+  zone map 1423
   tip Leads to The Lich, Ras Frostwhisper.
-  turnin 5462
-  accept 5463 lvl 57
-
-step Stratholme
-  tip Menethil's Gift is done in Stratholme.
-  enter "Stratholme" map 1423 @26.6,10.6
-
-step Inside Stratholme
-  complete 5463
+  turnin 5462 "The Dying, Ras Frostwhisper"
+  accept 5463 "Menethil's Gift" lvl 57
 
 step Menethil's Gift
   tip Leads to The Lich, Ras Frostwhisper.
-  turnin 5463 object 176631
-  accept 5464 object 176631 lvl 57
+  turnin 5463 "Menethil's Gift" object 176631
+  accept 5464 "Menethil's Gift" object 176631 lvl 57
 
 step Leonid Barthalomew the Revered
   tip Leads to The Lich, Ras Frostwhisper.
-  turnin 5464
-  accept 5465 lvl 57
+  turnin 5464 "Menethil's Gift"
+  accept 5465 "Soulbound Keepsake" lvl 57
 
 step Magistrate Marduke
-  turnin 5465
-  accept 5466 lvl 57
+  zone map 1422
+  turnin 5465 "Soulbound Keepsake"
+  accept 5466 "The Lich, Ras Frostwhisper" lvl 57
 
 step Scholomance, again
   enter "Scholomance" map 1422 @69.7,73.2
 
 step Inside Scholomance
-  complete 5466
+  complete 5466 "The Lich, Ras Frostwhisper"
 
 step Magistrate Marduke
-  turnin 5466
+  turnin 5466 "The Lich, Ras Frostwhisper"

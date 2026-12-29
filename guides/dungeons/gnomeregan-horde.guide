@@ -10,49 +10,53 @@ keywords dungeon quests, gnomeregan
 version 1
 
 step Sovik
-  accept 2842 lvl 20
+  zone map 1454
+  accept 2842 "Chief Engineer Scooty" lvl 20
 
 step Nogg
-  accept 2841 lvl 25
+  accept 2841 "Rig Wars" lvl 25
 
 step Gnomeregan
+  zone map 1426
   enter "Gnomeregan" map 1426 @22,38.7
 
 step Inside Gnomeregan
-  accept 2904
-  accept 2945 item 9326 -- Starts from Grime-Encrusted Ring
-  accept 2951
-  complete 2841
-  complete 2842
-  complete 2904
-  complete 2945
-  complete 2951
-  turnin 2945 object 142487
-  turnin 2951 object 142487
+  turnin 2945 "Grime-Encrusted Ring" object 142487
+  accept 2904 "A Fine Mess"
+  accept 2945 "Grime-Encrusted Ring" item 9326 -- Starts from Grime-Encrusted Ring
+  accept 2951 "The Sparklematic 5200!"
+  complete 2841 "Rig Wars"
+  complete 2904 "A Fine Mess"
+  complete 2951 "The Sparklematic 5200!"
+  turnin 2951 "The Sparklematic 5200!" object 142487
 
 step Scooty
-  turnin 2842
-  turnin 2904
+  zone map 1434
+  turnin 2842 "Chief Engineer Scooty"
+  turnin 2904 "A Fine Mess"
 
 step Nogg
-  turnin 2841
+  zone map 1454
+  turnin 2841 "Rig Wars"
 
 step Scooty
-  accept 2843 lvl 20
+  zone map 1434
+  accept 2843 "Gnomer-gooooone!" lvl 20
 
 step Gnomeregan, again
+  zone map 1426
   enter "Gnomeregan" map 1426 @22,38.7
 
 step Inside Gnomeregan
-  accept 2949
-  accept 2952
-  complete 2843
-  complete 2949
-  complete 2952
-  turnin 2952 object 142487
+  turnin 2952 "The Sparklematic 5200!" object 142487
+  accept 2949 "Return of the Ring"
+  accept 2952 "The Sparklematic 5200!"
+  complete 2843 "Gnomer-gooooone!"
 
 step Scooty
-  turnin 2843
+  zone map 1434
+  turnin 2843 "Gnomer-gooooone!"
 
 step Nogg
-  turnin 2949
+  zone map 1454
+  turnin 2949 "Return of the Ring"

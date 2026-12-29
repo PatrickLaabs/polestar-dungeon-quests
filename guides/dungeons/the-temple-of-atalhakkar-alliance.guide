@@ -10,193 +10,232 @@ keywords dungeon quests, the temple of atalhakkar
 version 1
 
 step Atal'ai Exile
-  accept 1446 lvl 38
+  zone map 1425
+  accept 1446 "Jammal'an the Prophet" lvl 38
 
 step Angelas Moonbreeze
+  zone map 1444
   tip Leads to Into the Depths, Secret of the Circle.
-  accept 3445 lvl 46
+  accept 3445 "The Sunken Temple" lvl 46
 
 step Yeh'kinya
+  zone map 1446
   tip Leads to The God Hakkar.
-  accept 3520 lvl 40
+  accept 3520 "Screecher Spirits" lvl 40
 
 step Baristolth of the Shifting Sands
+  zone map 1451
   tip Leads to Eranikus, Tyrant of the Dream.
-  accept 8286 lvl 60
+  accept 8286 "What Tomorrow Brings" lvl 60
 
 step Brohann Caskbelly
+  zone map 1453
   tip Leads to Into The Temple of Atal'Hakkar.
-  accept 1448 lvl 38
+  accept 1448 "In Search of The Temple" lvl 38
 
 step In Search of The Temple
-  complete 1448 map 1435 @70.1,47.1
+  zone map 1435
+  complete 1448 "In Search of The Temple" map 1435 @70.1,47.1
 
 step Screecher Spirits
-  complete 3520 map 1444 @44.7,37.6
+  zone map 1444
+  complete 3520 "Screecher Spirits" map 1444 @44.7,37.6
 
 step What Tomorrow Brings
-  complete 8286 map 1446 @65.3,50
+  zone map 1446
+  complete 8286 "What Tomorrow Brings" map 1446 @65.3,50
 
 step Marvon Rivetseeker
-  turnin 3445
+  turnin 3445 "The Sunken Temple"
 
 step Yeh'kinya
-  turnin 3520
+  turnin 3520 "Screecher Spirits"
 
 step Baristolth of the Shifting Sands
-  turnin 8286
+  zone map 1451
+  turnin 8286 "What Tomorrow Brings"
 
 step Brohann Caskbelly
+  zone map 1453
   tip Leads to Into The Temple of Atal'Hakkar.
-  turnin 1448
-  accept 1449 lvl 38
+  turnin 1448 "In Search of The Temple"
+  accept 1449 "To The Hinterlands" lvl 38
 
 step Marvon Rivetseeker
+  zone map 1446
   tip Leads to Into the Depths, Secret of the Circle.
-  accept 3444 lvl 46
+  accept 3444 "The Stone Circle" lvl 46
 
 step Yeh'kinya
   tip Leads to The God Hakkar.
-  accept 3527 lvl 40
+  accept 3527 "The Prophecy of Mosh'aru" lvl 40
 
 step Baristolth of the Shifting Sands
+  zone map 1451
   tip Leads to Eranikus, Tyrant of the Dream.
-  accept 8288 lvl 60
+  accept 8288 "Only One May Rise" lvl 60
 
 step The Stone Circle
-  complete 3444 map 1413 @62.5,38.5
+  zone map 1413
+  complete 3444 "The Stone Circle" map 1413 @62.5,38.5
 
 step Zul'Farrak
+  zone map 1446
   tip The Prophecy of Mosh'aru is done in Zul'Farrak.
   enter "Zul'Farrak" map 1446 @38.7,20.1
 
 step Inside Zul'Farrak
-  complete 3527
+  complete 3527 "The Prophecy of Mosh'aru"
 
 step Blackwing Lair
+  zone map 1428
   tip Only One May Rise is done in Blackwing Lair.
   enter "Blackwing Lair" map 1428 @29.4,38.3
 
 step Inside Blackwing Lair
-  complete 8288
+  complete 8288 "Only One May Rise"
 
 step Falstad Wildhammer
-  turnin 1449
+  zone map 1425
+  turnin 1449 "To The Hinterlands"
 
 step Marvon Rivetseeker
-  turnin 3444
+  zone map 1446
+  turnin 3444 "The Stone Circle"
 
 step Yeh'kinya
-  turnin 3527
+  turnin 3527 "The Prophecy of Mosh'aru"
 
 step Baristolth of the Shifting Sands
+  zone map 1451
   tip Leads to Eranikus, Tyrant of the Dream.
-  turnin 8288
-  accept 8301 lvl 60
+  turnin 8288 "Only One May Rise"
+  accept 8301 "The Path of the Righteous" lvl 60
 
 step Falstad Wildhammer
+  zone map 1425
   tip Leads to Into The Temple of Atal'Hakkar.
-  accept 1450 lvl 38
+  accept 1450 "Gryphon Master Talonaxe" lvl 38
 
 step Marvon Rivetseeker
-  accept 3446 lvl 46
-  accept 3447 lvl 46
+  zone map 1446
+  accept 3446 "Into the Depths" lvl 46
+  accept 3447 "Secret of the Circle" lvl 46
 
 step Yeh'kinya
   tip Leads to The God Hakkar.
-  accept 4787 lvl 40
+  accept 4787 "The Ancient Egg" lvl 40
 
 step The Ancient Egg
-  complete 4787 map 1425 @57.6,86.8
+  zone map 1425
+  complete 4787 "The Ancient Egg" map 1425 @57.6,86.8
 
 step The Path of the Righteous
-  complete 8301 map 1451 @23.6,60.1
+  zone map 1451
+  complete 8301 "The Path of the Righteous" map 1451 @23.6,60.1
 
 step Gryphon Master Talonaxe
-  turnin 1450
+  zone map 1425
+  turnin 1450 "Gryphon Master Talonaxe"
 
 step Yeh'kinya
-  turnin 4787
+  zone map 1446
+  turnin 4787 "The Ancient Egg"
 
 step Baristolth of the Shifting Sands
+  zone map 1451
   tip Leads to Eranikus, Tyrant of the Dream.
-  turnin 8301
-  accept 8303 lvl 60
+  turnin 8301 "The Path of the Righteous"
+  accept 8303 "Anachronos" lvl 60
 
 step Gryphon Master Talonaxe
+  zone map 1425
   tip Leads to Into The Temple of Atal'Hakkar.
-  accept 1451 lvl 38
+  accept 1451 "Rhapsody Shindigger" lvl 38
 
 step Yeh'kinya
-  accept 3528 lvl 40
+  zone map 1446
+  accept 3528 "The God Hakkar" lvl 40
 
 step Rhapsody Shindigger
-  turnin 1451
+  zone map 1425
+  turnin 1451 "Rhapsody Shindigger"
 
 step Anachronos
+  zone map 1446
   tip Leads to Eranikus, Tyrant of the Dream.
-  turnin 8303
-  accept 8305 lvl 60
+  turnin 8303 "Anachronos"
+  accept 8305 "Long Forgotten Memories" lvl 60
 
 step Rhapsody Shindigger
+  zone map 1425
   tip Leads to Into The Temple of Atal'Hakkar.
-  accept 1452 lvl 38
+  accept 1452 "Rhapsody's Kalimdor Kocktail" lvl 38
 
 step Rhapsody's Kalimdor Kocktail
-  complete 1452 map 1446 @46.7,40
+  zone map 1446
+  complete 1452 "Rhapsody's Kalimdor Kocktail" map 1446 @46.7,40
 
 step Rhapsody Shindigger
-  turnin 1452
+  zone map 1425
+  turnin 1452 "Rhapsody's Kalimdor Kocktail"
 
 step Crystalline Tear
+  zone map 1451
   tip Leads to Eranikus, Tyrant of the Dream.
-  turnin 8305 object 180633
-  accept 8519 object 180633 lvl 60
+  turnin 8305 "Long Forgotten Memories" object 180633
+  accept 8519 "A Pawn on the Eternal Board" object 180633 lvl 60
 
 step Rhapsody Shindigger
+  zone map 1425
   tip Leads to Into The Temple of Atal'Hakkar.
-  accept 1469 lvl 38
+  accept 1469 "Rhapsody's Tale" lvl 38
 
 step A Pawn on the Eternal Board
-  complete 8519 map 1451 @29,92.1
+  zone map 1451
+  complete 8519 "A Pawn on the Eternal Board" map 1451 @29,92.1
 
 step Anachronos
-  turnin 8519
+  zone map 1446
+  turnin 8519 "A Pawn on the Eternal Board"
 
 step Brohann Caskbelly
-  turnin 1469
-  accept 1475 lvl 41
+  zone map 1453
+  turnin 1469 "Rhapsody's Tale"
+  accept 1475 "Into The Temple of Atal'Hakkar" lvl 41
 
 step Anachronos
+  zone map 1446
   tip Leads to Eranikus, Tyrant of the Dream.
-  accept 8555 lvl 60
-  turnin 8555
+  accept 8555 "The Charge of the Dragonflights" lvl 60
+  turnin 8555 "The Charge of the Dragonflights"
 
 step The Temple of Atal'Hakkar
+  zone map 1435
   enter "The Temple of Atal'Hakkar" map 1435 @69.9,53.5
 
 step Inside The Temple of Atal'Hakkar
-  accept 3373 item 10454 -- Starts from Essence of Eranikus
-  accept 8733
-  complete 1446
-  complete 1475
-  complete 3373
-  complete 3446
-  complete 3447
-  complete 3528
-  complete 8733
-  turnin 3373 object 148512
-  turnin 3446 object 148836
-  turnin 3447 object 148838
+  turnin 3373 "The Essence of Eranikus" object 148512
+  turnin 3446 "Into the Depths" object 148836
+  turnin 3447 "Secret of the Circle" object 148838
+  accept 3373 "The Essence of Eranikus" item 10454 -- Starts from Essence of Eranikus
+  accept 8733 "Eranikus, Tyrant of the Dream"
+  complete 1446 "Jammal'an the Prophet"
+  complete 1475 "Into The Temple of Atal'Hakkar"
+  complete 3528 "The God Hakkar"
 
 step Atal'ai Exile
-  turnin 1446
+  zone map 1425
+  turnin 1446 "Jammal'an the Prophet"
 
 step Forest Wisp
-  turnin 8733
+  zone map 1438
+  turnin 8733 "Eranikus, Tyrant of the Dream"
 
 step Yeh'kinya
-  turnin 3528
+  zone map 1446
+  turnin 3528 "The God Hakkar"
 
 step Brohann Caskbelly
-  turnin 1475
+  zone map 1453
+  turnin 1475 "Into The Temple of Atal'Hakkar"

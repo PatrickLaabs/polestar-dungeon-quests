@@ -10,42 +10,48 @@ keywords dungeon quests, excavation site wetlands
 version 1
 
 step Zaruk
-  accept 95663 lvl 24
+  zone map 1417
+  accept 95663 "Dragonmaw Rumors" lvl 24
 
 step Borstan
-  accept 95697 lvl 24
+  zone map 1454
+  accept 95697 "Changing Tastes" lvl 24
 
 step Excavation Site: Wetlands
+  zone map 1437
   enter "Excavation Site: Wetlands" map 1437 @50.7,61.1
 
 step Inside Excavation Site: Wetlands
-  accept 95664 item 270866 -- Starts from Titan Relic
-  complete 95663
-  complete 95664
-  complete 95697
+  accept 95664 "Elder Knowledge" item 270866 -- Starts from Titan Relic
+  complete 95664 "Elder Knowledge"
+  complete 95697 "Changing Tastes"
 
 step Deathstalker Agent
-  turnin 95663
+  turnin 95663 "Dragonmaw Rumors"
 
 step Borstan
-  turnin 95697
+  zone map 1454
+  turnin 95697 "Changing Tastes"
 
 step Bashana Runetotem
-  turnin 95664
-  accept 98823 lvl 24
+  zone map 1456
+  turnin 95664 "Elder Knowledge"
+  accept 98823 "Earthen Echo" lvl 24
 
 step Deathstalker Agent
-  accept 95682 lvl 24
+  zone map 1437
+  accept 95682 "Open the Maw" lvl 24
 
 step Excavation Site: Wetlands, again
   enter "Excavation Site: Wetlands" map 1437 @50.7,61.1
 
 step Inside Excavation Site: Wetlands
-  complete 95682
-  complete 98823
+  complete 95682 "Open the Maw"
 
 step Muln Earthfury
-  turnin 98823
+  zone map 1412
+  turnin 98823 "Earthen Echo"
 
 step Deathstalker Agent
-  turnin 95682
+  zone map 1437
+  turnin 95682 "Open the Maw"

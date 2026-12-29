@@ -10,370 +10,412 @@ keywords dungeon quests, dire maul
 version 1
 
 step Sage Korolusk
-  accept 7481 lvl 54
+  accept 7481 "Elven Legends" lvl 54
 
 step Talo Thornhoof
-  accept 7489 lvl 54
+  accept 7489 "Lethtendris's Web" lvl 54
 
 step Azj'Tordin
-  accept 7441 lvl 54
+  accept 7441 "Pusillin and the Elder Azj'Tordin" lvl 54
 
 step Mokvar
   only Druid
+  zone map 1454
   tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
-  accept 84155 lvl 58
+  accept 84155 "An Earnest Proposition" lvl 58
 
 step Harbinger Balthazad
-  accept 7492 lvl 54
+  zone map 1458
+  accept 7492 "Camp Mojache" lvl 54
 
 step Broken Trap
-  accept 1193 object 179485 lvl 56
+  accept 1193 "A Broken Trap" object 179485 lvl 56
 
 step Knot Thimblejack
-  accept 5518 lvl 56
-  accept 5525 lvl 57
+  accept 5518 "The Gordok Ogre Suit" lvl 56
+  accept 5525 "Free Knot!" lvl 57
 
 step Stomper Kreeg
-  accept 5528 lvl 57
+  accept 5528 "The Gordok Taste Test" lvl 57
 
 step Shen'dralar Ancient
-  accept 7461 lvl 56
+  accept 7461 "The Madness Within" lvl 56
 
 step Captain Kromcrush
-  accept 7703 lvl 56
+  accept 7703 "Unfinished Gordok Business" lvl 56
 
 step An Earnest Proposition
   only Druid
-  complete 84155 map 1451 @29.4,78.6
+  zone map 1451
+  complete 84155 "An Earnest Proposition" map 1451 @29.4,78.6
 
 step Mokvar
   only Druid
-  turnin 84155
+  zone map 1454
+  turnin 84155 "An Earnest Proposition"
 
 step Mokvar
+  zone map 1454
   tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
-  accept 8923 lvl 58
+  accept 8923 "A Supernatural Device" lvl 58
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
-  turnin 8923
-  accept 8921 lvl 58
+  turnin 8923 "A Supernatural Device"
+  accept 8921 "The Ectoplasmic Distiller" lvl 58
 
 step The Ectoplasmic Distiller
-  complete 8921 map 1428 @45.3,43.4
+  zone map 1428
+  complete 8921 "The Ectoplasmic Distiller" map 1428 @45.3,43.4
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
-  turnin 8921
-  accept 8924 lvl 58
+  turnin 8921 "The Ectoplasmic Distiller"
+  accept 8924 "Hunting for Ectoplasm" lvl 58
 
 step Hunting for Ectoplasm
-  complete 8924 map 1451 @62.4,53
+  zone map 1451
+  complete 8924 "Hunting for Ectoplasm" map 1451 @62.4,53
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
-  turnin 8924
-  accept 8925 lvl 58
+  turnin 8924 "Hunting for Ectoplasm"
+  accept 8925 "A Portable Power Source" lvl 58
 
 step A Portable Power Source
-  complete 8925 map 1428 @35.4,57.8
+  zone map 1428
+  complete 8925 "A Portable Power Source" map 1428 @35.4,57.8
+
+step Mux Manascrambler
+  zone map 1446
+  tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
+  turnin 8925 "A Portable Power Source"
+  accept 8928 "A Shifty Merchant" lvl 58
+
+step A Shifty Merchant
+  complete 8928 "A Shifty Merchant"
 
 step Mux Manascrambler
   tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
-  turnin 8925
-  accept 8928 lvl 58
-  turnin 8928
-  accept 8978 lvl 58
+  turnin 8928 "A Shifty Merchant"
+  accept 8978 "Return to Mokvar" lvl 58
 
 step Mokvar
-  turnin 8978
+  zone map 1454
+  turnin 8978 "Return to Mokvar"
 
 step Mokvar
   only Druid
+  zone map 1454
   tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
-  accept 84171 lvl 58
-  turnin 84171
+  accept 84171 "Just Compensation" lvl 58
+
+step Just Compensation
+  only Druid
+  complete 84171 "Just Compensation"
 
 step Mokvar
+  only Druid
+  zone map 1454
+  turnin 84171 "Just Compensation"
+
+step Mokvar
+  zone map 1454
   tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
-  accept 8930 lvl 58
+  accept 8930 "In Search of Anthion" lvl 58
 
 step Anthion Harmon
+  zone map 1423
   tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
-  turnin 8930
-  accept 8945 lvl 58
+  turnin 8930 "In Search of Anthion"
+  accept 8945 "Dead Man's Plea" lvl 58
 
 step Stratholme
   tip Dead Man's Plea is done in Stratholme.
   enter "Stratholme" map 1423 @26.6,10.6
 
 step Inside Stratholme
-  complete 8945
+  complete 8945 "Dead Man's Plea"
 
 step Ysida Harmon
   tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
-  turnin 8945
-  accept 8946 lvl 58
+  turnin 8945 "Dead Man's Plea"
+  accept 8946 "Proof of Life" lvl 58
 
 step Anthion Harmon
   tip Leads to Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment and 2 more.
-  turnin 8946
-  accept 8947 lvl 58
-  turnin 8947
-  accept 8948 lvl 58
+  turnin 8946 "Proof of Life"
+  accept 8947 "Anthion's Strange Request" lvl 58
+
+step Anthion's Strange Request
+  complete 8947 "Anthion's Strange Request"
+
+step Anthion Harmon
+  turnin 8947 "Anthion's Strange Request"
+  accept 8948 "Anthion's Old Friend" lvl 58
 
 step Dire Maul
+  zone map 1444
   enter "Dire Maul" map 1444 @59.2,45.1
 
 step Inside Dire Maul
-  accept 7498 item 18356 -- Starts from Garona: A Study on Stealth and Treachery
-  accept 7499 item 18357 -- Starts from Codex of Defense
-  accept 7500 item 18358 -- Starts from The Arcanist's Cookbook
-  accept 7501 item 18359 -- Starts from The Light and How to Swing It
-  accept 7502 item 18360 -- Starts from Harnessing Shadows
-  accept 7503 item 18361 -- Starts from The Greatest Race of Hunters
-  accept 7504 item 18362 -- Starts from Holy Bologna: What the Light Won't Tell You
-  accept 7505 item 18363 -- Starts from Frost Shock and You
-  accept 7506 item 18364 -- Starts from The Emerald Dream
-  accept 7507 item 18401 -- Starts from Nostro's Compendium of Dragon Slaying
-  complete 1193
-  complete 5518
-  complete 5525
-  complete 5528
-  complete 7441
-  complete 7461
-  complete 7481
-  complete 7489
-  complete 7492
-  complete 7498 only Rogue
-  complete 7499 only Warrior
-  complete 7500 only Mage
-  complete 7501 only Paladin
-  complete 7502 only Warlock
-  complete 7503 only Hunter
-  complete 7504 only Priest
-  complete 7505 only Shaman
-  complete 7506 only Druid
-  complete 7507 only Warrior,Paladin
-  complete 7703
-  complete 8948
+  accept 7498 "Garona: A Study on Stealth and Treachery" item 18356 -- Starts from Garona: A Study on Stealth and Treachery
+  accept 7499 "Codex of Defense" item 18357 -- Starts from Codex of Defense
+  accept 7500 "The Arcanist's Cookbook" item 18358 -- Starts from The Arcanist's Cookbook
+  accept 7501 "The Light and How To Swing It" item 18359 -- Starts from The Light and How to Swing It
+  accept 7502 "Harnessing Shadows" item 18360 -- Starts from Harnessing Shadows
+  accept 7503 "The Greatest Race of Hunters" item 18361 -- Starts from The Greatest Race of Hunters
+  accept 7504 "Holy Bologna: What the Light Won't Tell You" item 18362 -- Starts from Holy Bologna: What the Light Won't Tell You
+  accept 7505 "Frost Shock and You" item 18363 -- Starts from Frost Shock and You
+  accept 7506 "The Emerald Dream..." item 18364 -- Starts from The Emerald Dream
+  accept 7507 "Nostro's Compendium" item 18401 -- Starts from Nostro's Compendium of Dragon Slaying
+  complete 1193 "A Broken Trap"
+  complete 5518 "The Gordok Ogre Suit"
+  complete 5525 "Free Knot!"
+  complete 7441 "Pusillin and the Elder Azj'Tordin"
+  complete 7461 "The Madness Within"
+  complete 7481 "Elven Legends"
+  complete 7489 "Lethtendris's Web"
+  complete 7703 "Unfinished Gordok Business"
 
 step Sage Korolusk
-  turnin 7481
+  turnin 7481 "Elven Legends"
 
 step Talo Thornhoof
-  turnin 7489
-  turnin 7492
+  turnin 7489 "Lethtendris's Web"
+  turnin 7492 "Camp Mojache"
 
 step Azj'Tordin
-  turnin 7441
+  turnin 7441 "Pusillin and the Elder Azj'Tordin"
 
 step Broken Trap
-  turnin 1193 object 179485
+  turnin 1193 "A Broken Trap" object 179485
 
 step Knot Thimblejack
-  turnin 5518
-  turnin 5525
+  turnin 5518 "The Gordok Ogre Suit"
+  turnin 5525 "Free Knot!"
 
 step Stomper Kreeg
-  turnin 5528
+  turnin 5528 "The Gordok Taste Test"
 
 step Shen'dralar Ancient
-  turnin 7461
+  turnin 7461 "The Madness Within"
 
 step Lorekeeper Kildrath
   only Rogue
-  turnin 7498
+  turnin 7498 "Garona: A Study on Stealth and Treachery"
 
 step Lorekeeper Kildrath
   only Warrior
-  turnin 7499
+  turnin 7499 "Codex of Defense"
 
 step Lorekeeper Kildrath
   only Mage
-  turnin 7500
+  turnin 7500 "The Arcanist's Cookbook"
 
 step Lorekeeper Mykos
   only Paladin
-  turnin 7501
+  turnin 7501 "The Light and How To Swing It"
 
 step Lorekeeper Mykos
   only Warlock
-  turnin 7502
+  turnin 7502 "Harnessing Shadows"
 
 step Lorekeeper Mykos
   only Hunter
-  turnin 7503
+  turnin 7503 "The Greatest Race of Hunters"
 
 step Lorekeeper Javon
   only Priest
-  turnin 7504
+  turnin 7504 "Holy Bologna: What the Light Won't Tell You"
 
 step Lorekeeper Javon
   only Shaman
-  turnin 7505
+  turnin 7505 "Frost Shock and You"
 
 step Lorekeeper Javon
   only Druid
-  turnin 7506
+  turnin 7506 "The Emerald Dream..."
 
 step Lorekeeper Lydros
   only Warrior,Paladin
-  turnin 7507
+  turnin 7507 "Nostro's Compendium"
 
 step Captain Kromcrush
-  turnin 7703
+  turnin 7703 "Unfinished Gordok Business"
 
 step Falrin Treeshaper
-  turnin 8948
+  turnin 8948 "Anthion's Old Friend"
 
 step Lorekeeper Lydros
-  accept 7484 lvl 54
-  accept 98685 lvl 54
+  accept 7484 "Libram of Focus" lvl 54
+  accept 98685 "Libram of Binding" lvl 54
 
 step Shen'dralar Ancient
-  accept 7877 lvl 56
+  accept 7877 "The Treasure of the Shen'dralar" lvl 56
 
 step Falrin Treeshaper
-  accept 8949 lvl 58
+  accept 8949 "Falrin's Vendetta" lvl 58
 
 step Dire Maul, again
   enter "Dire Maul" map 1444 @59.2,45.1
 
 step Inside Dire Maul
-  accept 7508 item 18513 -- Starts from A Dull and Flat Elven Blade
-  complete 7484
-  complete 7508 only Warrior,Paladin
-  complete 7877
-  complete 8949
-  complete 98685
+  accept 7508 "The Forging of Quel'Serrar" item 18513 -- Starts from A Dull and Flat Elven Blade
+  complete 7484 "Libram of Focus"
+  complete 8949 "Falrin's Vendetta"
+  complete 98685 "Libram of Binding"
 
 step Lorekeeper Lydros
-  turnin 7484
-  turnin 98685
+  turnin 7484 "Libram of Focus"
+  turnin 98685 "Libram of Binding"
 
 step Lorekeeper Lydros
   only Warrior,Paladin
-  turnin 7508
+  turnin 7508 "The Forging of Quel'Serrar"
 
 step Treasure of the Shen'dralar
-  turnin 7877 object 179517
+  turnin 7877 "The Treasure of the Shen'dralar" object 179517
 
 step Falrin Treeshaper
-  turnin 8949
-  accept 8950 lvl 58
+  turnin 8949 "Falrin's Vendetta"
+  accept 8950 "The Instigator's Enchantment" lvl 58
 
 step Dire Maul, again
   enter "Dire Maul" map 1444 @59.2,45.1
 
 step Inside Dire Maul
-  complete 8950
+  complete 8950 "The Instigator's Enchantment"
 
 step Falrin Treeshaper
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8950
-  accept 9015 lvl 58
+  turnin 8950 "The Instigator's Enchantment"
+  accept 9015 "The Challenge" lvl 58
 
 step Blackrock Depths
+  zone map 1427
   tip The Challenge is done in Blackrock Depths.
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  complete 9015
+  complete 9015 "The Challenge"
 
 step Anthion Harmon
-  turnin 9015
+  zone map 1423
+  turnin 9015 "The Challenge"
 
 step Anthion Harmon
   only Druid
+  zone map 1423
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 84187 lvl 58
+  accept 84187 "Anthion's Parting Words" lvl 58
 
 step Anthion Harmon
   only Warlock
+  zone map 1423
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 84193 lvl 58
+  accept 84193 "Anthion's Parting Words" lvl 58
+
+step Anthion's Parting Words
+  only Druid
+  complete 84187 "Anthion's Parting Words"
+
+step Anthion's Parting Words
+  only Warlock
+  complete 84193 "Anthion's Parting Words"
 
 step Mokvar
   only Druid
-  turnin 84187
+  zone map 1454
+  turnin 84187 "Anthion's Parting Words"
 
 step Mokvar
   only Warlock
-  turnin 84193
+  zone map 1454
+  turnin 84193 "Anthion's Parting Words"
 
 step Mokvar
+  zone map 1454
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 8960 lvl 58
+  accept 8960 "Bodley's Unfortunate Fate" lvl 58
 
 step Bodley
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  turnin 8960
-  accept 8961 lvl 58
+  turnin 8960 "Bodley's Unfortunate Fate"
+  accept 8961 "Three Kings of Flame" lvl 58
 
 step Three Kings of Flame
-  complete 8961 map 1428 @73.1,67.6
+  zone map 1428
+  complete 8961 "Three Kings of Flame" map 1428 @73.1,67.6
 
 step Bodley
-  turnin 8961
+  turnin 8961 "Three Kings of Flame"
 
 step Bodley
   only Warrior,Mage
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet.
-  accept 8962 lvl 58
+  accept 8962 "Components of Importance" lvl 58
 
 step Components of Importance
   only Warrior,Mage
-  complete 8962 map 1451 @62.2,80.1
+  zone map 1451
+  complete 8962 "Components of Importance" map 1451 @62.2,80.1
 
 step Bodley
   only Warrior,Mage
-  turnin 8962
+  turnin 8962 "Components of Importance"
 
 step Bodley
   only Warlock,Druid
-  accept 8967 lvl 58
+  accept 8967 "The Left Piece of Lord Valthalak's Amulet" lvl 58
 
 step Dire Maul, again
+  zone map 1444
   enter "Dire Maul" map 1444 @59.2,45.1
 
 step Inside Dire Maul
-  complete 8967 only Warlock,Druid
+  complete 8967 "The Left Piece of Lord Valthalak's Amulet" only Warlock,Druid
 
 step Bodley
   only Warlock,Druid
-  turnin 8967
+  turnin 8967 "The Left Piece of Lord Valthalak's Amulet"
 
 step Bodley
   tip Leads to The Right Piece of Lord Valthalak's Amulet.
-  accept 8970 lvl 58
+  accept 8970 "I See Alcaz Island In Your Future..." lvl 58
 
 step I See Alcaz Island In Your Future...
-  complete 8970 map 1445 @76,18.4
+  zone map 1445
+  complete 8970 "I See Alcaz Island In Your Future..." map 1445 @76,18.4
 
 step Bodley
-  turnin 8970
+  turnin 8970 "I See Alcaz Island In Your Future..."
 
 step Bodley
   only Warrior,Rogue
   tip Leads to The Right Piece of Lord Valthalak's Amulet.
-  accept 8985 lvl 58
+  accept 8985 "More Components of Importance" lvl 58
 
 step More Components of Importance
   only Warrior,Rogue
-  complete 8985 map 1452 @66.6,57.3
+  zone map 1452
+  complete 8985 "More Components of Importance" map 1452 @66.6,57.3
 
 step Bodley
   only Warrior,Rogue
-  turnin 8985
-  accept 8990 lvl 58
+  turnin 8985 "More Components of Importance"
+  accept 8990 "The Right Piece of Lord Valthalak's Amulet" lvl 58
 
 step Dire Maul, again
+  zone map 1444
   enter "Dire Maul" map 1444 @59.2,45.1
 
 step Inside Dire Maul
-  complete 8990 only Warrior,Rogue
+  complete 8990 "The Right Piece of Lord Valthalak's Amulet" only Warrior,Rogue
 
 step Bodley
   only Warrior,Rogue
-  turnin 8990
+  turnin 8990 "The Right Piece of Lord Valthalak's Amulet"

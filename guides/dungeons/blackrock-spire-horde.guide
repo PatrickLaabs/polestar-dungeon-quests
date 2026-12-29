@@ -10,540 +10,638 @@ keywords dungeon quests, blackrock spire
 version 1
 
 step Shadowmage Vivian Lagrave
-  accept 4768 lvl 57
+  zone map 1418
+  accept 4768 "The Darkstone Tablet" lvl 57
 
 step Warlord Goretooth
-  accept 4903 lvl 55
-  accept 98325 lvl 55
+  accept 4903 "Warlord's Command" lvl 55
+  accept 98325 "Blood and Thunder" lvl 55
 
 step Lexlort
-  accept 4981 lvl 55
+  accept 4981 "Operative Bijou" lvl 55
 
 step Galamav the Marksman
-  accept 4724 lvl 55
+  accept 4724 "The Pack Mistress" lvl 55
 
 step Ragged John
-  accept 4866 lvl 55
+  zone map 1428
+  accept 4866 "Mother's Milk" lvl 55
 
 step Tinkee Steamboil
   tip Leads to Egg Freezing, Egg Collection, Tinkee Steamboil.
-  accept 4726 lvl 50
+  accept 4726 "Broodling Essence" lvl 50
 
 step Kibler
-  accept 4729 lvl 55
-  accept 4862 lvl 55
+  accept 4729 "Kibler's Exotic Pets" lvl 55
+  accept 4862 "En-Ay-Es-Tee-Why" lvl 55
 
 step Yeh'kinya
+  zone map 1446
   tip Leads to The Final Tablets.
-  accept 3520 lvl 40
+  accept 3520 "Screecher Spirits" lvl 40
 
 step Lorax
   only Warrior,Paladin,Shaman
+  zone map 1452
   tip Leads to The Demon Forge.
-  accept 5126 lvl 55
+  accept 5126 "Lorax's Tale" lvl 55
 
 step Mokvar
   only Druid
+  zone map 1454
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 84155 lvl 58
+  accept 84155 "An Earnest Proposition" lvl 58
 
 step Apothecary Zinge
-  accept 4769 lvl 57
+  zone map 1458
+  accept 4769 "Vivian Lagrave and the Darkstone Tablet" lvl 57
 
 step Screecher Spirits
-  complete 3520 map 1444 @44.7,37.6
+  zone map 1444
+  complete 3520 "Screecher Spirits" map 1444 @44.7,37.6
 
 step Broodling Essence
-  complete 4726 map 1428 @88.5,32.4
+  zone map 1428
+  complete 4726 "Broodling Essence" map 1428 @88.5,32.4
 
 step Lorax's Tale
   only Warrior,Paladin,Shaman
-  complete 5126 map 1452 @63.8,73.8
+  zone map 1452
+  complete 5126 "Lorax's Tale" map 1452 @63.8,73.8
 
 step An Earnest Proposition
   only Druid
-  complete 84155 map 1451 @29.4,78.6
+  zone map 1451
+  complete 84155 "An Earnest Proposition" map 1451 @29.4,78.6
 
 step Tinkee Steamboil
-  turnin 4726
+  zone map 1428
+  turnin 4726 "Broodling Essence"
 
 step Yeh'kinya
-  turnin 3520
+  zone map 1446
+  turnin 3520 "Screecher Spirits"
 
 step Lorax
   only Warrior,Paladin,Shaman
-  turnin 5126
+  zone map 1452
+  turnin 5126 "Lorax's Tale"
 
 step Mokvar
   only Druid
-  turnin 84155
+  zone map 1454
+  turnin 84155 "An Earnest Proposition"
 
 step Mokvar
+  zone map 1454
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8923 lvl 58
+  accept 8923 "A Supernatural Device" lvl 58
 
 step Tinkee Steamboil
+  zone map 1428
   tip Leads to Egg Freezing, Egg Collection, Tinkee Steamboil.
-  accept 4808 lvl 50
+  accept 4808 "Felnok Steelspring" lvl 50
 
 step Yeh'kinya
+  zone map 1446
   tip Leads to The Final Tablets.
-  accept 3527 lvl 40
+  accept 3527 "The Prophecy of Mosh'aru" lvl 40
 
 step Lorax
-  accept 5127 lvl 55
+  zone map 1452
+  accept 5127 "The Demon Forge" lvl 55
 
 step Zul'Farrak
+  zone map 1446
   tip The Prophecy of Mosh'aru is done in Zul'Farrak.
   enter "Zul'Farrak" map 1446 @38.7,20.1
 
 step Inside Zul'Farrak
-  complete 3527
+  complete 3527 "The Prophecy of Mosh'aru"
 
 step Mux Manascrambler
-  turnin 8923
+  turnin 8923 "A Supernatural Device"
 
 step Yeh'kinya
-  turnin 3527
+  turnin 3527 "The Prophecy of Mosh'aru"
 
 step Felnok Steelspring
+  zone map 1452
   tip Leads to Egg Freezing, Egg Collection, Tinkee Steamboil.
-  turnin 4808
-  accept 4809 lvl 50
+  turnin 4808 "Felnok Steelspring"
+  accept 4809 "Chillwind Horns" lvl 50
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8921 lvl 58
+  accept 8921 "The Ectoplasmic Distiller" lvl 58
 
 step Yeh'kinya
   tip Leads to The Final Tablets.
-  accept 4787 lvl 40
+  accept 4787 "The Ancient Egg" lvl 40
 
 step The Ancient Egg
-  complete 4787 map 1425 @57.6,86.8
+  zone map 1425
+  complete 4787 "The Ancient Egg" map 1425 @57.6,86.8
 
 step Chillwind Horns
-  complete 4809 map 1452 @58.4,21
+  zone map 1452
+  complete 4809 "Chillwind Horns" map 1452 @58.4,21
 
 step The Ectoplasmic Distiller
-  complete 8921 map 1428 @45.3,43.4
+  zone map 1428
+  complete 8921 "The Ectoplasmic Distiller" map 1428 @45.3,43.4
 
 step Mux Manascrambler
-  turnin 8921
+  zone map 1446
+  turnin 8921 "The Ectoplasmic Distiller"
 
 step Yeh'kinya
-  turnin 4787
+  turnin 4787 "The Ancient Egg"
 
 step Felnok Steelspring
+  zone map 1452
   tip Leads to Egg Freezing, Egg Collection, Tinkee Steamboil.
-  turnin 4809
-  accept 4810 lvl 50
+  turnin 4809 "Chillwind Horns"
+  accept 4810 "Return to Tinkee" lvl 50
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8924 lvl 58
+  accept 8924 "Hunting for Ectoplasm" lvl 58
 
 step Yeh'kinya
   tip Leads to The Final Tablets.
-  accept 3528 lvl 40
+  accept 3528 "The God Hakkar" lvl 40
 
 step The Temple of Atal'Hakkar
+  zone map 1435
   tip The God Hakkar is done in The Temple of Atal'Hakkar.
   enter "The Temple of Atal'Hakkar" map 1435 @69.9,53.5
 
 step Inside The Temple of Atal'Hakkar
-  complete 3528
+  complete 3528 "The God Hakkar"
 
 step Hunting for Ectoplasm
-  complete 8924 map 1451 @62.4,53
+  zone map 1451
+  complete 8924 "Hunting for Ectoplasm" map 1451 @62.4,53
 
 step Yeh'kinya
-  turnin 3528
+  zone map 1446
+  turnin 3528 "The God Hakkar"
 
 step Tinkee Steamboil
-  turnin 4810
+  zone map 1428
+  turnin 4810 "Return to Tinkee"
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8924
-  accept 8925 lvl 58
+  turnin 8924 "Hunting for Ectoplasm"
+  accept 8925 "A Portable Power Source" lvl 58
 
 step Tinkee Steamboil
-  accept 4734 lvl 57
+  zone map 1428
+  accept 4734 "Egg Freezing" lvl 57
 
 step Prospector Ironboot
+  zone map 1446
   tip Leads to The Final Tablets.
-  accept 5065 lvl 40
+  accept 5065 "The Lost Tablets of Mosh'aru" lvl 40
 
 step Felnok Steelspring
-  accept 4907 lvl 57
+  zone map 1452
+  accept 4907 "Tinkee Steamboil" lvl 57
 
 step The Lost Tablets of Mosh'aru
-  complete 5065 map 1423 @63.4,7.8
+  zone map 1423
+  complete 5065 "The Lost Tablets of Mosh'aru" map 1423 @63.4,7.8
 
 step A Portable Power Source
-  complete 8925 map 1428 @35.4,57.8
+  zone map 1428
+  complete 8925 "A Portable Power Source" map 1428 @35.4,57.8
 
 step Mux Manascrambler
-  turnin 8925
+  zone map 1446
+  turnin 8925 "A Portable Power Source"
 
 step Prospector Ironboot
-  turnin 5065
-  accept 4788 lvl 40
+  turnin 5065 "The Lost Tablets of Mosh'aru"
+  accept 4788 "The Final Tablets" lvl 40
 
 step Mux Manascrambler
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8928 lvl 58
-  turnin 8928
-  accept 8978 lvl 58
+  accept 8928 "A Shifty Merchant" lvl 58
+
+step A Shifty Merchant
+  complete 8928 "A Shifty Merchant"
+
+step Mux Manascrambler
+  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
+  turnin 8928 "A Shifty Merchant"
+  accept 8978 "Return to Mokvar" lvl 58
 
 step Mokvar
-  turnin 8978
+  zone map 1454
+  turnin 8978 "Return to Mokvar"
 
 step Mokvar
   only Druid
+  zone map 1454
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 84171 lvl 58
-  turnin 84171
+  accept 84171 "Just Compensation" lvl 58
+
+step Just Compensation
+  only Druid
+  complete 84171 "Just Compensation"
 
 step Mokvar
+  only Druid
+  zone map 1454
+  turnin 84171 "Just Compensation"
+
+step Mokvar
+  zone map 1454
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8930 lvl 58
+  accept 8930 "In Search of Anthion" lvl 58
 
 step Anthion Harmon
+  zone map 1423
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8930
-  accept 8945 lvl 58
+  turnin 8930 "In Search of Anthion"
+  accept 8945 "Dead Man's Plea" lvl 58
 
 step Stratholme
   tip Dead Man's Plea is done in Stratholme.
   enter "Stratholme" map 1423 @26.6,10.6
 
 step Inside Stratholme
-  complete 8945
+  complete 8945 "Dead Man's Plea"
 
 step Ysida Harmon
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8945
-  accept 8946 lvl 58
+  turnin 8945 "Dead Man's Plea"
+  accept 8946 "Proof of Life" lvl 58
 
 step Anthion Harmon
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8946
-  accept 8947 lvl 58
-  turnin 8947
-  accept 8948 lvl 58
+  turnin 8946 "Proof of Life"
+  accept 8947 "Anthion's Strange Request" lvl 58
 
-step Dire Maul
-  tip Anthion's Old Friend is done in Dire Maul.
-  enter "Dire Maul" map 1444 @59.2,45.1
+step Anthion's Strange Request
+  complete 8947 "Anthion's Strange Request"
 
-step Inside Dire Maul
-  complete 8948
+step Anthion Harmon
+  tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
+  turnin 8947 "Anthion's Strange Request"
+  accept 8948 "Anthion's Old Friend" lvl 58
 
 step Falrin Treeshaper
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8948
-  accept 8949 lvl 58
+  turnin 8948 "Anthion's Old Friend"
+  accept 8949 "Falrin's Vendetta" lvl 58
 
 step Falrin's Vendetta
-  complete 8949 map 1444 @59.4,43.4
+  zone map 1444
+  complete 8949 "Falrin's Vendetta" map 1444 @59.4,43.4
 
 step Falrin Treeshaper
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8949
-  accept 8950 lvl 58
+  turnin 8949 "Falrin's Vendetta"
+  accept 8950 "The Instigator's Enchantment" lvl 58
 
 step Dire Maul
   tip The Instigator's Enchantment is done in Dire Maul.
   enter "Dire Maul" map 1444 @59.2,45.1
 
 step Inside Dire Maul
-  complete 8950
+  complete 8950 "The Instigator's Enchantment"
 
 step Falrin Treeshaper
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8950
-  accept 9015 lvl 58
+  turnin 8950 "The Instigator's Enchantment"
+  accept 9015 "The Challenge" lvl 58
 
 step Blackrock Depths
+  zone map 1427
   tip The Challenge is done in Blackrock Depths.
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  complete 9015
+  complete 9015 "The Challenge"
 
 step Anthion Harmon
-  turnin 9015
+  zone map 1423
+  turnin 9015 "The Challenge"
 
 step Anthion Harmon
   only Druid
+  zone map 1423
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 84187 lvl 58
+  accept 84187 "Anthion's Parting Words" lvl 58
 
 step Anthion Harmon
   only Warlock
+  zone map 1423
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 84193 lvl 58
+  accept 84193 "Anthion's Parting Words" lvl 58
+
+step Anthion's Parting Words
+  only Druid
+  complete 84187 "Anthion's Parting Words"
+
+step Anthion's Parting Words
+  only Warlock
+  complete 84193 "Anthion's Parting Words"
 
 step Mokvar
   only Druid
-  turnin 84187
+  zone map 1454
+  turnin 84187 "Anthion's Parting Words"
 
 step Mokvar
   only Warlock
-  turnin 84193
+  zone map 1454
+  turnin 84193 "Anthion's Parting Words"
 
 step Mokvar
+  zone map 1454
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8960 lvl 58
+  accept 8960 "Bodley's Unfortunate Fate" lvl 58
 
 step Bodley
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  turnin 8960
-  accept 8961 lvl 58
+  turnin 8960 "Bodley's Unfortunate Fate"
+  accept 8961 "Three Kings of Flame" lvl 58
 
 step Three Kings of Flame
-  complete 8961 map 1428 @73.1,67.6
+  zone map 1428
+  complete 8961 "Three Kings of Flame" map 1428 @73.1,67.6
 
 step Bodley
-  turnin 8961
+  turnin 8961 "Three Kings of Flame"
 
 step Bodley
   only Warrior,Mage
   tip Leads to The Left Piece of Lord Valthalak's Amulet, The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8962 lvl 58
+  accept 8962 "Components of Importance" lvl 58
 
 step Components of Importance
   only Warrior,Mage
-  complete 8962 map 1451 @62.2,80.1
+  zone map 1451
+  complete 8962 "Components of Importance" map 1451 @62.2,80.1
 
 step Bodley
   only Warrior,Mage
-  turnin 8962
-  accept 8966 lvl 58
+  turnin 8962 "Components of Importance"
+  accept 8966 "The Left Piece of Lord Valthalak's Amulet" lvl 58
 
 step Blackrock Spire
+  zone map 1428
   enter "Blackrock Spire" map 1428 @32.9,25.3
 
 step Inside Blackrock Spire
-  accept 4742
-  accept 4867
-  accept 5047
-  accept 5160
-  accept 7761 item 18987 -- Starts from Blackhand's Command
-  complete 4724
-  complete 4729
-  complete 4734
-  complete 4742
-  complete 4768
-  complete 4769
-  complete 4788
-  complete 4862
-  complete 4866
-  complete 4867
-  complete 4903
-  complete 4907
-  complete 4981
-  complete 5047
-  complete 5127
-  complete 5160
-  complete 7761
-  complete 8966 only Warrior,Mage
-  complete 98325
-  turnin 4742
-  turnin 4867
-  turnin 4981
-  turnin 7761 object 179880
+  turnin 4981 "Operative Bijou"
+  turnin 7761 "Blackhand's Command" object 179880
+  accept 4742 "Seal of Ascension"
+  accept 4867 "Urok Doomhowl"
+  accept 5047 "Pip Quickwit, At Your Service!"
+  accept 5160 "The Matron Protectorate"
+  accept 7761 "Blackhand's Command" item 18987 -- Starts from Blackhand's Command
+  complete 4724 "The Pack Mistress"
+  complete 4729 "Kibler's Exotic Pets"
+  complete 4734 "Egg Freezing"
+  complete 4742 "Seal of Ascension"
+  complete 4768 "The Darkstone Tablet"
+  complete 4788 "The Final Tablets"
+  complete 4862 "En-Ay-Es-Tee-Why"
+  complete 4866 "Mother's Milk"
+  complete 4867 "Urok Doomhowl"
+  complete 4903 "Warlord's Command"
+  complete 5127 "The Demon Forge"
+  complete 8966 "The Left Piece of Lord Valthalak's Amulet" only Warrior,Mage
+  complete 98325 "Blood and Thunder"
+  turnin 4742 "Seal of Ascension"
+  turnin 4867 "Urok Doomhowl"
 
 step Shadowmage Vivian Lagrave
-  turnin 4768
-  turnin 4769
+  zone map 1418
+  turnin 4768 "The Darkstone Tablet"
+  turnin 4769 "Vivian Lagrave and the Darkstone Tablet"
 
 step Warlord Goretooth
-  turnin 4903
-  turnin 98325
+  turnin 4903 "Warlord's Command"
+  turnin 98325 "Blood and Thunder"
 
 step Galamav the Marksman
-  turnin 4724
+  turnin 4724 "The Pack Mistress"
 
 step Ragged John
-  turnin 4866
+  zone map 1428
+  turnin 4866 "Mother's Milk"
 
 step Tinkee Steamboil
-  turnin 4734
-  turnin 4907
+  turnin 4734 "Egg Freezing"
+  turnin 4907 "Tinkee Steamboil"
 
 step Kibler
-  turnin 4729
-  turnin 4862
+  turnin 4729 "Kibler's Exotic Pets"
+  turnin 4862 "En-Ay-Es-Tee-Why"
 
 step Prospector Ironboot
-  turnin 4788
+  zone map 1446
+  turnin 4788 "The Final Tablets"
 
 step Haleh
-  turnin 5160
+  zone map 1452
+  turnin 5160 "The Matron Protectorate"
 
 step Malyfous Darkhammer
-  turnin 5047
+  turnin 5047 "Pip Quickwit, At Your Service!"
 
 step Lorax
-  turnin 5127
+  turnin 5127 "The Demon Forge"
 
 step Bodley
   only Warrior,Mage
-  turnin 8966
+  turnin 8966 "The Left Piece of Lord Valthalak's Amulet"
 
 step Warlord Goretooth
+  zone map 1418
   tip Leads to For The Horde!, Oculus Illusions, Blood of the Black Dragon Champion.
-  accept 4941 lvl 55
+  accept 4941 "Eitrigg's Wisdom" lvl 55
 
 step Eitrigg's Wisdom
-  complete 4941 map 1454 @34.3,39.4
+  zone map 1454
+  complete 4941 "Eitrigg's Wisdom" map 1454 @34.3,39.4
 
 step Thrall
-  turnin 4941
-  accept 4974 lvl 55
+  turnin 4941 "Eitrigg's Wisdom"
+  accept 4974 "For The Horde!" lvl 55
 
 step Tinkee Steamboil
-  accept 4735 lvl 57
+  zone map 1428
+  accept 4735 "Egg Collection" lvl 57
 
 step Bodley
   tip Leads to The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8970 lvl 58
+  accept 8970 "I See Alcaz Island In Your Future..." lvl 58
 
 step I See Alcaz Island In Your Future...
-  complete 8970 map 1445 @76,18.4
+  zone map 1445
+  complete 8970 "I See Alcaz Island In Your Future..." map 1445 @76,18.4
 
 step Bodley
-  turnin 8970
+  turnin 8970 "I See Alcaz Island In Your Future..."
 
 step Bodley
   only Warrior,Rogue
   tip Leads to The Right Piece of Lord Valthalak's Amulet, Mea Culpa, Lord Valthalak.
-  accept 8985 lvl 58
+  accept 8985 "More Components of Importance" lvl 58
 
 step More Components of Importance
   only Warrior,Rogue
-  complete 8985 map 1452 @66.6,57.3
+  zone map 1452
+  complete 8985 "More Components of Importance" map 1452 @66.6,57.3
 
 step Bodley
   only Warrior,Rogue
-  turnin 8985
+  turnin 8985 "More Components of Importance"
 
 step Bodley
   only Paladin,Shaman,Druid
-  accept 8989 lvl 58
+  accept 8989 "The Right Piece of Lord Valthalak's Amulet" lvl 58
 
 step Blackrock Spire, again
+  zone map 1428
   enter "Blackrock Spire" map 1428 @32.9,25.3
 
 step Inside Blackrock Spire
-  accept 4743
-  accept 4982
-  complete 4735
-  complete 4743
-  complete 4974
-  complete 4982
-  complete 8989 only Paladin,Shaman,Druid
-  turnin 4743
-  turnin 4982
+  accept 4743 "Seal of Ascension"
+  accept 4982 "Bijou's Belongings"
+  complete 4735 "Egg Collection"
+  complete 4743 "Seal of Ascension"
+  complete 4974 "For The Horde!"
+  complete 4982 "Bijou's Belongings"
+  complete 8989 "The Right Piece of Lord Valthalak's Amulet" only Paladin,Shaman,Druid
+  turnin 4743 "Seal of Ascension"
+  turnin 4982 "Bijou's Belongings"
 
 step Tinkee Steamboil
-  turnin 4735
+  turnin 4735 "Egg Collection"
 
 step Thrall
-  turnin 4974
+  zone map 1454
+  turnin 4974 "For The Horde!"
 
 step Bodley
   only Paladin,Shaman,Druid
-  turnin 8989
+  turnin 8989 "The Right Piece of Lord Valthalak's Amulet"
 
 step Thrall
   tip Leads to Oculus Illusions, Blood of the Black Dragon Champion.
-  accept 6566 lvl 55
+  accept 6566 "What the Wind Carries" lvl 55
 
 step What the Wind Carries
-  complete 6566 map 1454 @31.7,37.8
+  complete 6566 "What the Wind Carries" map 1454 @31.7,37.8
 
 step Thrall
   tip Leads to Oculus Illusions, Blood of the Black Dragon Champion.
-  turnin 6566
-  accept 6567 lvl 55
+  turnin 6566 "What the Wind Carries"
+  accept 6567 "The Champion of the Horde" lvl 55
 
 step Rexxar
+  zone map 1443
   tip Leads to Oculus Illusions, Blood of the Black Dragon Champion.
-  turnin 6567
-  accept 6568 lvl 55
+  turnin 6567 "The Champion of the Horde"
+  accept 6568 "The Testament of Rexxar" lvl 55
 
 step Myranda the Hag
-  turnin 6568
-  accept 6569 lvl 55
+  zone map 1422
+  turnin 6568 "The Testament of Rexxar"
+  accept 6569 "Oculus Illusions" lvl 55
 
 step Bodley
   tip Leads to Mea Culpa, Lord Valthalak.
-  accept 8994 lvl 58
-  turnin 8994
-  accept 8995 lvl 58
+  accept 8994 "Final Preparations" lvl 58
+
+step Final Preparations
+  complete 8994 "Final Preparations"
+
+step Bodley
+  turnin 8994 "Final Preparations"
+  accept 8995 "Mea Culpa, Lord Valthalak" lvl 58
 
 step Blackrock Spire, again
+  zone map 1428
   enter "Blackrock Spire" map 1428 @32.9,25.3
 
 step Inside Blackrock Spire
-  accept 4983
-  complete 4983
-  complete 6569
-  complete 8995
-  turnin 8995
+  accept 4983 "Bijou's Reconnaissance Report"
+  complete 6569 "Oculus Illusions"
+  complete 8995 "Mea Culpa, Lord Valthalak"
+  turnin 8995 "Mea Culpa, Lord Valthalak"
 
 step Lexlort
-  turnin 4983
+  zone map 1418
+  turnin 4983 "Bijou's Reconnaissance Report"
 
 step Myranda the Hag
+  zone map 1422
   tip Leads to Blood of the Black Dragon Champion.
-  turnin 6569
-  accept 6570 lvl 55
+  turnin 6569 "Oculus Illusions"
+  accept 6570 "Emberstrife" lvl 55
 
 step Emberstrife
+  zone map 1445
   tip Leads to Blood of the Black Dragon Champion.
-  turnin 6570
-  accept 6582 lvl 55
-  accept 6583 lvl 55
-  accept 6584 lvl 55
+  turnin 6570 "Emberstrife"
+  accept 6582 "The Test of Skulls, Scryer" lvl 55
+  accept 6583 "The Test of Skulls, Somnus" lvl 55
+  accept 6584 "The Test of Skulls, Chronalis" lvl 55
 
 step The Test of Skulls, Scryer
-  complete 6582 map 1452 @52.7,55.9
+  zone map 1452
+  complete 6582 "The Test of Skulls, Scryer" map 1452 @52.7,55.9
 
 step The Test of Skulls, Somnus
-  complete 6583 map 1435 @76,66.6
+  zone map 1435
+  complete 6583 "The Test of Skulls, Somnus" map 1435 @76,66.6
 
 step The Test of Skulls, Chronalis
-  complete 6584 map 1446 @64.2,48.5
+  zone map 1446
+  complete 6584 "The Test of Skulls, Chronalis" map 1446 @64.2,48.5
 
 step Emberstrife
+  zone map 1445
   tip Leads to Blood of the Black Dragon Champion.
-  turnin 6582
-  turnin 6583
-  turnin 6584
-  accept 6585 lvl 55
+  turnin 6582 "The Test of Skulls, Scryer"
+  turnin 6583 "The Test of Skulls, Somnus"
+  turnin 6584 "The Test of Skulls, Chronalis"
+  accept 6585 "The Test of Skulls, Axtroz" lvl 55
 
 step The Test of Skulls, Axtroz
-  complete 6585 map 1437 @81.8,48.2
+  zone map 1437
+  complete 6585 "The Test of Skulls, Axtroz" map 1437 @81.8,48.2
 
 step Emberstrife
+  zone map 1445
   tip Leads to Blood of the Black Dragon Champion.
-  turnin 6585
-  accept 6601 lvl 55
+  turnin 6585 "The Test of Skulls, Axtroz"
+  accept 6601 "Ascension..." lvl 55
 
 step Rexxar
-  turnin 6601
-  accept 6602 lvl 55
+  zone map 1443
+  turnin 6601 "Ascension..."
+  accept 6602 "Blood of the Black Dragon Champion" lvl 55
 
 step Blackrock Spire, again
+  zone map 1428
   enter "Blackrock Spire" map 1428 @32.9,25.3
 
 step Inside Blackrock Spire
-  complete 6602
+  complete 6602 "Blood of the Black Dragon Champion"
 
 step Rexxar
-  turnin 6602
+  zone map 1443
+  turnin 6602 "Blood of the Black Dragon Champion"

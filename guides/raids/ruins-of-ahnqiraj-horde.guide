@@ -13,8 +13,7 @@ step Ruins of Ahn'Qiraj
   enter "Ruins of Ahn'Qiraj" map 1451 @28.6,92.3
 
 step Inside Ruins of Ahn'Qiraj
-  accept 8791 item 21220 -- Starts from Head of Ossirian the Unscarred
-  complete 8791
+  accept 8791 "The Fall of Ossirian" item 21220 -- Starts from Head of Ossirian the Unscarred
 
 step Commander Mar'alith
-  turnin 8791
+  turnin 8791 "The Fall of Ossirian"

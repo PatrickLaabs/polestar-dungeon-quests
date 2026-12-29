@@ -31,6 +31,9 @@ NPC = {int(k): v for k, v in data['npcs'].items()}
 OBJ = {int(k): v for k, v in data['objects'].items()}
 ITEM = {int(k): v for k, v in data['items'].items()}
 SPOTS = data['spots']
+for k, v in json.load(open(os.path.join(ROOT, 'tools', 'overrides.json'), encoding='utf-8')).items():
+    if k.isdigit() and int(k) in Q:
+        Q[int(k)].update({f: x for f, x in v.items() if not f.startswith('_')})
 
 RACE = {1: 'Human', 2: 'Orc', 3: 'Dwarf', 4: 'NightElf', 5: 'Undead', 6: 'Tauren', 7: 'Gnome', 8: 'Troll',
         95: 'Skyborne', 96: 'Skyborne'}
@@ -79,6 +82,13 @@ def cond(q, side):
 def place_of(kind, eid):
     e = (NPC if kind == 'npc' else OBJ).get(eid)
     return e and e.get('at')
+
+
+def map_of(ent):
+    if not ent or ent[0] == 'item':
+        return None
+    p = place_of(*ent)
+    return p.get('m') if p else None
 
 
 def start_of(q):
@@ -139,6 +149,10 @@ def only(c):
     return ('  only ' + ','.join(c) + '\n') if c else ''
 
 
+def title(i):
+    return ' "%s"' % Q[i]['en'].replace('"', "'")
+
+
 def goal_mod(ent, verb):
     if not ent:
         return ''
@@ -169,14 +183,15 @@ def build(aid, side):
         if any(x in chosen for x in q['ex']):
             return False
         needs = []
-        for p in q['pre']:
+        for p in [p for p in q['pre'] if not (Q.get(p) or {}).get('bc')]:
             if take(p, depth + 1):
                 needs.append(p)
             else:
                 return False  # a required prerequisite this side cannot do
         if q['pre1']:
             picked, seen_cond = [], set()
-            for p in q['pre1']:
+            options = [p for p in q['pre1'] if not (Q.get(p) or {}).get('bc')] or q['pre1']
+            for p in options:
                 if p in Q and eligible(Q[p], side):
                     c = cond(Q[p], side)
                     if c in seen_cond:
@@ -234,22 +249,33 @@ def build(aid, side):
 
     steps = []  # [title, cond, body]
 
-    def step(title, body, c=()):
+    def step(title, body, c=(), where=None):
         if not body:
             return
+        if where is None:
+            for b in body:
+                m = re.search(r' map (\d+) @', b)
+                if m:
+                    where = int(m.group(1))
+                    break
         last = steps[-1] if steps else None
         # same person right after: one step (hand in, then pick up the next quest)
-        if last and last[0] == title and last[1] == c and not title.startswith('Inside') and \
+        if last and last[0] == title and last[1] == c and not title.startswith('Inside') and last[3] == where and \
                 not any(b.startswith('enter ') for b in body + last[2]):
             last[2] += [b for b in body if not (b.startswith('tip ') and any(x.startswith('tip ') for x in last[2]))]
             return
-        steps.append([title, c, list(body)])
+        steps.append([title, c, list(body), where])
 
     def render():
-        for title, c, body in steps:
+        zone = ent[0] if ent else None
+        for title, c, body, where in steps:
             w('step %s' % title)
             if c:
                 w(only(c).rstrip('\n'))
+            # name the zone on every step that sets one after an `only` step, so hidden steps don't leave it wrong
+            if where and (where != zone or c):
+                w('  zone map %d' % where)
+                zone = where if not c else None
             body = [b for b in body if b.startswith('tip ')] + [b for b in body if not b.startswith('tip ')]
             for b in body:
                 w('  ' + b)
@@ -306,8 +332,8 @@ def build(aid, side):
                 if s and s[0] == 'item':
                     body.insert(0, 'tip Starts from %s.' % ename(s))
                 for i in ids:
-                    body.append('accept %d%s lvl %d' % (i, goal_mod(s, 'accept'), max(1, Q[i]['req'])))
-                step(ename(s), body, c)
+                    body.append('accept %d%s%s lvl %d' % (i, title(i), goal_mod(s, 'accept'), max(1, Q[i]['req'])))
+                step(ename(s), body, c, map_of(s))
 
             # 2. objectives outside this dungeon
             for i in layer:
@@ -318,20 +344,20 @@ def build(aid, side):
                 # a dungeon quest's objectives are the run's work, even where its mobs also live outside
                 spot = objective_spot(q, near) if q['dg'] != aid else None
                 if spot:
-                    step(q['en'], ['complete %d map %d @%s,%s' % (i, spot[0], fmt(spot[1]), fmt(spot[2]))], c)
+                    step(q['en'], ['complete %d%s map %d @%s,%s' % (i, title(i), spot[0], fmt(spot[1]), fmt(spot[2]))], c)
                     if i in run_qs:
                         run_qs.remove(i)
                 elif q['dg'] == aid:
                     continue  # done in the run
-                elif q['dg']:
+                elif q['dg'] and q.get('hasobj'):
                     other = D.get(q['dg'])
                     oe = entrance(q['dg'])
                     if other and oe:
                         step(other['en'], ['tip %s is done in %s.' % (q['en'], other['en']),
                                            'enter "%s" map %d @%s,%s' % (other['en'], oe[0], fmt(oe[1]), fmt(oe[2]))], c)
-                    step('Inside %s' % (other['en'] if other else 'the dungeon'), ['complete %d' % i], c)
-                elif q['obj']:
-                    step(q['en'], ['complete %d' % i], c)
+                    step('Inside %s' % (other['en'] if other else 'the dungeon'), ['complete %d%s' % (i, title(i))], c)
+                elif q.get('hasobj'):
+                    step(q['en'], ['complete %d%s' % (i, title(i))], c)
 
             # 3. hand in what is not a quest of this run
             groups = {}
@@ -342,7 +368,7 @@ def build(aid, side):
                 groups.setdefault((f, cond(Q[i], side)), []).append(i)
             nxt = {ename(start_of(Q[i])) for i in in_phase if depth[i] == lvl + 1}
             for (f, c), ids in sorted(groups.items(), key=lambda kv: (ename(kv[0][0]) in nxt, sort_key(kv[0][0]))):
-                step(ename(f), ['turnin %d%s' % (i, goal_mod(f, 'turnin')) for i in ids], c)
+                step(ename(f), ['turnin %d%s%s' % (i, title(i), goal_mod(f, 'turnin')) for i in ids], c, map_of(f))
 
         if not run_qs and not later_inside:
             continue
@@ -353,20 +379,30 @@ def build(aid, side):
             step(name if runs == 1 else '%s, again' % name,
                  ['enter "%s" map %d @%s,%s' % (name, ent[0], fmt(ent[1]), fmt(ent[2]))])
         body = []
+        # hand-ins that need nothing (breadcrumbs, deliveries) first: they can gate what is offered inside
+        done_inside = []
+        for i in run_qs:
+            f = finish_of(Q[i])
+            if inside(f, aid) and not Q[i].get('hasobj'):
+                c = cond(Q[i], side)
+                body.append('turnin %d%s%s%s' % (i, title(i), goal_mod(f, 'turnin'), (' only ' + ','.join(c)) if c else ''))
+                done_inside.append(i)
         for i in later_inside:
             s = start_of(Q[i])
             if s and s[0] == 'item':
-                body.append('accept %d item %d -- Starts from %s' % (i, s[1], ename(s)))
+                body.append('accept %d%s item %d -- Starts from %s' % (i, title(i), s[1], ename(s)))
             else:
-                body.append('accept %d' % i)
+                body.append('accept %d%s' % (i, title(i)))
         for i in run_qs:
+            if not Q[i].get('hasobj'):
+                continue
             c = cond(Q[i], side)
-            body.append('complete %d%s' % (i, (' only ' + ','.join(c)) if c else ''))
+            body.append('complete %d%s%s' % (i, title(i), (' only ' + ','.join(c)) if c else ''))
         for i in run_qs:
             f = finish_of(Q[i])
-            if inside(f, aid):
+            if inside(f, aid) and i not in done_inside:
                 c = cond(Q[i], side)
-                body.append('turnin %d%s%s' % (i, goal_mod(f, 'turnin'), (' only ' + ','.join(c)) if c else ''))
+                body.append('turnin %d%s%s%s' % (i, title(i), goal_mod(f, 'turnin'), (' only ' + ','.join(c)) if c else ''))
         step('Inside %s' % name, body)
 
         # 5. hand in the run's quests
@@ -377,7 +413,7 @@ def build(aid, side):
                 continue
             groups.setdefault((f, cond(Q[i], side)), []).append(i)
         for (f, c), ids in sorted(groups.items(), key=lambda kv: sort_key(kv[0][0])):
-            step(ename(f), ['turnin %d%s' % (i, goal_mod(f, 'turnin')) for i in ids], c)
+            step(ename(f), ['turnin %d%s%s' % (i, title(i), goal_mod(f, 'turnin')) for i in ids], c, map_of(f))
 
     render()
     text = '\n'.join(lines).rstrip() + '\n'

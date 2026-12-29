@@ -10,78 +10,85 @@ keywords dungeon quests, city of dalaran
 version 1
 
 step Archmage Celindra
-  accept 96603 lvl 48
+  accept 96603 "Unstable Magic" lvl 48
 
 step Arille Azuregaze
-  accept 96609 lvl 44
+  accept 96609 "A Taste of Home" lvl 44
 
 step Orphan Matron Aria
   tip Leads to Thicker Than Water.
-  accept 96797 lvl 45
+  accept 96797 "The Orphan" lvl 45
 
 step Emissary Jacques
+  zone map 1424
   tip Leads to Starving Arcane, Heart of Disruption.
-  accept 92432 lvl 30
+  accept 92432 "An Alarming Request" lvl 30
 
 step Shylamiir
-  accept 92456 lvl 24
+  zone map 1453
+  accept 92456 "A Green Sample" lvl 24
 
 step High Sorcerer Andromath
-  accept 92489 lvl 24
+  accept 92489 "Power Overwhelming" lvl 24
 
 step Lieutenant Connar
-  turnin 96797
+  zone map 1419
+  turnin 96797 "The Orphan"
 
 step Image of Archmage Modera
-  turnin 92432
-  accept 92457 lvl 24
-  accept 92458 lvl 24
+  zone map 1421
+  turnin 92432 "An Alarming Request"
+  accept 92457 "Starving Arcane" lvl 24
+  accept 92458 "Heart of Disruption" lvl 24
 
 step Lieutenant Connar
+  zone map 1419
   tip Leads to Thicker Than Water.
-  accept 96798 lvl 45
+  accept 96798 "Into the Darkness" lvl 45
 
 step Sergeant Danneth
   tip Leads to Thicker Than Water.
-  turnin 96798
-  accept 96811 lvl 45
+  turnin 96798 "Into the Darkness"
+  accept 96811 "Escaping the Shadows" lvl 45
 
 step Lieutenant Connar
   tip Leads to Thicker Than Water.
-  turnin 96811
-  accept 96799 lvl 45
+  turnin 96811 "Escaping the Shadows"
+  accept 96799 "A Heavy Responsibility" lvl 45
 
 step Sergeant Danneth
-  turnin 96799
-  accept 96812 lvl 45
+  turnin 96799 "A Heavy Responsibility"
+  accept 96812 "Thicker Than Water" lvl 45
 
 step City of Dalaran
+  zone map 1416
   enter "City of Dalaran" map 1416 @8.5,59.2
 
 step Inside City of Dalaran
-  complete 92456
-  complete 92457
-  complete 92458
-  complete 92489
-  complete 96603
-  complete 96609
-  complete 96812
+  complete 92456 "A Green Sample"
+  complete 92457 "Starving Arcane"
+  complete 92458 "Heart of Disruption"
+  complete 92489 "Power Overwhelming"
+  complete 96603 "Unstable Magic"
+  complete 96609 "A Taste of Home"
 
 step Archmage Celindra
-  turnin 96603
+  turnin 96603 "Unstable Magic"
 
 step Arille Azuregaze
-  turnin 96609
+  turnin 96609 "A Taste of Home"
 
 step Orphan Matron Aria
-  turnin 96812
+  turnin 96812 "Thicker Than Water"
 
 step Image of Archmage Modera
-  turnin 92457
-  turnin 92458
+  zone map 1421
+  turnin 92457 "Starving Arcane"
+  turnin 92458 "Heart of Disruption"
 
 step Shylamiir
-  turnin 92456
+  zone map 1453
+  turnin 92456 "A Green Sample"
 
 step High Sorcerer Andromath
-  turnin 92489
+  turnin 92489 "Power Overwhelming"

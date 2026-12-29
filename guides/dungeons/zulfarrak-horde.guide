@@ -10,100 +10,118 @@ keywords dungeon quests, zulfarrak
 version 1
 
 step Mazu'kon
-  accept 96775 lvl 42
+  zone map 1412
+  accept 96775 "Zum'rah's Head" lvl 42
 
 step Venom Bottle
+  zone map 1425
   tip Leads to The Spider God.
-  accept 2933 object 142702 lvl 40
+  accept 2933 "Venom Bottles" object 142702 lvl 40
 
 step Krazek
-  accept 2864 lvl 40
+  zone map 1434
+  accept 2864 "Tran'rek" lvl 40
 
 step Wizzle Brassbolts
-  accept 2770 lvl 40
+  zone map 1441
+  accept 2770 "Gahz'rilla" lvl 40
 
 step Tabetha
-  accept 2846 lvl 40
+  zone map 1445
+  accept 2846 "Tiara of the Deep" lvl 40
 
 step Trenton Lighthammer
-  accept 3042 lvl 40
+  zone map 1446
+  accept 3042 "Troll Temper" lvl 40
 
 step Tran'rek
-  accept 2865 lvl 40
+  accept 2865 "Scarab Shells" lvl 40
 
 step Chief Engineer Bilgewhizzle
-  accept 2768 lvl 40
+  accept 2768 "Divino-matic Rod" lvl 40
 
 step Yeh'kinya
   tip Leads to The Prophecy of Mosh'aru.
-  accept 3520 lvl 40
+  accept 3520 "Screecher Spirits" lvl 40
 
 step Anastasia Hartwell
-  accept 2861 lvl 40
+  zone map 1458
+  accept 2861 "Tabetha's Task" lvl 40
 
 step Screecher Spirits
-  complete 3520 map 1444 @44.7,37.6
+  zone map 1444
+  complete 3520 "Screecher Spirits" map 1444 @44.7,37.6
 
 step Apothecary Lydon
-  turnin 2933
+  zone map 1424
+  turnin 2933 "Venom Bottles"
 
 step Yeh'kinya
-  turnin 3520
-  accept 3527 lvl 40
+  zone map 1446
+  turnin 3520 "Screecher Spirits"
+  accept 3527 "The Prophecy of Mosh'aru" lvl 40
 
 step Apothecary Lydon
+  zone map 1424
   tip Leads to The Spider God.
-  accept 2934 lvl 40
+  accept 2934 "Undamaged Venom Sac" lvl 40
 
 step Undamaged Venom Sac
-  complete 2934 map 1425 @33.3,70.8
+  zone map 1425
+  complete 2934 "Undamaged Venom Sac" map 1425 @33.3,70.8
 
 step Apothecary Lydon
+  zone map 1424
   tip Leads to The Spider God.
-  turnin 2934
-  accept 2935 lvl 40
+  turnin 2934 "Undamaged Venom Sac"
+  accept 2935 "Consult Master Gadrin" lvl 40
 
 step Master Gadrin
-  turnin 2935
-  accept 2936 lvl 40
+  zone map 1411
+  turnin 2935 "Consult Master Gadrin"
+  accept 2936 "The Spider God" lvl 40
 
 step Zul'Farrak
+  zone map 1446
   enter "Zul'Farrak" map 1446 @38.7,20.1
 
 step Inside Zul'Farrak
-  complete 2768
-  complete 2770
-  complete 2846
-  complete 2861
-  complete 2864
-  complete 2865
-  complete 2936
-  complete 3042
-  complete 3527
-  complete 96775
+  complete 2768 "Divino-matic Rod"
+  complete 2770 "Gahz'rilla"
+  complete 2846 "Tiara of the Deep"
+  complete 2865 "Scarab Shells"
+  complete 2936 "The Spider God"
+  complete 3042 "Troll Temper"
+  complete 3527 "The Prophecy of Mosh'aru"
+  complete 96775 "Zum'rah's Head"
 
 step Master Gadrin
-  turnin 2936
+  zone map 1411
+  turnin 2936 "The Spider God"
 
 step Mazu'kon
-  turnin 96775
+  zone map 1412
+  turnin 96775 "Zum'rah's Head"
 
 step Wizzle Brassbolts
-  turnin 2770
+  zone map 1441
+  turnin 2770 "Gahz'rilla"
 
 step Tabetha
-  turnin 2846
-  turnin 2861
+  zone map 1445
+  turnin 2846 "Tiara of the Deep"
+  turnin 2861 "Tabetha's Task"
 
 step Trenton Lighthammer
-  turnin 3042
+  zone map 1446
+  turnin 3042 "Troll Temper"
 
 step Tran'rek
-  turnin 2864
-  turnin 2865
+  turnin 2864 "Tran'rek"
+  turnin 2865 "Scarab Shells"
 
 step Chief Engineer Bilgewhizzle
-  turnin 2768
+  turnin 2768 "Divino-matic Rod"
 
 step Yeh'kinya
-  turnin 3527
+  turnin 3527 "The Prophecy of Mosh'aru"

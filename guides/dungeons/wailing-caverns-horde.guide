@@ -10,107 +10,110 @@ keywords dungeon quests, wailing caverns
 version 1
 
 step Nalpak
-  accept 1486 lvl 13
+  accept 1486 "Deviate Hides" lvl 13
 
 step Ebru
-  accept 1487 lvl 15
+  accept 1487 "Deviate Eradication" lvl 15
 
 step Tonga Runetotem
   tip Leads to Leaders of the Fang, Hamuul Runetotem, Nara Wildmane.
-  accept 870 lvl 10
+  accept 870 "The Forgotten Pools" lvl 10
 
 step Mebok Mizzyrix
   tip Leads to Smart Drinks.
-  accept 865 lvl 13
+  accept 865 "Raptor Horns" lvl 13
 
 step Crane Operator Bigglefuzz
-  accept 959 lvl 14
+  accept 959 "Trouble at the Docks" lvl 14
 
 step Apothecary Zamah
-  accept 962 lvl 14
+  zone map 1456
+  accept 962 "Serpentbloom" lvl 14
 
 step Raptor Horns
-  complete 865 map 1413 @54.3,50.6
+  zone map 1413
+  complete 865 "Raptor Horns" map 1413 @54.3,50.6
 
 step The Forgotten Pools
-  complete 870 map 1413 @45.1,22.5
+  complete 870 "The Forgotten Pools" map 1413 @45.1,22.5
 
 step Tonga Runetotem
-  turnin 870
+  turnin 870 "The Forgotten Pools"
 
 step Mebok Mizzyrix
-  turnin 865
-  accept 1491 lvl 13
+  turnin 865 "Raptor Horns"
+  accept 1491 "Smart Drinks" lvl 13
 
 step Tonga Runetotem
   tip Leads to Leaders of the Fang, Hamuul Runetotem, Nara Wildmane.
-  accept 877 lvl 10
+  accept 877 "The Stagnant Oasis" lvl 10
 
 step The Stagnant Oasis
-  complete 877 map 1413 @55.6,42.8
+  complete 877 "The Stagnant Oasis" map 1413 @55.6,42.8
 
 step Tonga Runetotem
   tip Leads to Leaders of the Fang, Hamuul Runetotem, Nara Wildmane.
-  turnin 877
-  accept 880 lvl 10
+  turnin 877 "The Stagnant Oasis"
+  accept 880 "Altered Beings" lvl 10
 
 step Altered Beings
-  complete 880 map 1413 @46.8,39.7
+  complete 880 "Altered Beings" map 1413 @46.8,39.7
 
 step Tonga Runetotem
-  turnin 880
-  accept 1489 lvl 12
+  turnin 880 "Altered Beings"
+  accept 1489 "Hamuul Runetotem" lvl 12
 
 step Wailing Caverns
   enter "Wailing Caverns" map 1413 @46.6,35.7
 
 step Inside Wailing Caverns
-  accept 6981 item 10441 -- Starts from Glowing Shard
-  complete 959
-  complete 962
-  complete 1486
-  complete 1487
-  complete 1489
-  complete 1491
-  complete 6981
+  accept 6981 "The Glowing Shard" item 10441 -- Starts from Glowing Shard
+  complete 959 "Trouble at the Docks"
+  complete 962 "Serpentbloom"
+  complete 1486 "Deviate Hides"
+  complete 1487 "Deviate Eradication"
+  complete 1491 "Smart Drinks"
+  complete 6981 "The Glowing Shard"
 
 step Nalpak
-  turnin 1486
+  turnin 1486 "Deviate Hides"
 
 step Ebru
-  turnin 1487
+  turnin 1487 "Deviate Eradication"
 
 step Falla Sagewind
-  turnin 6981
+  turnin 6981 "The Glowing Shard"
 
 step Mebok Mizzyrix
-  turnin 1491
+  turnin 1491 "Smart Drinks"
 
 step Crane Operator Bigglefuzz
-  turnin 959
+  turnin 959 "Trouble at the Docks"
 
 step Apothecary Zamah
-  turnin 962
+  zone map 1456
+  turnin 962 "Serpentbloom"
 
 step Arch Druid Hamuul Runetotem
-  turnin 1489
-  accept 1490 lvl 12
+  turnin 1489 "Hamuul Runetotem"
+  accept 1490 "Nara Wildmane" lvl 12
 
 step Wailing Caverns, again
+  zone map 1413
+  enter "Wailing Caverns" map 1413 @46.6,35.7
+
+step Nara Wildmane
+  zone map 1456
+  turnin 1490 "Nara Wildmane"
+  accept 914 "Leaders of the Fang" lvl 11
+
+step Wailing Caverns, again
+  zone map 1413
   enter "Wailing Caverns" map 1413 @46.6,35.7
 
 step Inside Wailing Caverns
-  complete 1490
+  complete 914 "Leaders of the Fang"
 
 step Nara Wildmane
-  turnin 1490
-  accept 914 lvl 11
-
-step Wailing Caverns, again
-  enter "Wailing Caverns" map 1413 @46.6,35.7
-
-step Inside Wailing Caverns
-  complete 914
-
-step Nara Wildmane
-  turnin 914
+  zone map 1456
+  turnin 914 "Leaders of the Fang"

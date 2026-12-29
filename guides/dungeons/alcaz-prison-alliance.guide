@@ -10,77 +10,85 @@ keywords dungeon quests, alcaz prison
 version 1
 
 step Archmage Lan'dalock
-  accept 96772 lvl 46
+  zone map 1416
+  accept 96772 "The Dragon's Journal" lvl 46
 
 step Master Mathias Shaw
+  zone map 1453
   tip Leads to The Secret Prison, Somber News, A Bit of Wet Work.
-  accept 95194 lvl 48
+  accept 95194 "Our Man in Theramore" lvl 48
 
 step Our Man in Theramore
-  complete 95194 map 1445 @66.2,45.1
+  zone map 1445
+  complete 95194 "Our Man in Theramore" map 1445 @66.2,45.1
 
 step Sully McCleary
   tip Leads to The Secret Prison, Somber News, A Bit of Wet Work.
-  turnin 95194
-  accept 95196 lvl 48
+  turnin 95194 "Our Man in Theramore"
+  accept 95196 "Watch Yer Back" lvl 48
 
 step Watch Yer Back
-  complete 95196 map 1445 @63.5,42.3
+  complete 95196 "Watch Yer Back" map 1445 @63.5,42.3
 
 step Sully McCleary
   tip Leads to The Secret Prison, Somber News, A Bit of Wet Work.
-  turnin 95196
-  accept 95198 lvl 48
+  turnin 95196 "Watch Yer Back"
+  accept 95198 "The Return of the King?" lvl 48
 
 step The Return of the King?
-  complete 95198 map 1445 @66.3,49.4
+  complete 95198 "The Return of the King?" map 1445 @66.3,49.4
 
 step Sully McCleary
-  turnin 95198
-  accept 95262 lvl 48
-  accept 96381 lvl 48
+  turnin 95198 "The Return of the King?"
+  accept 95262 "The Secret Prison" lvl 48
+  accept 96381 "A Bit of Wet Work" lvl 48
 
 step Alcaz Prison
   enter "Alcaz Prison" map 1445 @75.4,13.9
 
 step Inside Alcaz Prison
-  accept 96335
-  complete 95262
-  complete 96335
-  complete 96381
-  complete 96772
-  turnin 95262 object 630604
-  turnin 96335
+  accept 96335 "The Man in the Iron Chains"
+  complete 95262 "The Secret Prison"
+  complete 96335 "The Man in the Iron Chains"
+  complete 96772 "The Dragon's Journal"
+  turnin 95262 "The Secret Prison" object 630604
+  turnin 96335 "The Man in the Iron Chains"
 
 step Archmage Lan'dalock
-  turnin 96772
+  zone map 1416
+  turnin 96772 "The Dragon's Journal"
 
 step Sully McCleary
-  turnin 96381
+  zone map 1445
+  turnin 96381 "A Bit of Wet Work"
 
 step Alcaz Prison, again
   enter "Alcaz Prison" map 1445 @75.4,13.9
 
 step Inside Alcaz Prison
-  accept 96337
-  accept 95263
-  complete 95263
-  complete 96337
+  accept 96337 "More Valuable Than Gold"
+  accept 95263 "Somber News"
+  complete 96337 "More Valuable Than Gold"
 
 step Connery's Trunk
-  turnin 96337 object 611086
+  zone map 1436
+  turnin 96337 "More Valuable Than Gold" object 611086
 
 step Sully McCleary
-  turnin 95263
+  zone map 1445
+  turnin 95263 "Somber News"
 
 step Renzik "The Shiv"
-  accept 96377 lvl 48
+  zone map 1453
+  accept 96377 "State Secrets" lvl 48
 
 step Alcaz Prison, again
+  zone map 1445
   enter "Alcaz Prison" map 1445 @75.4,13.9
 
 step Inside Alcaz Prison
-  complete 96377
+  complete 96377 "State Secrets"
 
 step Renzik "The Shiv"
-  turnin 96377
+  zone map 1453
+  turnin 96377 "State Secrets"

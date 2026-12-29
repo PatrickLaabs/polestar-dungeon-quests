@@ -10,37 +10,43 @@ keywords dungeon quests, blackfathom deeps
 version 1
 
 step Gershala Nightwhisper
-  accept 1275 lvl 18
+  zone map 1439
+  accept 1275 "Researching the Corruption" lvl 18
 
 step Gerrig Bonegrip
-  accept 971 lvl 18
+  zone map 1455
+  accept 971 "Knowledge in the Deeps" lvl 18
 
 step Argent Guard Manados
-  accept 1199 lvl 20
+  zone map 1457
+  accept 1199 "Twilight Falls" lvl 20
 
 step Dawnwatcher Shaedlass
-  accept 1198 lvl 18
+  accept 1198 "In Search of Thaelrid" lvl 18
 
 step Blackfathom Deeps
+  zone map 1440
   enter "Blackfathom Deeps" map 1440 @14.5,14.2
 
 step Inside Blackfathom Deeps
-  accept 1200
-  complete 971
-  complete 1198
-  complete 1199
-  complete 1200
-  complete 1275
-  turnin 1198
+  turnin 1198 "In Search of Thaelrid"
+  accept 1200 "Blackfathom Villainy"
+  complete 971 "Knowledge in the Deeps"
+  complete 1199 "Twilight Falls"
+  complete 1200 "Blackfathom Villainy"
+  complete 1275 "Researching the Corruption"
 
 step Gershala Nightwhisper
-  turnin 1275
+  zone map 1439
+  turnin 1275 "Researching the Corruption"
 
 step Gerrig Bonegrip
-  turnin 971
+  zone map 1455
+  turnin 971 "Knowledge in the Deeps"
 
 step Argent Guard Manados
-  turnin 1199
+  zone map 1457
+  turnin 1199 "Twilight Falls"
 
 step Dawnwatcher Selgorm
-  turnin 1200
+  turnin 1200 "Blackfathom Villainy"

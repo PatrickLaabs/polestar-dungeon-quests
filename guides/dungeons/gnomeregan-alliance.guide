@@ -10,99 +10,102 @@ keywords dungeon quests, gnomeregan
 version 1
 
 step Ozzie Togglevolt
-  accept 2926 lvl 20
+  accept 2926 "Gnogaine" lvl 20
 
 step Gaxim Rustfizzle
-  accept 2931 lvl 25
+  zone map 1442
+  accept 2931 "Castpipe's Task" lvl 25
 
 step Brother Sarno
-  accept 2923 lvl 20
+  zone map 1453
+  accept 2923 "Tinkmaster Overspark" lvl 20
 
 step Shoni the Shilent
-  accept 2928 lvl 20
+  accept 2928 "Gyrodrillmatic Excavationators" lvl 20
 
 step Klockmort Spannerspan
-  accept 2924 lvl 24
+  zone map 1455
+  accept 2924 "Essential Artificials" lvl 24
 
 step High Tinker Mekkatorque
-  accept 2929 lvl 25
+  accept 2929 "The Grand Betrayal" lvl 25
 
 step Gnoarn
-  accept 2927 lvl 20
+  accept 2927 "The Day After" lvl 20
 
 step Tinkmaster Overspark
-  accept 2922 lvl 20
+  accept 2922 "Save Techbot's Brain!" lvl 20
 
 step Master Mechanic Castpipe
-  accept 2930 lvl 25
+  accept 2930 "Data Rescue" lvl 25
 
 step Mathiel
-  accept 2925 lvl 24
+  zone map 1457
+  accept 2925 "Klockmort's Essentials" lvl 24
 
 step Gnomeregan
+  zone map 1426
   enter "Gnomeregan" map 1426 @22,38.7
 
 step Inside Gnomeregan
-  accept 2904
-  accept 2945 item 9326 -- Starts from Grime-Encrusted Ring
-  accept 2951
-  complete 2904
-  complete 2922
-  complete 2923
-  complete 2924
-  complete 2925
-  complete 2926
-  complete 2927
-  complete 2928
-  complete 2929
-  complete 2930
-  complete 2931
-  complete 2945
-  complete 2951
-  turnin 2945 object 142487
-  turnin 2951 object 142487
+  turnin 2945 "Grime-Encrusted Ring" object 142487
+  accept 2904 "A Fine Mess"
+  accept 2945 "Grime-Encrusted Ring" item 9326 -- Starts from Grime-Encrusted Ring
+  accept 2951 "The Sparklematic 5200!"
+  complete 2904 "A Fine Mess"
+  complete 2922 "Save Techbot's Brain!"
+  complete 2924 "Essential Artificials"
+  complete 2926 "Gnogaine"
+  complete 2928 "Gyrodrillmatic Excavationators"
+  complete 2929 "The Grand Betrayal"
+  complete 2930 "Data Rescue"
+  complete 2951 "The Sparklematic 5200!"
+  turnin 2951 "The Sparklematic 5200!" object 142487
 
 step Ozzie Togglevolt
-  turnin 2926
-  turnin 2927
+  turnin 2926 "Gnogaine"
+  turnin 2927 "The Day After"
 
 step Scooty
-  turnin 2904
+  zone map 1434
+  turnin 2904 "A Fine Mess"
 
 step Shoni the Shilent
-  turnin 2928
+  zone map 1453
+  turnin 2928 "Gyrodrillmatic Excavationators"
 
 step Klockmort Spannerspan
-  turnin 2924
-  turnin 2925
+  zone map 1455
+  turnin 2924 "Essential Artificials"
+  turnin 2925 "Klockmort's Essentials"
 
 step High Tinker Mekkatorque
-  turnin 2929
+  turnin 2929 "The Grand Betrayal"
 
 step Tinkmaster Overspark
-  turnin 2922
-  turnin 2923
+  turnin 2922 "Save Techbot's Brain!"
+  turnin 2923 "Tinkmaster Overspark"
 
 step Master Mechanic Castpipe
-  turnin 2930
-  turnin 2931
+  turnin 2930 "Data Rescue"
+  turnin 2931 "Castpipe's Task"
 
 step Ozzie Togglevolt
-  accept 2962 lvl 20
+  zone map 1426
+  accept 2962 "The Only Cure is More Green Glow" lvl 20
 
 step Gnomeregan, again
   enter "Gnomeregan" map 1426 @22,38.7
 
 step Inside Gnomeregan
-  accept 2947
-  accept 2952
-  complete 2947
-  complete 2952
-  complete 2962
-  turnin 2952 object 142487
+  turnin 2952 "The Sparklematic 5200!" object 142487
+  accept 2947 "Return of the Ring"
+  accept 2952 "The Sparklematic 5200!"
+  complete 2962 "The Only Cure is More Green Glow"
 
 step Ozzie Togglevolt
-  turnin 2962
+  turnin 2962 "The Only Cure is More Green Glow"
 
 step Talvash del Kissel
-  turnin 2947
+  zone map 1455
+  turnin 2947 "Return of the Ring"

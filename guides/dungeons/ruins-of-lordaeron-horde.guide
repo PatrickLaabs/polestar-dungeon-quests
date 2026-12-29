@@ -11,126 +11,143 @@ version 1
 
 step Deathguard Linnea
   tip Leads to The Wrath of Rath'mael.
-  accept 356 lvl 6
+  accept 356 "Rear Guard Patrol" lvl 6
 
 step Apothecary Renferrel
+  zone map 1421
   tip Leads to The New Plague.
-  accept 447 lvl 9
+  accept 447 "A Recipe For Death" lvl 9
 
 step Tabitha Heartweaver
-  accept 92401 lvl 15
+  accept 92401 "A Frightened Request" lvl 15
 
 step Morbin Lightbane
-  accept 92421 lvl 15
+  zone map 1458
+  accept 92421 "Light's Justice" lvl 15
 
 step Rear Guard Patrol
-  complete 356 map 1420 @76.3,60.9
+  zone map 1420
+  complete 356 "Rear Guard Patrol" map 1420 @76.3,60.9
 
 step A Recipe For Death
-  complete 447 map 1421 @47.6,19.1
+  zone map 1421
+  complete 447 "A Recipe For Death" map 1421 @47.6,19.1
 
 step Deathguard Linnea
-  turnin 356
+  zone map 1420
+  turnin 356 "Rear Guard Patrol"
 
 step Master Apothecary Faranell
+  zone map 1458
   tip Leads to The New Plague.
-  turnin 447
-  accept 450 lvl 9
+  turnin 447 "A Recipe For Death"
+  accept 450 "A Recipe For Death" lvl 9
 
 step Deathguard Linnea
+  zone map 1420
   tip Leads to The Wrath of Rath'mael.
-  accept 99156 lvl 6
+  accept 99156 "Rear Guard Patrol" lvl 6
 
 step A Recipe For Death
-  complete 450 map 1421 @43,73.2
+  zone map 1421
+  complete 450 "A Recipe For Death" map 1421 @43,73.2
 
 step Rear Guard Patrol
-  complete 99156 map 1420 @83.1,44.8
+  zone map 1420
+  complete 99156 "Rear Guard Patrol" map 1420 @83.1,44.8
 
 step Deathguard Linnea
-  turnin 99156
+  turnin 99156 "Rear Guard Patrol"
 
 step Apothecary Renferrel
+  zone map 1421
   tip Leads to The New Plague.
-  turnin 450
-  accept 451 lvl 9
+  turnin 450 "A Recipe For Death"
+  accept 451 "A Recipe For Death" lvl 9
 
 step Deathguard Kristof
-  accept 92422 lvl 15
+  zone map 1420
+  accept 92422 "The Wrath of Rath'mael" lvl 15
 
 step A Recipe For Death
-  complete 451 map 1421 @72.2,35.7
+  zone map 1421
+  complete 451 "A Recipe For Death" map 1421 @72.2,35.7
 
 step Master Apothecary Faranell
-  turnin 451
+  zone map 1458
+  turnin 451 "A Recipe For Death"
 
 step Theodore Griffs
-  accept 95216 lvl 15
+  accept 95216 "The New Plague" lvl 15
 
 step Ruins of Lordaeron
+  zone map 1420
   enter "Ruins of Lordaeron" map 1420 @63.2,67.5
 
 step Inside Ruins of Lordaeron
-  accept 95204 item 275521 -- Starts from Crest of Lordaeron
-  accept 97288 item 280438 -- Starts from Abominable Head
-  complete 92401
-  complete 92421
-  complete 92422
-  complete 95204
-  complete 95216
-  complete 97288
+  accept 95204 "Crest of Lordaeron" item 275521 -- Starts from Crest of Lordaeron
+  accept 97288 "Unending Torment" item 280438 -- Starts from Abominable Head
+  complete 92401 "A Frightened Request"
+  complete 92421 "Light's Justice"
+  complete 92422 "The Wrath of Rath'mael"
+  complete 95216 "The New Plague"
 
 step Deathguard Kristof
-  turnin 92422
+  turnin 92422 "The Wrath of Rath'mael"
 
 step Tabitha Heartweaver
-  turnin 92401
+  zone map 1421
+  turnin 92401 "A Frightened Request"
 
 step Theodore Griffs
-  turnin 95216
+  zone map 1458
+  turnin 95216 "The New Plague"
 
 step Master Apothecary Faranell
-  turnin 97288
+  turnin 97288 "Unending Torment"
 
 step Morbin Lightbane
-  turnin 92421
+  turnin 92421 "Light's Justice"
 
 step Oran Snakewrithe
-  turnin 95204
+  turnin 95204 "Crest of Lordaeron"
 
 step Master Apothecary Faranell
-  accept 97289 lvl 15
+  accept 97289 "Unending Torment" lvl 15
 
 step Ruins of Lordaeron, again
+  zone map 1420
   enter "Ruins of Lordaeron" map 1420 @63.2,67.5
-
-step Inside Ruins of Lordaeron
-  complete 97289
 
 step Unfinished Abomination
+  zone map 1458
   tip Leads to Unending Torment, Unending Torment.
-  turnin 97289
-  accept 97290 lvl 15
+  turnin 97289 "Unending Torment"
+  accept 97290 "Unending Torment" lvl 15
 
 step Master Apothecary Faranell
-  turnin 97290
-  accept 97291 lvl 15
+  turnin 97290 "Unending Torment"
+  accept 97291 "Unending Torment" lvl 15
 
 step Ruins of Lordaeron, again
+  zone map 1420
   enter "Ruins of Lordaeron" map 1420 @63.2,67.5
 
 step Inside Ruins of Lordaeron
-  complete 97291
+  complete 97291 "Unending Torment"
 
 step Master Apothecary Faranell
-  turnin 97291
-  accept 97292 lvl 15
+  zone map 1458
+  turnin 97291 "Unending Torment"
+  accept 97292 "Unending Torment" lvl 15
 
 step Ruins of Lordaeron, again
+  zone map 1420
   enter "Ruins of Lordaeron" map 1420 @63.2,67.5
 
 step Inside Ruins of Lordaeron
-  complete 97292
+  complete 97292 "Unending Torment"
 
 step Master Apothecary Faranell
-  turnin 97292
+  zone map 1458
+  turnin 97292 "Unending Torment"

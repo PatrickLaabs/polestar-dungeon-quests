@@ -10,40 +10,49 @@ keywords dungeon quests, scarlet monastery
 version 1
 
 step Magus Olvek
-  accept 96800 lvl 30
+  zone map 1416
+  accept 96800 "Past Due" lvl 30
 
 step Brother Anton
+  zone map 1443
   tip Leads to In the Name of the Light.
-  accept 261 lvl 34
+  accept 261 "Down the Scarlet Path" lvl 34
 
 step Librarian Mae Paledust
-  accept 1050 lvl 28
+  zone map 1455
+  accept 1050 "Mythology of the Titans" lvl 28
 
 step Down the Scarlet Path
-  complete 261 map 1443 @63.2,88.8
+  zone map 1443
+  complete 261 "Down the Scarlet Path" map 1443 @63.2,88.8
 
 step Brother Anton
   tip Leads to In the Name of the Light.
-  turnin 261
-  accept 1052 lvl 34
+  turnin 261 "Down the Scarlet Path"
+  accept 1052 "Down the Scarlet Path" lvl 34
 
 step Raleigh the Devout
-  turnin 1052
-  accept 1053 lvl 34
+  zone map 1424
+  turnin 1052 "Down the Scarlet Path"
+  accept 1053 "In the Name of the Light" lvl 34
 
 step Scarlet Monastery
+  zone map 1420
   enter "Scarlet Monastery" map 1420 @82.6,33.8
 
 step Inside Scarlet Monastery
-  complete 1050
-  complete 1053
-  complete 96800
+  complete 1050 "Mythology of the Titans"
+  complete 1053 "In the Name of the Light"
+  complete 96800 "Past Due"
 
 step Magus Olvek
-  turnin 96800
+  zone map 1416
+  turnin 96800 "Past Due"
 
 step Raleigh the Devout
-  turnin 1053
+  zone map 1424
+  turnin 1053 "In the Name of the Light"
 
 step Librarian Mae Paledust
-  turnin 1050
+  zone map 1455
+  turnin 1050 "Mythology of the Titans"

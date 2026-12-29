@@ -10,34 +10,38 @@ keywords dungeon quests, razorfen kraul
 version 1
 
 step Mebok Mizzyrix
-  accept 1221 lvl 20
+  accept 1221 "Blueleaf Tubers" lvl 20
 
 step Henrig Lonebrow's Journal
   tip Starts from Henrig Lonebrow's Journal.
   tip Leads to The Crone of the Kraul.
-  accept 1100 item 5791 lvl 29
+  accept 1100 "Lonebrow's Journal" item 5791 lvl 29
 
 step Falfindel Waywarder
-  turnin 1100
-  accept 1101 lvl 29
+  zone map 1444
+  turnin 1100 "Lonebrow's Journal"
+  accept 1101 "The Crone of the Kraul" lvl 29
 
 step Razorfen Kraul
+  zone map 1413
   enter "Razorfen Kraul" map 1413 @42.9,90.2
 
 step Inside Razorfen Kraul
-  accept 1142
-  accept 1144
-  complete 1101
-  complete 1142
-  complete 1144
-  complete 1221
-  turnin 1144
+  accept 1142 "Mortality Wanes"
+  accept 1144 "Willix the Importer"
+  complete 1101 "The Crone of the Kraul"
+  complete 1142 "Mortality Wanes"
+  complete 1144 "Willix the Importer"
+  complete 1221 "Blueleaf Tubers"
+  turnin 1144 "Willix the Importer"
 
 step Mebok Mizzyrix
-  turnin 1221
+  turnin 1221 "Blueleaf Tubers"
 
 step Falfindel Waywarder
-  turnin 1101
+  zone map 1444
+  turnin 1101 "The Crone of the Kraul"
 
 step Treshala Fallowbrook
-  turnin 1142
+  zone map 1457
+  turnin 1142 "Mortality Wanes"

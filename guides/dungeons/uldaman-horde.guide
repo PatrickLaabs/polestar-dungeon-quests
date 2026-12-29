@@ -11,116 +11,115 @@ version 1
 
 step Jarkal Mossmeld
   tip Leads to Uldaman Reagent Run.
-  accept 2258 lvl 36
+  accept 2258 "Badlands Reagent Run" lvl 36
 
 step Rigglefuzz
-  accept 2418 lvl 30
+  accept 2418 "Power Stones" lvl 30
 
 step Theldurin the Lost
-  accept 709 lvl 30
+  accept 709 "Solution to Doom" lvl 30
 
 step Dran Droffers
-  accept 2283 lvl 37
+  zone map 1454
+  accept 2283 "Necklace Recovery" lvl 37
 
 step Patrick Garrett
-  accept 2342 lvl 33
+  zone map 1458
+  accept 2342 "Reclaimed Treasures" lvl 33
 
 step Badlands Reagent Run
-  complete 2258 map 1418 @16.2,60.1
+  zone map 1418
+  complete 2258 "Badlands Reagent Run" map 1418 @16.2,60.1
 
 step Jarkal Mossmeld
-  turnin 2258
-  accept 2202 lvl 36
+  turnin 2258 "Badlands Reagent Run"
+  accept 2202 "Uldaman Reagent Run" lvl 36
 
 step Uldaman
   enter "Uldaman" map 1418 @67.8,44.4
 
 step Inside Uldaman
-  accept 2278
-  complete 709
-  complete 2202
-  complete 2278
-  complete 2283
-  complete 2342
-  complete 2418
-  turnin 2278 object 131474
+  accept 2278 "The Platinum Discs"
+  complete 709 "Solution to Doom"
+  complete 2202 "Uldaman Reagent Run"
+  complete 2278 "The Platinum Discs"
+  complete 2283 "Necklace Recovery"
+  complete 2342 "Reclaimed Treasures"
+  complete 2418 "Power Stones"
+  turnin 2278 "The Platinum Discs" object 131474
 
 step Jarkal Mossmeld
-  turnin 2202
+  turnin 2202 "Uldaman Reagent Run"
 
 step Rigglefuzz
-  turnin 2418
+  turnin 2418 "Power Stones"
 
 step Theldurin the Lost
-  turnin 709
+  turnin 709 "Solution to Doom"
 
 step Dran Droffers
-  turnin 2283
+  zone map 1454
+  turnin 2283 "Necklace Recovery"
 
 step Patrick Garrett
-  turnin 2342
+  zone map 1458
+  turnin 2342 "Reclaimed Treasures"
 
 step Dran Droffers
-  accept 2284 lvl 37
+  zone map 1454
+  accept 2284 "Necklace Recovery, Take 2" lvl 37
 
 step Uldaman, again
+  zone map 1418
   enter "Uldaman" map 1418 @67.8,44.4
 
 step Inside Uldaman
-  accept 2280
-  complete 2280
-  complete 2284
-  turnin 2284
+  turnin 2284 "Necklace Recovery, Take 2"
+  accept 2280 "The Platinum Discs"
 
 step Sage Truthseeker
-  turnin 2280
+  zone map 1456
+  turnin 2280 "The Platinum Discs"
 
 step Uldaman, again
+  zone map 1418
   enter "Uldaman" map 1418 @67.8,44.4
 
 step Inside Uldaman
-  accept 2318
-  complete 2318
+  accept 2318 "Translating the Journal"
 
 step Jarkal Mossmeld
-  turnin 2318
-  accept 2338 lvl 37
+  turnin 2318 "Translating the Journal"
+  accept 2338 "Translating the Journal" lvl 37
 
 step Uldaman, again
   enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  complete 2338
 
 step Jarkal Mossmeld
-  turnin 2338
-  accept 2339 lvl 37
+  turnin 2338 "Translating the Journal"
+  accept 2339 "Find the Gems and Power Source" lvl 37
 
 step Uldaman, again
   enter "Uldaman" map 1418 @67.8,44.4
 
 step Inside Uldaman
-  complete 2339
+  complete 2339 "Find the Gems and Power Source"
 
 step Jarkal Mossmeld
-  turnin 2339
-  accept 2340 lvl 37
+  turnin 2339 "Find the Gems and Power Source"
+  accept 2340 "Deliver the Gems" lvl 37
 
 step Uldaman, again
   enter "Uldaman" map 1418 @67.8,44.4
-
-step Inside Uldaman
-  complete 2340
 
 step Dran Droffers
-  turnin 2340
-  accept 2341 lvl 40
+  zone map 1454
+  turnin 2340 "Deliver the Gems"
+  accept 2341 "Necklace Recovery, Take 3" lvl 40
 
 step Uldaman, again
+  zone map 1418
   enter "Uldaman" map 1418 @67.8,44.4
 
-step Inside Uldaman
-  complete 2341
-
 step Jarkal Mossmeld
-  turnin 2341
+  turnin 2341 "Necklace Recovery, Take 3"

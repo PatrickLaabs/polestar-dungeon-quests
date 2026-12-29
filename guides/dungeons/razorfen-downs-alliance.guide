@@ -10,110 +10,119 @@ keywords dungeon quests, razorfen downs
 version 1
 
 step Myriam Moonsinger
-  accept 6626 lvl 28
+  accept 6626 "A Host of Evil" lvl 28
 
 step Archmage Lan'dalock
-  accept 96773 lvl 34
+  zone map 1416
+  accept 96773 "The Coldbringer's Eye" lvl 34
 
 step Archbishop Benedictus
-  accept 3636 lvl 39
+  zone map 1453
+  accept 3636 "Bring the Light" lvl 39
 
 step Shen'dralar Pylon
+  zone map 2652
   tip Leads to Agamaggan's Blood.
-  accept 92914 object 577959 lvl 35
+  accept 92914 "Strange Pylons" object 577959 lvl 35
 
 step Strange Pylons
-  complete 92914 map 2652 @43.7,34.7
+  complete 92914 "Strange Pylons" map 2652 @43.7,34.7
 
 step Mordent Evenshade
   tip Leads to Agamaggan's Blood.
-  turnin 92914
-  accept 96010 lvl 35
+  turnin 92914 "Strange Pylons"
+  accept 96010 "Fragments of the Pylons" lvl 35
 
 step Fragments of the Pylons
-  complete 96010 map 1443 @68.1,78.9
+  zone map 1443
+  complete 96010 "Fragments of the Pylons" map 1443 @68.1,78.9
 
 step Mordent Evenshade
+  zone map 2652
   tip Leads to Agamaggan's Blood.
-  turnin 96010
-  accept 96018 lvl 35
+  turnin 96010 "Fragments of the Pylons"
+  accept 96018 "Powering the Pylons" lvl 35
 
 step Powering the Pylons
-  complete 96018 map 2652 @43.7,34.7
+  complete 96018 "Powering the Pylons" map 2652 @43.7,34.7
 
 step Mordent Evenshade
   tip Leads to Agamaggan's Blood.
-  turnin 96018
-  accept 93016 lvl 35
+  turnin 96018 "Powering the Pylons"
+  accept 93016 "A Brief History Lesson" lvl 35
 
 step A Brief History Lesson
-  complete 93016 map 2652 @35.2,46.6
+  complete 93016 "A Brief History Lesson" map 2652 @35.2,46.6
 
 step Mordent Evenshade
   tip Leads to Agamaggan's Blood.
-  turnin 93016
-  accept 93394 lvl 35
+  turnin 93016 "A Brief History Lesson"
+  accept 93394 "Meeting the Magister" lvl 35
 
 step Magister Kirandis
-  turnin 93394
+  turnin 93394 "Meeting the Magister"
 
 step Mithera
   tip Leads to Agamaggan's Blood.
-  accept 93341 lvl 35
+  accept 93341 "Forlorn Gardens" lvl 35
 
 step Forlorn Gardens
-  complete 93341 map 2652 @70.3,79.7
+  complete 93341 "Forlorn Gardens" map 2652 @70.3,79.7
 
 step Mithera
   tip Leads to Agamaggan's Blood.
-  turnin 93341
-  accept 93594 lvl 35
+  turnin 93341 "Forlorn Gardens"
+  accept 93594 "Word of the Woods" lvl 35
 
 step Woodwyrd
   tip Leads to Agamaggan's Blood.
-  turnin 93594
-  accept 93404 lvl 35
+  turnin 93594 "Word of the Woods"
+  accept 93404 "Rot and Regret" lvl 35
 
 step Rot and Regret
-  complete 93404 map 2652 @69.7,71.8
+  complete 93404 "Rot and Regret" map 2652 @69.7,71.8
 
 step Woodwyrd
   tip Leads to Agamaggan's Blood.
-  turnin 93404
-  accept 93601 lvl 35
+  turnin 93404 "Rot and Regret"
+  accept 93601 "Passing the Blame" lvl 35
 
 step Kog'thug the Brave
-  turnin 93601
-  accept 93604 lvl 35
+  turnin 93601 "Passing the Blame"
+  accept 93604 "Agamaggan's Blood" lvl 35
 
 step Razorfen Downs
+  zone map 1413
   enter "Razorfen Downs" map 1413 @49,93.9
 
 step Inside Razorfen Downs
-  accept 3523
-  complete 3523
-  complete 3636
-  complete 6626
-  complete 93604
-  complete 96773
-  turnin 3523
+  turnin 3523 "Scourge of the Downs"
+  accept 3523 "Scourge of the Downs"
+  complete 3636 "Bring the Light"
+  complete 6626 "A Host of Evil"
+  complete 93604 "Agamaggan's Blood"
+  complete 96773 "The Coldbringer's Eye"
 
 step Myriam Moonsinger
-  turnin 6626
+  turnin 6626 "A Host of Evil"
 
 step Archmage Lan'dalock
-  turnin 96773
+  zone map 1416
+  turnin 96773 "The Coldbringer's Eye"
 
 step Archbishop Benedictus
-  turnin 3636
+  zone map 1453
+  turnin 3636 "Bring the Light"
 
 step Kog'thug the Brave
-  turnin 93604
+  zone map 2652
+  turnin 93604 "Agamaggan's Blood"
 
 step Razorfen Downs, again
+  zone map 1413
   enter "Razorfen Downs" map 1413 @49,93.9
 
 step Inside Razorfen Downs
-  accept 3525
-  complete 3525
-  turnin 3525 object 152097
+  accept 3525 "Extinguishing the Idol"
+  complete 3525 "Extinguishing the Idol"
+  turnin 3525 "Extinguishing the Idol" object 152097

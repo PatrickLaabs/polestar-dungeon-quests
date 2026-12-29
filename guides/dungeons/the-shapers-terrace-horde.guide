@@ -10,27 +10,32 @@ keywords dungeon quests, the shapers terrace
 version 1
 
 step Mayena Earthseeker
-  accept 95928 lvl 55
+  zone map 1412
+  accept 95928 "Crystalline Elements" lvl 55
 
 step Chemist Fuely
-  accept 97049 lvl 55
+  zone map 1458
+  accept 97049 "Essence of Seeping Slimes" lvl 55
 
 step Master Apothecary Faranell
-  accept 95926 lvl 55
+  accept 95926 "The Dark Crystal" lvl 55
 
 step The Shaper's Terrace
+  zone map 1449
   enter "The Shaper's Terrace" map 1449 @48.2,5.5
 
 step Inside The Shaper's Terrace
-  complete 95926
-  complete 95928
-  complete 97049
+  complete 95926 "The Dark Crystal"
+  complete 95928 "Crystalline Elements"
+  complete 97049 "Essence of Seeping Slimes"
 
 step Mayena Earthseeker
-  turnin 95928
+  zone map 1412
+  turnin 95928 "Crystalline Elements"
 
 step Chemist Fuely
-  turnin 97049
+  zone map 1458
+  turnin 97049 "Essence of Seeping Slimes"
 
 step Master Apothecary Faranell
-  turnin 95926
+  turnin 95926 "The Dark Crystal"

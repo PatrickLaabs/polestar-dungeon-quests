@@ -10,16 +10,16 @@ keywords dungeon quests, the hall of thanes
 version 1
 
 step Thom Filch
-  accept 96403 lvl 10
+  accept 96403 "Important Heirlooms" lvl 10
 
 step The Hall of Thanes
   enter "The Hall of Thanes" map 1455 @28.3,47.6
 
 step Inside The Hall of Thanes
-  accept 96395
-  complete 96395
-  complete 96403
-  turnin 96395
+  accept 96395 "An Ancient Grudge"
+  complete 96395 "An Ancient Grudge"
+  complete 96403 "Important Heirlooms"
+  turnin 96395 "An Ancient Grudge"
 
 step Thom Filch
-  turnin 96403
+  turnin 96403 "Important Heirlooms"

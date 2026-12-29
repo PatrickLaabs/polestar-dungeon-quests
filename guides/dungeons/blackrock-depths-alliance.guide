@@ -10,444 +10,525 @@ keywords dungeon quests, blackrock depths
 version 1
 
 step Enohar Thunderbrew
-  accept 4128 lvl 50
+  zone map 1419
+  accept 4128 "Ragnar Thunderbrew" lvl 50
 
 step Ragnar Thunderbrew
-  accept 4126 lvl 50
+  zone map 1426
+  accept 4126 "Hurley Blackbreath" lvl 50
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3441 lvl 40
+  accept 3441 "Divine Retribution" lvl 40
 
 step Franclorn Forgewright
-  accept 3801 lvl 48
+  zone map 1428
+  accept 3801 "Dark Iron Legacy" lvl 48
 
 step Maxwort Uberglint
-  accept 4123 lvl 50
+  accept 4123 "The Heart of the Mountain" lvl 50
 
 step Yuka Screwspigot
-  accept 4136 lvl 48
+  accept 4136 "Ribbly Screwspigot" lvl 48
 
 step Oralius
-  accept 4286 lvl 50
+  accept 4286 "The Good Stuff" lvl 50
 
 step Jalinda Sprig
   tip Leads to Incendius!.
-  accept 4262 lvl 48
+  accept 4262 "Overmaster Pyron" lvl 48
 
 step Helendis Riverhorn
   tip Leads to Marshal Windsor, Abandoned Hope, A Crumpled Up Note and 2 more.
-  accept 4182 lvl 48
+  accept 4182 "Dragonkin Menace" lvl 48
 
 step Yorba Screwspigot
-  accept 4324 lvl 48
+  zone map 1446
+  accept 4324 "Yuka Screwspigot" lvl 48
 
 step Royal Historian Archesonus
+  zone map 1455
   tip Leads to Kharan Mighthammer, Kharan's Tale, The Bearer of Bad News and 2 more.
-  accept 3702 lvl 50
+  accept 3702 "The Smoldering Ruins of Thaurissan" lvl 50
 
 step Deliana
   only Druid
+  zone map 1455
   tip Leads to The Challenge.
-  accept 84147 lvl 58
+  accept 84147 "An Earnest Proposition" lvl 58
 
 step Divine Retribution
-  complete 3441 map 1427 @39.1,39
+  zone map 1427
+  complete 3441 "Divine Retribution" map 1427 @39.1,39
 
 step The Smoldering Ruins of Thaurissan
-  complete 3702 map 1455 @38.4,55.3
+  zone map 1455
+  complete 3702 "The Smoldering Ruins of Thaurissan" map 1455 @38.4,55.3
 
 step Dragonkin Menace
-  complete 4182 map 1428 @88.5,32.4
+  zone map 1428
+  complete 4182 "Dragonkin Menace" map 1428 @88.5,32.4
+
+step Overmaster Pyron
+  complete 4262 "Overmaster Pyron"
 
 step An Earnest Proposition
   only Druid
-  complete 84147 map 1452 @55.2,13.3
+  zone map 1452
+  complete 84147 "An Earnest Proposition" map 1452 @55.2,13.3
 
 step Velarok Windblade
-  turnin 3441
+  zone map 1427
+  turnin 3441 "Divine Retribution"
 
 step Jalinda Sprig
-  turnin 4262
+  zone map 1428
+  turnin 4262 "Overmaster Pyron"
 
 step Helendis Riverhorn
-  turnin 4182
+  turnin 4182 "Dragonkin Menace"
 
 step Royal Historian Archesonus
-  turnin 3702
+  zone map 1455
+  turnin 3702 "The Smoldering Ruins of Thaurissan"
 
 step Deliana
   only Druid
-  turnin 84147
+  zone map 1455
+  turnin 84147 "An Earnest Proposition"
 
 step Deliana
+  zone map 1455
   tip Leads to The Challenge.
-  accept 8922 lvl 58
+  accept 8922 "A Supernatural Device" lvl 58
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3442 lvl 40
+  accept 3442 "The Flawless Flame" lvl 40
 
 step Jalinda Sprig
-  accept 4263 lvl 48
+  zone map 1428
+  accept 4263 "Incendius!" lvl 48
 
 step Helendis Riverhorn
   tip Leads to Marshal Windsor, Abandoned Hope, A Crumpled Up Note and 2 more.
-  accept 4183 lvl 48
+  accept 4183 "The True Masters" lvl 48
 
 step Royal Historian Archesonus
+  zone map 1455
   tip Leads to Kharan Mighthammer, Kharan's Tale, The Bearer of Bad News and 2 more.
-  accept 3701 lvl 50
+  accept 3701 "The Smoldering Ruins of Thaurissan" lvl 50
 
 step The Flawless Flame
-  complete 3442 map 1427 @52.7,50.5
+  zone map 1427
+  complete 3442 "The Flawless Flame" map 1427 @52.7,50.5
 
 step The Smoldering Ruins of Thaurissan
-  complete 3701 map 1428 @62.6,39.5
+  zone map 1428
+  complete 3701 "The Smoldering Ruins of Thaurissan" map 1428 @62.6,39.5
 
 step Royal Historian Archesonus
-  turnin 3701
+  zone map 1455
+  turnin 3701 "The Smoldering Ruins of Thaurissan"
 
 step Velarok Windblade
-  turnin 3442
+  zone map 1427
+  turnin 3442 "The Flawless Flame"
 
 step Magistrate Solomon
-  turnin 4183
+  zone map 1433
+  turnin 4183 "The True Masters"
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Challenge.
-  turnin 8922
-  accept 8921 lvl 58
+  turnin 8922 "A Supernatural Device"
+  accept 8921 "The Ectoplasmic Distiller" lvl 58
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3443 lvl 40
+  accept 3443 "Forging the Shaft" lvl 40
 
 step Magistrate Solomon
+  zone map 1433
   tip Leads to Marshal Windsor, Abandoned Hope, A Crumpled Up Note and 2 more.
-  accept 4184 lvl 48
+  accept 4184 "The True Masters" lvl 48
 
 step King Magni Bronzebeard
-  accept 4341 lvl 50
+  zone map 1455
+  accept 4341 "Kharan Mighthammer" lvl 50
 
 step Forging the Shaft
-  complete 3443 map 1427 @40.9,35.7
+  zone map 1427
+  complete 3443 "Forging the Shaft" map 1427 @40.9,35.7
 
 step The Ectoplasmic Distiller
-  complete 8921 map 1428 @45.3,43.4
+  zone map 1428
+  complete 8921 "The Ectoplasmic Distiller" map 1428 @45.3,43.4
 
 step Velarok Windblade
-  turnin 3443
+  zone map 1427
+  turnin 3443 "Forging the Shaft"
 
 step Mux Manascrambler
-  turnin 8921
+  zone map 1446
+  turnin 8921 "The Ectoplasmic Distiller"
 
 step Highlord Bolvar Fordragon
+  zone map 1453
   tip Leads to Marshal Windsor, Abandoned Hope, A Crumpled Up Note and 2 more.
-  turnin 4184
-  accept 4185 lvl 48
+  turnin 4184 "The True Masters"
+  accept 4185 "The True Masters" lvl 48
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3452 lvl 40
+  accept 3452 "The Flame's Casing" lvl 40
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Challenge.
-  accept 8924 lvl 58
+  accept 8924 "Hunting for Ectoplasm" lvl 58
 
 step The Flame's Casing
-  complete 3452 map 1427 @19.9,38.1
+  zone map 1427
+  complete 3452 "The Flame's Casing" map 1427 @19.9,38.1
 
 step The True Masters
-  complete 4185 map 1453 @80.1,38.2
+  zone map 1453
+  complete 4185 "The True Masters" map 1453 @80.1,38.2
 
 step Hunting for Ectoplasm
-  complete 8924 map 1451 @62.4,53
+  zone map 1451
+  complete 8924 "Hunting for Ectoplasm" map 1451 @62.4,53
 
 step Velarok Windblade
-  turnin 3452
+  zone map 1427
+  turnin 3452 "The Flame's Casing"
 
 step Mux Manascrambler
-  turnin 8924
+  zone map 1446
+  turnin 8924 "Hunting for Ectoplasm"
 
 step Highlord Bolvar Fordragon
+  zone map 1453
   tip Leads to Marshal Windsor, Abandoned Hope, A Crumpled Up Note and 2 more.
-  turnin 4185
-  accept 4186 lvl 48
+  turnin 4185 "The True Masters"
+  accept 4186 "The True Masters" lvl 48
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3453 lvl 40
+  accept 3453 "The Torch of Retribution" lvl 40
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Challenge.
-  accept 8925 lvl 58
+  accept 8925 "A Portable Power Source" lvl 58
 
 step The Torch of Retribution
-  complete 3453 map 1427 @39.1,39
+  zone map 1427
+  complete 3453 "The Torch of Retribution" map 1427 @39.1,39
 
 step A Portable Power Source
-  complete 8925 map 1428 @35.4,57.8
+  zone map 1428
+  complete 8925 "A Portable Power Source" map 1428 @35.4,57.8
 
 step Velarok Windblade
-  turnin 3453
+  zone map 1427
+  turnin 3453 "The Torch of Retribution"
 
 step Magistrate Solomon
-  turnin 4186
+  zone map 1433
+  turnin 4186 "The True Masters"
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Challenge.
-  turnin 8925
-  accept 8928 lvl 58
+  turnin 8925 "A Portable Power Source"
+  accept 8928 "A Shifty Merchant" lvl 58
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3454 lvl 40
+  accept 3454 "The Torch of Retribution" lvl 40
 
 step Magistrate Solomon
+  zone map 1433
   tip Leads to Marshal Windsor, Abandoned Hope, A Crumpled Up Note and 2 more.
-  accept 4223 lvl 48
+  accept 4223 "The True Masters" lvl 48
+
+step A Shifty Merchant
+  complete 8928 "A Shifty Merchant"
 
 step Torch of Retribution
-  turnin 3454 object 149047
+  zone map 1427
+  turnin 3454 "The Torch of Retribution" object 149047
 
 step Marshal Maxwell
-  turnin 4223
+  zone map 1428
+  turnin 4223 "The True Masters"
 
 step Mux Manascrambler
+  zone map 1446
   tip Leads to The Challenge.
-  turnin 8928
-  accept 8977 lvl 58
+  turnin 8928 "A Shifty Merchant"
+  accept 8977 "Return to Deliana" lvl 58
 
 step Velarok Windblade
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3462 lvl 40
+  accept 3462 "Squire Maltrake" lvl 40
 
 step Marshal Maxwell
+  zone map 1428
   tip Leads to Marshal Windsor, Abandoned Hope, A Crumpled Up Note and 2 more.
-  accept 4224 lvl 48
+  accept 4224 "The True Masters" lvl 48
 
 step The True Masters
-  complete 4224 map 1428 @65,23.8
+  complete 4224 "The True Masters" map 1428 @65,23.8
 
 step Squire Maltrake
-  turnin 3462
+  zone map 1427
+  turnin 3462 "Squire Maltrake"
 
 step Marshal Maxwell
-  turnin 4224
+  zone map 1428
+  turnin 4224 "The True Masters"
 
 step Deliana
-  turnin 8977
+  zone map 1455
+  turnin 8977 "Return to Deliana"
 
 step Deliana
   only Druid
+  zone map 1455
   tip Leads to The Challenge.
-  accept 84163 lvl 58
+  accept 84163 "Just Compensation" lvl 58
 
 step Squire Maltrake
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3463 lvl 40
+  accept 3463 "Set Them Ablaze!" lvl 40
 
 step Marshal Maxwell
-  accept 4241 lvl 48
+  zone map 1428
+  accept 4241 "Marshal Windsor" lvl 48
 
 step Set Them Ablaze!
-  complete 3463 map 1427 @35.7,60.7
+  zone map 1427
+  complete 3463 "Set Them Ablaze!" map 1427 @35.7,60.7
+
+step Just Compensation
+  only Druid
+  complete 84163 "Just Compensation"
 
 step Squire Maltrake
-  turnin 3463
+  turnin 3463 "Set Them Ablaze!"
 
 step Deliana
   only Druid
-  turnin 84163
+  zone map 1455
+  turnin 84163 "Just Compensation"
 
 step Deliana
+  zone map 1455
   tip Leads to The Challenge.
-  accept 8929 lvl 58
+  accept 8929 "In Search of Anthion" lvl 58
 
 step Hoard of the Black Dragonflight
+  zone map 1427
   tip Leads to A Taste of Flame.
-  accept 3481 object 149502 lvl 40
-  turnin 3481 object 149502
+  accept 3481 "Trinkets..." object 149502 lvl 40
+  turnin 3481 "Trinkets..." object 149502
 
 step Anthion Harmon
+  zone map 1423
   tip Leads to The Challenge.
-  turnin 8929
-  accept 8945 lvl 58
+  turnin 8929 "In Search of Anthion"
+  accept 8945 "Dead Man's Plea" lvl 58
 
 step Cyrus Therepentous
+  zone map 1428
   tip Leads to A Taste of Flame.
-  accept 4022 lvl 52
+  accept 4022 "A Taste of Flame" lvl 52
 
 step A Taste of Flame
-  complete 4022 map 1428 @94.4,31.8
+  complete 4022 "A Taste of Flame" map 1428 @94.4,31.8
 
 step Stratholme
+  zone map 1423
   tip Dead Man's Plea is done in Stratholme.
   enter "Stratholme" map 1423 @26.6,10.6
 
 step Inside Stratholme
-  complete 8945
+  complete 8945 "Dead Man's Plea"
 
 step Cyrus Therepentous
-  turnin 4022
+  zone map 1428
+  turnin 4022 "A Taste of Flame"
 
 step Ysida Harmon
   tip Leads to The Challenge.
-  turnin 8945
-  accept 8946 lvl 58
+  turnin 8945 "Dead Man's Plea"
+  accept 8946 "Proof of Life" lvl 58
 
 step Cyrus Therepentous
-  accept 4024 lvl 52
+  accept 4024 "A Taste of Flame" lvl 52
+
+step Anthion Harmon
+  zone map 1423
+  tip Leads to The Challenge.
+  turnin 8946 "Proof of Life"
+  accept 8947 "Anthion's Strange Request" lvl 58
+
+step Anthion's Strange Request
+  complete 8947 "Anthion's Strange Request"
 
 step Anthion Harmon
   tip Leads to The Challenge.
-  turnin 8946
-  accept 8947 lvl 58
-  turnin 8947
-  accept 8948 lvl 58
-
-step Dire Maul
-  tip Anthion's Old Friend is done in Dire Maul.
-  enter "Dire Maul" map 1444 @59.2,45.1
-
-step Inside Dire Maul
-  complete 8948
+  turnin 8947 "Anthion's Strange Request"
+  accept 8948 "Anthion's Old Friend" lvl 58
 
 step Falrin Treeshaper
   tip Leads to The Challenge.
-  turnin 8948
-  accept 8949 lvl 58
+  turnin 8948 "Anthion's Old Friend"
+  accept 8949 "Falrin's Vendetta" lvl 58
 
 step Falrin's Vendetta
-  complete 8949 map 1444 @59.4,43.4
+  zone map 1444
+  complete 8949 "Falrin's Vendetta" map 1444 @59.4,43.4
 
 step Falrin Treeshaper
   tip Leads to The Challenge.
-  turnin 8949
-  accept 8950 lvl 58
+  turnin 8949 "Falrin's Vendetta"
+  accept 8950 "The Instigator's Enchantment" lvl 58
 
 step Dire Maul
   tip The Instigator's Enchantment is done in Dire Maul.
   enter "Dire Maul" map 1444 @59.2,45.1
 
 step Inside Dire Maul
-  complete 8950
+  complete 8950 "The Instigator's Enchantment"
 
 step Falrin Treeshaper
-  turnin 8950
-  accept 9015 lvl 58
+  turnin 8950 "The Instigator's Enchantment"
+  accept 9015 "The Challenge" lvl 58
 
 step Blackrock Depths
+  zone map 1427
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  accept 4083
-  accept 4201
-  accept 7604 item 18628 -- Starts from Thorium Brotherhood Contract
-  accept 82062
-  complete 3801
-  complete 4024
-  complete 4083
-  complete 4123
-  complete 4126
-  complete 4128
-  complete 4136
-  complete 4201
-  complete 4241
-  complete 4263
-  complete 4286
-  complete 4324
-  complete 4341
-  complete 7604
-  complete 9015
-  complete 82062
-  turnin 4083 object 164869
-  turnin 4201
-  turnin 4241
-  turnin 4341
-  turnin 7604
-  turnin 82062
+  turnin 4241 "Marshal Windsor"
+  turnin 4341 "Kharan Mighthammer"
+  turnin 82062 "Ever After"
+  accept 4083 "The Spectral Chalice"
+  accept 4201 "The Love Potion"
+  accept 7604 "A Binding Contract" item 18628 -- Starts from Thorium Brotherhood Contract
+  accept 82062 "Ever After"
+  complete 4024 "A Taste of Flame"
+  complete 4083 "The Spectral Chalice"
+  complete 4123 "The Heart of the Mountain"
+  complete 4126 "Hurley Blackbreath"
+  complete 4136 "Ribbly Screwspigot"
+  complete 4201 "The Love Potion"
+  complete 4263 "Incendius!"
+  complete 4286 "The Good Stuff"
+  complete 7604 "A Binding Contract"
+  complete 9015 "The Challenge"
+  turnin 4083 "The Spectral Chalice" object 164869
+  turnin 4201 "The Love Potion"
+  turnin 7604 "A Binding Contract"
 
 step Anthion Harmon
-  turnin 9015
+  zone map 1423
+  turnin 9015 "The Challenge"
 
 step Ragnar Thunderbrew
-  turnin 4126
-  turnin 4128
+  zone map 1426
+  turnin 4126 "Hurley Blackbreath"
+  turnin 4128 "Ragnar Thunderbrew"
 
 step Franclorn Forgewright
-  turnin 3801
+  zone map 1428
+  turnin 3801 "Dark Iron Legacy"
 
 step Maxwort Uberglint
-  turnin 4123
+  turnin 4123 "The Heart of the Mountain"
 
 step Yuka Screwspigot
-  turnin 4136
-  turnin 4324
+  turnin 4136 "Ribbly Screwspigot"
+  turnin 4324 "Yuka Screwspigot"
 
 step Oralius
-  turnin 4286
+  turnin 4286 "The Good Stuff"
 
 step Jalinda Sprig
-  turnin 4263
+  turnin 4263 "Incendius!"
 
 step Cyrus Therepentous
-  turnin 4024
+  turnin 4024 "A Taste of Flame"
 
 step Franclorn Forgewright
-  accept 3802 lvl 48
+  accept 3802 "Dark Iron Legacy" lvl 48
 
 step Blackrock Depths, again
+  zone map 1427
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  accept 4342
-  accept 4242
-  complete 3802
-  complete 4242
-  complete 4342
-  turnin 3802 object 164689
-  turnin 4342
+  accept 4342 "Kharan's Tale"
+  accept 4242 "Abandoned Hope"
+  complete 3802 "Dark Iron Legacy"
+  complete 4342 "Kharan's Tale"
+  turnin 3802 "Dark Iron Legacy" object 164689
+  turnin 4342 "Kharan's Tale"
 
 step Marshal Maxwell
-  turnin 4242
+  zone map 1428
+  turnin 4242 "Abandoned Hope"
 
 step Blackrock Depths, again
+  zone map 1427
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  accept 4361
-  accept 4264 item 11446 -- Starts from A Crumpled Up Note
-  complete 4264
-  complete 4361
-  turnin 4264
+  turnin 4264 "A Crumpled Up Note"
+  accept 4361 "The Bearer of Bad News"
+  accept 4264 "A Crumpled Up Note" item 11446 -- Starts from A Crumpled Up Note
 
 step King Magni Bronzebeard
-  turnin 4361
-  accept 4362 lvl 50
+  zone map 1455
+  turnin 4361 "The Bearer of Bad News"
+  accept 4362 "The Fate of the Kingdom" lvl 50
+
+step Blackrock Depths, again
+  zone map 1427
+  enter "Blackrock Depths" map 1427 @26.8,72.6
+
+step Inside Blackrock Depths
+  accept 4282 "A Shred of Hope"
+  complete 4282 "A Shred of Hope"
+  complete 4362 "The Fate of the Kingdom"
+  turnin 4282 "A Shred of Hope"
+  turnin 4362 "The Fate of the Kingdom"
 
 step Blackrock Depths, again
   enter "Blackrock Depths" map 1427 @26.8,72.6
 
 step Inside Blackrock Depths
-  accept 4282
-  complete 4282
-  complete 4362
-  turnin 4282
-  turnin 4362
-
-step Blackrock Depths, again
-  enter "Blackrock Depths" map 1427 @26.8,72.6
-
-step Inside Blackrock Depths
-  accept 4363
-  accept 4322
-  complete 4322
-  complete 4363
+  accept 4363 "The Princess's Surprise"
+  accept 4322 "Jail Break!"
+  complete 4322 "Jail Break!"
 
 step Marshal Maxwell
-  turnin 4322
+  zone map 1428
+  turnin 4322 "Jail Break!"
 
 step King Magni Bronzebeard
-  turnin 4363
+  zone map 1455
+  turnin 4363 "The Princess's Surprise"

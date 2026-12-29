@@ -13,47 +13,29 @@ step Nostro's Compendium of Dragon Slaying
   only Warrior,Paladin
   tip Starts from Nostro's Compendium of Dragon Slaying.
   tip Leads to The Forging of Quel'Serrar.
-  accept 7507 item 18401 lvl 60
-
-step Dire Maul
-  only Warrior,Paladin
-  tip Nostro's Compendium is done in Dire Maul.
-  enter "Dire Maul" map 1444 @59.2,45.1
-
-step Inside Dire Maul
-  only Warrior,Paladin
-  complete 7507
+  accept 7507 "Nostro's Compendium" item 18401 lvl 60
 
 step Lorekeeper Lydros
   only Warrior,Paladin
-  turnin 7507
+  turnin 7507 "Nostro's Compendium"
 
 step A Dull and Flat Elven Blade
   only Warrior,Paladin
   tip Starts from A Dull and Flat Elven Blade.
   tip Leads to The Forging of Quel'Serrar.
-  accept 7508 item 18513 lvl 60
-
-step Dire Maul
-  only Warrior,Paladin
-  tip The Forging of Quel'Serrar is done in Dire Maul.
-  enter "Dire Maul" map 1444 @59.2,45.1
-
-step Inside Dire Maul
-  only Warrior,Paladin
-  complete 7508
+  accept 7508 "The Forging of Quel'Serrar" item 18513 lvl 60
 
 step Lorekeeper Lydros
   only Warrior,Paladin
-  turnin 7508
-  accept 7509 lvl 60
+  turnin 7508 "The Forging of Quel'Serrar"
+  accept 7509 "The Forging of Quel'Serrar" lvl 60
 
 step Onyxia's Lair
   enter "Onyxia's Lair" map 1445 @52.6,76.8
 
 step Inside Onyxia's Lair
-  complete 7509 only Warrior,Paladin
+  complete 7509 "The Forging of Quel'Serrar" only Warrior,Paladin
 
 step Lorekeeper Lydros
   only Warrior,Paladin
-  turnin 7509
+  turnin 7509 "The Forging of Quel'Serrar"

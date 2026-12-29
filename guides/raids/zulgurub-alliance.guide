@@ -11,419 +11,483 @@ version 1
 
 step Falthir the Sightless
   only Hunter
-  accept 8062 lvl 60
-  accept 8066 lvl 60
-  accept 8067 lvl 60
-  accept 8145 lvl 60
+  zone map 1434
+  accept 8062 "Paragons of Power: The Predator's Bracers" lvl 60
+  accept 8066 "Paragons of Power: The Predator's Belt" lvl 60
+  accept 8067 "Paragons of Power: The Predator's Mantle" lvl 60
+  accept 8145 "The Maelstrom's Tendril" lvl 60
 
 step Falthir the Sightless
   only Rogue
-  accept 8063 lvl 60
-  accept 8072 lvl 60
-  accept 8073 lvl 60
-  accept 8141 lvl 60
+  zone map 1434
+  accept 8063 "Paragons of Power: The Madcap's Bracers" lvl 60
+  accept 8072 "Paragons of Power: The Madcap's Mantle" lvl 60
+  accept 8073 "Paragons of Power: The Madcap's Tunic" lvl 60
+  accept 8141 "Zandalarian Shadow Talisman" lvl 60
 
 step Vinchaxa
-  accept 8240 lvl 58
+  zone map 1434
+  accept 8240 "A Bijou for Zanza" lvl 58
 
 step Jin'rokh the Breaker
   only Warrior
-  accept 8041 lvl 60
-  accept 8058 lvl 60
-  accept 8078 lvl 60
-  accept 8079 lvl 60
+  zone map 1434
+  accept 8041 "Strength of Mount Mugamba" lvl 60
+  accept 8058 "Paragons of Power: The Vindicator's Armguards" lvl 60
+  accept 8078 "Paragons of Power: The Vindicator's Belt" lvl 60
+  accept 8079 "Paragons of Power: The Vindicator's Breastplate" lvl 60
 
 step Jin'rokh the Breaker
   only Paladin
-  accept 8045 lvl 60
-  accept 8053 lvl 60
-  accept 8054 lvl 60
-  accept 8055 lvl 60
+  zone map 1434
+  accept 8045 "The Heathen's Brand" lvl 60
+  accept 8053 "Paragons of Power: The Freethinker's Armguards" lvl 60
+  accept 8054 "Paragons of Power: The Freethinker's Belt" lvl 60
+  accept 8055 "Paragons of Power: The Freethinker's Breastplate" lvl 60
 
 step Exzhal
-  accept 8201 lvl 58
+  zone map 1434
+  accept 8201 "A Collection of Heads" lvl 58
 
 step Maywiki of Zuldazar
   only Shaman
-  accept 8056 lvl 60
-  accept 8074 lvl 60
-  accept 8075 lvl 60
+  zone map 1434
+  accept 8056 "Paragons of Power: The Augur's Bracers" lvl 60
+  accept 8074 "Paragons of Power: The Augur's Belt" lvl 60
+  accept 8075 "Paragons of Power: The Augur's Hauberk" lvl 60
 
 step Maywiki of Zuldazar
   only Druid
-  accept 8057 lvl 60
-  accept 8064 lvl 60
-  accept 8065 lvl 60
-  accept 8110 lvl 60
+  zone map 1434
+  accept 8057 "Paragons of Power: The Haruspex's Bracers" lvl 60
+  accept 8064 "Paragons of Power: The Haruspex's Belt" lvl 60
+  accept 8065 "Paragons of Power: The Haruspex's Tunic" lvl 60
+  accept 8110 "Enchanted South Seas Kelp" lvl 60
 
 step Al'tabim the All-Seeing
   only Priest
-  accept 8049 lvl 60
-  accept 8061 lvl 60
-  accept 8070 lvl 60
-  accept 8071 lvl 60
+  zone map 1434
+  accept 8049 "The Eye of Zuldazar" lvl 60
+  accept 8061 "Paragons of Power: The Confessor's Wraps" lvl 60
+  accept 8070 "Paragons of Power: The Confessor's Bindings" lvl 60
+  accept 8071 "Paragons of Power: The Confessor's Mantle" lvl 60
 
 step Al'tabim the All-Seeing
   only Warlock
-  accept 8059 lvl 60
-  accept 8076 lvl 60
-  accept 8077 lvl 60
-  accept 8106 lvl 60
+  zone map 1434
+  accept 8059 "Paragons of Power: The Demoniac's Wraps" lvl 60
+  accept 8076 "Paragons of Power: The Demoniac's Mantle" lvl 60
+  accept 8077 "Paragons of Power: The Demoniac's Robes" lvl 60
+  accept 8106 "Kezan's Taint" lvl 60
 
 step Al'tabim the All-Seeing
   only Mage
-  accept 8060 lvl 60
-  accept 8068 lvl 60
-  accept 8069 lvl 60
-  accept 8101 lvl 60
+  zone map 1434
+  accept 8060 "Paragons of Power: The Illusionist's Wraps" lvl 60
+  accept 8068 "Paragons of Power: The Illusionist's Mantle" lvl 60
+  accept 8069 "Paragons of Power: The Illusionist's Robes" lvl 60
+  accept 8101 "The Pebble of Kajaro" lvl 60
 
 step Zul'Gurub
+  zone map 1434
   enter "Zul'Gurub" map 1434 @53.9,17.6
 
 step Inside Zul'Gurub
-  accept 8183 item 19802 -- Starts from Heart of Hakkar
-  accept 8227
-  complete 8041 only Warrior
-  complete 8045 only Paladin
-  complete 8049 only Priest
-  complete 8053 only Paladin
-  complete 8054 only Paladin
-  complete 8055 only Paladin
-  complete 8056 only Shaman
-  complete 8057 only Druid
-  complete 8058 only Warrior
-  complete 8059 only Warlock
-  complete 8060 only Mage
-  complete 8061 only Priest
-  complete 8062 only Hunter
-  complete 8063 only Rogue
-  complete 8064 only Druid
-  complete 8065 only Druid
-  complete 8066 only Hunter
-  complete 8067 only Hunter
-  complete 8068 only Mage
-  complete 8069 only Mage
-  complete 8070 only Priest
-  complete 8071 only Priest
-  complete 8072 only Rogue
-  complete 8073 only Rogue
-  complete 8074 only Shaman
-  complete 8075 only Shaman
-  complete 8076 only Warlock
-  complete 8077 only Warlock
-  complete 8078 only Warrior
-  complete 8079 only Warrior
-  complete 8101 only Mage
-  complete 8106 only Warlock
-  complete 8110 only Druid
-  complete 8141 only Rogue
-  complete 8145 only Hunter
-  complete 8183
-  complete 8201
-  complete 8227
-  complete 8240
+  accept 8183 "The Heart of Hakkar" item 19802 -- Starts from Heart of Hakkar
+  accept 8227 "Nat's Measuring Tape"
+  complete 8053 "Paragons of Power: The Freethinker's Armguards" only Paladin
+  complete 8054 "Paragons of Power: The Freethinker's Belt" only Paladin
+  complete 8055 "Paragons of Power: The Freethinker's Breastplate" only Paladin
+  complete 8056 "Paragons of Power: The Augur's Bracers" only Shaman
+  complete 8057 "Paragons of Power: The Haruspex's Bracers" only Druid
+  complete 8058 "Paragons of Power: The Vindicator's Armguards" only Warrior
+  complete 8059 "Paragons of Power: The Demoniac's Wraps" only Warlock
+  complete 8060 "Paragons of Power: The Illusionist's Wraps" only Mage
+  complete 8061 "Paragons of Power: The Confessor's Wraps" only Priest
+  complete 8062 "Paragons of Power: The Predator's Bracers" only Hunter
+  complete 8063 "Paragons of Power: The Madcap's Bracers" only Rogue
+  complete 8064 "Paragons of Power: The Haruspex's Belt" only Druid
+  complete 8065 "Paragons of Power: The Haruspex's Tunic" only Druid
+  complete 8066 "Paragons of Power: The Predator's Belt" only Hunter
+  complete 8067 "Paragons of Power: The Predator's Mantle" only Hunter
+  complete 8068 "Paragons of Power: The Illusionist's Mantle" only Mage
+  complete 8069 "Paragons of Power: The Illusionist's Robes" only Mage
+  complete 8070 "Paragons of Power: The Confessor's Bindings" only Priest
+  complete 8071 "Paragons of Power: The Confessor's Mantle" only Priest
+  complete 8072 "Paragons of Power: The Madcap's Mantle" only Rogue
+  complete 8073 "Paragons of Power: The Madcap's Tunic" only Rogue
+  complete 8074 "Paragons of Power: The Augur's Belt" only Shaman
+  complete 8075 "Paragons of Power: The Augur's Hauberk" only Shaman
+  complete 8076 "Paragons of Power: The Demoniac's Mantle" only Warlock
+  complete 8077 "Paragons of Power: The Demoniac's Robes" only Warlock
+  complete 8078 "Paragons of Power: The Vindicator's Belt" only Warrior
+  complete 8079 "Paragons of Power: The Vindicator's Breastplate" only Warrior
+  complete 8201 "A Collection of Heads"
 
 step Falthir the Sightless
   only Hunter
-  turnin 8062
-  turnin 8066
-  turnin 8067
-  turnin 8145
+  zone map 1434
+  turnin 8062 "Paragons of Power: The Predator's Bracers"
+  turnin 8066 "Paragons of Power: The Predator's Belt"
+  turnin 8067 "Paragons of Power: The Predator's Mantle"
+  turnin 8145 "The Maelstrom's Tendril"
 
 step Falthir the Sightless
   only Rogue
-  turnin 8063
-  turnin 8072
-  turnin 8073
-  turnin 8141
+  zone map 1434
+  turnin 8063 "Paragons of Power: The Madcap's Bracers"
+  turnin 8072 "Paragons of Power: The Madcap's Mantle"
+  turnin 8073 "Paragons of Power: The Madcap's Tunic"
+  turnin 8141 "Zandalarian Shadow Talisman"
 
 step Vinchaxa
-  turnin 8240
+  zone map 1434
+  turnin 8240 "A Bijou for Zanza"
 
 step Molthor
-  turnin 8183
+  turnin 8183 "The Heart of Hakkar"
 
 step Jin'rokh the Breaker
   only Warrior
-  turnin 8041
-  turnin 8058
-  turnin 8078
-  turnin 8079
+  zone map 1434
+  turnin 8041 "Strength of Mount Mugamba"
+  turnin 8058 "Paragons of Power: The Vindicator's Armguards"
+  turnin 8078 "Paragons of Power: The Vindicator's Belt"
+  turnin 8079 "Paragons of Power: The Vindicator's Breastplate"
 
 step Jin'rokh the Breaker
   only Paladin
-  turnin 8045
-  turnin 8053
-  turnin 8054
-  turnin 8055
+  zone map 1434
+  turnin 8045 "The Heathen's Brand"
+  turnin 8053 "Paragons of Power: The Freethinker's Armguards"
+  turnin 8054 "Paragons of Power: The Freethinker's Belt"
+  turnin 8055 "Paragons of Power: The Freethinker's Breastplate"
 
 step Exzhal
-  turnin 8201
+  zone map 1434
+  turnin 8201 "A Collection of Heads"
 
 step Maywiki of Zuldazar
   only Shaman
-  turnin 8056
-  turnin 8074
-  turnin 8075
+  zone map 1434
+  turnin 8056 "Paragons of Power: The Augur's Bracers"
+  turnin 8074 "Paragons of Power: The Augur's Belt"
+  turnin 8075 "Paragons of Power: The Augur's Hauberk"
 
 step Maywiki of Zuldazar
   only Druid
-  turnin 8057
-  turnin 8064
-  turnin 8065
-  turnin 8110
+  zone map 1434
+  turnin 8057 "Paragons of Power: The Haruspex's Bracers"
+  turnin 8064 "Paragons of Power: The Haruspex's Belt"
+  turnin 8065 "Paragons of Power: The Haruspex's Tunic"
+  turnin 8110 "Enchanted South Seas Kelp"
 
 step Al'tabim the All-Seeing
   only Priest
-  turnin 8049
-  turnin 8061
-  turnin 8070
-  turnin 8071
+  zone map 1434
+  turnin 8049 "The Eye of Zuldazar"
+  turnin 8061 "Paragons of Power: The Confessor's Wraps"
+  turnin 8070 "Paragons of Power: The Confessor's Bindings"
+  turnin 8071 "Paragons of Power: The Confessor's Mantle"
 
 step Al'tabim the All-Seeing
   only Warlock
-  turnin 8059
-  turnin 8076
-  turnin 8077
-  turnin 8106
+  zone map 1434
+  turnin 8059 "Paragons of Power: The Demoniac's Wraps"
+  turnin 8076 "Paragons of Power: The Demoniac's Mantle"
+  turnin 8077 "Paragons of Power: The Demoniac's Robes"
+  turnin 8106 "Kezan's Taint"
 
 step Al'tabim the All-Seeing
   only Mage
-  turnin 8060
-  turnin 8068
-  turnin 8069
-  turnin 8101
+  zone map 1434
+  turnin 8060 "Paragons of Power: The Illusionist's Wraps"
+  turnin 8068 "Paragons of Power: The Illusionist's Mantle"
+  turnin 8069 "Paragons of Power: The Illusionist's Robes"
+  turnin 8101 "The Pebble of Kajaro"
 
 step Nat Pagle
-  turnin 8227
+  zone map 1445
+  turnin 8227 "Nat's Measuring Tape"
 
 step Falthir the Sightless
   only Rogue
-  accept 8142 lvl 60
+  zone map 1434
+  accept 8142 "Zandalarian Shadow Talisman" lvl 60
 
 step Falthir the Sightless
   only Hunter
-  accept 8146 lvl 60
+  zone map 1434
+  accept 8146 "The Maelstrom's Tendril" lvl 60
 
 step Jin'rokh the Breaker
   only Warrior
-  accept 8042 lvl 60
+  zone map 1434
+  accept 8042 "Strength of Mount Mugamba" lvl 60
 
 step Jin'rokh the Breaker
   only Paladin
-  accept 8046 lvl 60
+  zone map 1434
+  accept 8046 "The Heathen's Brand" lvl 60
 
 step Maywiki of Zuldazar
   only Druid
-  accept 8111 lvl 60
+  zone map 1434
+  accept 8111 "Enchanted South Seas Kelp" lvl 60
 
 step Al'tabim the All-Seeing
   only Priest
-  accept 8050 lvl 60
+  zone map 1434
+  accept 8050 "The Eye of Zuldazar" lvl 60
 
 step Al'tabim the All-Seeing
   only Mage
-  accept 8102 lvl 60
+  zone map 1434
+  accept 8102 "The Pebble of Kajaro" lvl 60
 
 step Al'tabim the All-Seeing
   only Warlock
-  accept 8107 lvl 60
+  zone map 1434
+  accept 8107 "Kezan's Taint" lvl 60
 
 step Zul'Gurub, again
+  zone map 1434
   enter "Zul'Gurub" map 1434 @53.9,17.6
 
 step Inside Zul'Gurub
-  complete 8042 only Warrior
-  complete 8046 only Paladin
-  complete 8050 only Priest
-  complete 8102 only Mage
-  complete 8107 only Warlock
-  complete 8111 only Druid
-  complete 8142 only Rogue
-  complete 8146 only Hunter
+  complete 8042 "Strength of Mount Mugamba" only Warrior
+  complete 8046 "The Heathen's Brand" only Paladin
+  complete 8050 "The Eye of Zuldazar" only Priest
+  complete 8102 "The Pebble of Kajaro" only Mage
+  complete 8107 "Kezan's Taint" only Warlock
+  complete 8111 "Enchanted South Seas Kelp" only Druid
+  complete 8142 "Zandalarian Shadow Talisman" only Rogue
+  complete 8146 "The Maelstrom's Tendril" only Hunter
 
 step Falthir the Sightless
   only Rogue
-  turnin 8142
+  zone map 1434
+  turnin 8142 "Zandalarian Shadow Talisman"
 
 step Falthir the Sightless
   only Hunter
-  turnin 8146
+  zone map 1434
+  turnin 8146 "The Maelstrom's Tendril"
 
 step Jin'rokh the Breaker
   only Warrior
-  turnin 8042
+  zone map 1434
+  turnin 8042 "Strength of Mount Mugamba"
 
 step Jin'rokh the Breaker
   only Paladin
-  turnin 8046
+  zone map 1434
+  turnin 8046 "The Heathen's Brand"
 
 step Maywiki of Zuldazar
   only Druid
-  turnin 8111
+  zone map 1434
+  turnin 8111 "Enchanted South Seas Kelp"
 
 step Al'tabim the All-Seeing
   only Priest
-  turnin 8050
+  zone map 1434
+  turnin 8050 "The Eye of Zuldazar"
 
 step Al'tabim the All-Seeing
   only Mage
-  turnin 8102
+  zone map 1434
+  turnin 8102 "The Pebble of Kajaro"
 
 step Al'tabim the All-Seeing
   only Warlock
-  turnin 8107
+  zone map 1434
+  turnin 8107 "Kezan's Taint"
 
 step Al'tabim the All-Seeing
   only Priest
-  accept 8051 lvl 60
+  zone map 1434
+  accept 8051 "The Eye of Zuldazar" lvl 60
 
 step Al'tabim the All-Seeing
   only Mage
-  accept 8103 lvl 60
+  zone map 1434
+  accept 8103 "The Pebble of Kajaro" lvl 60
 
 step Al'tabim the All-Seeing
   only Warlock
-  accept 8108 lvl 60
+  zone map 1434
+  accept 8108 "Kezan's Taint" lvl 60
 
 step Falthir the Sightless
   only Rogue
-  accept 8143 lvl 60
+  zone map 1434
+  accept 8143 "Zandalarian Shadow Talisman" lvl 60
 
 step Falthir the Sightless
   only Hunter
-  accept 8147 lvl 60
+  zone map 1434
+  accept 8147 "The Maelstrom's Tendril" lvl 60
 
 step Jin'rokh the Breaker
   only Warrior
-  accept 8043 lvl 60
+  zone map 1434
+  accept 8043 "Strength of Mount Mugamba" lvl 60
 
 step Jin'rokh the Breaker
   only Paladin
-  accept 8047 lvl 60
+  zone map 1434
+  accept 8047 "The Heathen's Brand" lvl 60
 
 step Maywiki of Zuldazar
   only Druid
-  accept 8112 lvl 60
+  zone map 1434
+  accept 8112 "Enchanted South Seas Kelp" lvl 60
 
 step Zul'Gurub, again
+  zone map 1434
   enter "Zul'Gurub" map 1434 @53.9,17.6
 
 step Inside Zul'Gurub
-  complete 8043 only Warrior
-  complete 8047 only Paladin
-  complete 8051 only Priest
-  complete 8103 only Mage
-  complete 8108 only Warlock
-  complete 8112 only Druid
-  complete 8143 only Rogue
-  complete 8147 only Hunter
+  complete 8043 "Strength of Mount Mugamba" only Warrior
+  complete 8047 "The Heathen's Brand" only Paladin
+  complete 8051 "The Eye of Zuldazar" only Priest
+  complete 8103 "The Pebble of Kajaro" only Mage
+  complete 8108 "Kezan's Taint" only Warlock
+  complete 8112 "Enchanted South Seas Kelp" only Druid
+  complete 8143 "Zandalarian Shadow Talisman" only Rogue
+  complete 8147 "The Maelstrom's Tendril" only Hunter
 
 step Falthir the Sightless
   only Rogue
-  turnin 8143
+  zone map 1434
+  turnin 8143 "Zandalarian Shadow Talisman"
 
 step Falthir the Sightless
   only Hunter
-  turnin 8147
+  zone map 1434
+  turnin 8147 "The Maelstrom's Tendril"
 
 step Jin'rokh the Breaker
   only Warrior
-  turnin 8043
+  zone map 1434
+  turnin 8043 "Strength of Mount Mugamba"
 
 step Jin'rokh the Breaker
   only Paladin
-  turnin 8047
+  zone map 1434
+  turnin 8047 "The Heathen's Brand"
 
 step Maywiki of Zuldazar
   only Druid
-  turnin 8112
+  zone map 1434
+  turnin 8112 "Enchanted South Seas Kelp"
 
 step Al'tabim the All-Seeing
   only Priest
-  turnin 8051
+  zone map 1434
+  turnin 8051 "The Eye of Zuldazar"
 
 step Al'tabim the All-Seeing
   only Mage
-  turnin 8103
+  zone map 1434
+  turnin 8103 "The Pebble of Kajaro"
 
 step Al'tabim the All-Seeing
   only Warlock
-  turnin 8108
+  zone map 1434
+  turnin 8108 "Kezan's Taint"
 
 step Al'tabim the All-Seeing
   only Priest
-  accept 8052 lvl 60
+  zone map 1434
+  accept 8052 "The All-Seeing Eye of Zuldazar" lvl 60
 
 step Al'tabim the All-Seeing
   only Mage
-  accept 8104 lvl 60
+  zone map 1434
+  accept 8104 "The Jewel of Kajaro" lvl 60
 
 step Al'tabim the All-Seeing
   only Warlock
-  accept 8109 lvl 60
+  zone map 1434
+  accept 8109 "Kezan's Unstoppable Taint" lvl 60
 
 step Falthir the Sightless
   only Rogue
-  accept 8144 lvl 60
+  zone map 1434
+  accept 8144 "Zandalarian Shadow Mastery Talisman" lvl 60
 
 step Falthir the Sightless
   only Hunter
-  accept 8148 lvl 60
+  zone map 1434
+  accept 8148 "Maelstrom's Wrath" lvl 60
 
 step Jin'rokh the Breaker
   only Warrior
-  accept 8044 lvl 60
+  zone map 1434
+  accept 8044 "The Rage of Mugamba" lvl 60
 
 step Jin'rokh the Breaker
   only Paladin
-  accept 8048 lvl 60
+  zone map 1434
+  accept 8048 "The Hero's Brand" lvl 60
 
 step Maywiki of Zuldazar
   only Druid
-  accept 8113 lvl 60
+  zone map 1434
+  accept 8113 "Pristine Enchanted South Seas Kelp" lvl 60
 
 step Zul'Gurub, again
+  zone map 1434
   enter "Zul'Gurub" map 1434 @53.9,17.6
 
 step Inside Zul'Gurub
-  complete 8044 only Warrior
-  complete 8048 only Paladin
-  complete 8052 only Priest
-  complete 8104 only Mage
-  complete 8109 only Warlock
-  complete 8113 only Druid
-  complete 8144 only Rogue
-  complete 8148 only Hunter
+  complete 8044 "The Rage of Mugamba" only Warrior
+  complete 8048 "The Hero's Brand" only Paladin
+  complete 8052 "The All-Seeing Eye of Zuldazar" only Priest
+  complete 8104 "The Jewel of Kajaro" only Mage
+  complete 8109 "Kezan's Unstoppable Taint" only Warlock
+  complete 8113 "Pristine Enchanted South Seas Kelp" only Druid
+  complete 8144 "Zandalarian Shadow Mastery Talisman" only Rogue
+  complete 8148 "Maelstrom's Wrath" only Hunter
 
 step Falthir the Sightless
   only Rogue
-  turnin 8144
+  zone map 1434
+  turnin 8144 "Zandalarian Shadow Mastery Talisman"
 
 step Falthir the Sightless
   only Hunter
-  turnin 8148
+  zone map 1434
+  turnin 8148 "Maelstrom's Wrath"
 
 step Jin'rokh the Breaker
   only Warrior
-  turnin 8044
+  zone map 1434
+  turnin 8044 "The Rage of Mugamba"
 
 step Jin'rokh the Breaker
   only Paladin
-  turnin 8048
+  zone map 1434
+  turnin 8048 "The Hero's Brand"
 
 step Maywiki of Zuldazar
   only Druid
-  turnin 8113
+  zone map 1434
+  turnin 8113 "Pristine Enchanted South Seas Kelp"
 
 step Al'tabim the All-Seeing
   only Priest
-  turnin 8052
+  zone map 1434
+  turnin 8052 "The All-Seeing Eye of Zuldazar"
 
 step Al'tabim the All-Seeing
   only Mage
-  turnin 8104
+  zone map 1434
+  turnin 8104 "The Jewel of Kajaro"
 
 step Al'tabim the All-Seeing
   only Warlock
-  turnin 8109
+  zone map 1434
+  turnin 8109 "Kezan's Unstoppable Taint"

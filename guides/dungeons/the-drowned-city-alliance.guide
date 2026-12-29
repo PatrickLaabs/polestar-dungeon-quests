@@ -10,69 +10,76 @@ keywords dungeon quests, the drowned city
 version 1
 
 step Archmage Timear
-  accept 97130 lvl 34
+  zone map 1416
+  accept 97130 "Ancient Gurubashi Secrets" lvl 34
 
 step Krazek
-  accept 95789 lvl 34
-  accept 95791 lvl 34
+  zone map 1434
+  accept 95789 "Shady Saltseers" lvl 34
+  accept 95791 "The Saltseer Captain" lvl 34
 
 step Sergeant Yohwa
   tip Leads to Take Two With Water, Magics of the Drowned City.
-  accept 203 lvl 30
-  accept 204 lvl 30
+  accept 203 "The Second Rebellion" lvl 30
+  accept 204 "Bad Medicine" lvl 30
 
 step The Second Rebellion
-  complete 203 map 1434 @44.9,10.3
+  complete 203 "The Second Rebellion" map 1434 @44.9,10.3
 
 step Bad Medicine
-  complete 204 map 1434 @46.2,8.6
+  complete 204 "Bad Medicine" map 1434 @46.2,8.6
 
 step Sergeant Yohwa
-  turnin 203
-  turnin 204
+  turnin 203 "The Second Rebellion"
+  turnin 204 "Bad Medicine"
 
 step Brother Nimetz
   tip Leads to Take Two With Water, Magics of the Drowned City.
-  accept 207 lvl 30
+  accept 207 "Kurzen's Mystery" lvl 30
 
 step Kurzen's Mystery
-  complete 207 map 1434 @29.5,19.1
+  complete 207 "Kurzen's Mystery" map 1434 @29.5,19.1
 
 step Brother Nimetz
   tip Leads to Take Two With Water, Magics of the Drowned City.
-  turnin 207
-  accept 205 lvl 30
+  turnin 207 "Kurzen's Mystery"
+  accept 205 "Troll Witchery" lvl 30
 
 step Troll Witchery
-  complete 205 map 1434 @45.4,37.5
+  complete 205 "Troll Witchery" map 1434 @45.4,37.5
 
 step Brother Nimetz
   tip Leads to Take Two With Water, Magics of the Drowned City.
-  turnin 205
-  accept 95786 lvl 30
+  turnin 205 "Troll Witchery"
+  accept 95786 "An Acquaintance in Southshore" lvl 30
 
 step Loremaster Dibbs
-  turnin 95786
-  accept 95787 lvl 30
-  accept 95788 lvl 30
+  zone map 1424
+  turnin 95786 "An Acquaintance in Southshore"
+  accept 95787 "Take Two With Water" lvl 30
+  accept 95788 "Magics of the Drowned City" lvl 30
 
 step The Drowned City
+  zone map 1434
   enter "The Drowned City" map 1434 @21.6,27.7
 
 step Inside The Drowned City
-  complete 95787
-  complete 95788
-  complete 95789
-  complete 95791
-  complete 97130
+  complete 95787 "Take Two With Water"
+  complete 95788 "Magics of the Drowned City"
+  complete 95789 "Shady Saltseers"
+  complete 95791 "The Saltseer Captain"
+  complete 97130 "Ancient Gurubashi Secrets"
 
 step Archmage Timear
-  turnin 97130
+  zone map 1416
+  turnin 97130 "Ancient Gurubashi Secrets"
 
 step Loremaster Dibbs
-  turnin 95787
-  turnin 95788
+  zone map 1424
+  turnin 95787 "Take Two With Water"
+  turnin 95788 "Magics of the Drowned City"
 
 step Krazek
-  turnin 95789
-  turnin 95791
+  zone map 1434
+  turnin 95789 "Shady Saltseers"
+  turnin 95791 "The Saltseer Captain"

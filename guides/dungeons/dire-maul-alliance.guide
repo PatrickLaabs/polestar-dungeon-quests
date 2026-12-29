@@ -22,36 +22,14 @@ step Crier Goodman
   zone map 1453
   accept 7494 "Feathermoon Stronghold" lvl 54
 
-step Broken Trap
-  accept 1193 "A Broken Trap" object 179485 lvl 56
-
-step Knot Thimblejack
-  accept 5518 "The Gordok Ogre Suit" lvl 56
-  accept 5525 "Free Knot!" lvl 57
-
-step Stomper Kreeg
-  accept 5528 "The Gordok Taste Test" lvl 57
-
-step Shen'dralar Ancient
-  accept 7461 "The Madness Within" lvl 56
-
-step Captain Kromcrush
-  accept 7703 "Unfinished Gordok Business" lvl 56
-
 step Dire Maul
   zone map 1444
-  tip Inside: pick up Garona: A Study on Stealth and Treachery from Garona: A Study on Stealth and Treachery (item); Codex of Defense from Codex of Defense (item); The Arcanist's Cookbook from The Arcanist's Cookbook (item); The Light and How To Swing It from The Light and How to Swing It (item); Harnessing Shadows from Harnessing Shadows (item); The Greatest Race of Hunters from The Greatest Race of Hunters (item); Holy Bologna: What the Light Won't Tell You from Holy Bologna: What the Light Won't Tell You (item); Frost Shock and You from Frost Shock and You (item); The Emerald Dream... from The Emerald Dream (item); Nostro's Compendium from Nostro's Compendium of Dragon Slaying (item).
+  tip Inside: pick up A Broken Trap from Broken Trap; The Gordok Ogre Suit from Knot Thimblejack; Free Knot! from Knot Thimblejack; The Gordok Taste Test from Stomper Kreeg; The Madness Within from Shen'dralar Ancient; Garona: A Study on Stealth and Treachery from Garona: A Study on Stealth and Treachery (item); Codex of Defense from Codex of Defense (item); The Arcanist's Cookbook from The Arcanist's Cookbook (item); The Light and How To Swing It from The Light and How to Swing It (item); Harnessing Shadows from Harnessing Shadows (item); The Greatest Race of Hunters from The Greatest Race of Hunters (item); Holy Bologna: What the Light Won't Tell You from Holy Bologna: What the Light Won't Tell You (item); Frost Shock and You from Frost Shock and You (item); The Emerald Dream... from The Emerald Dream (item); Nostro's Compendium from Nostro's Compendium of Dragon Slaying (item); Unfinished Gordok Business from Captain Kromcrush / hand in A Broken Trap to Broken Trap; The Gordok Ogre Suit to Knot Thimblejack; Free Knot! to Knot Thimblejack; The Gordok Taste Test to Stomper Kreeg; The Madness Within to Shen'dralar Ancient; Garona: A Study on Stealth and Treachery to Lorekeeper Kildrath; Codex of Defense to Lorekeeper Kildrath; The Arcanist's Cookbook to Lorekeeper Kildrath; The Light and How To Swing It to Lorekeeper Mykos; Harnessing Shadows to Lorekeeper Mykos; The Greatest Race of Hunters to Lorekeeper Mykos; Holy Bologna: What the Light Won't Tell You to Lorekeeper Javon; Frost Shock and You to Lorekeeper Javon; The Emerald Dream... to Lorekeeper Javon; Nostro's Compendium to Lorekeeper Lydros; Unfinished Gordok Business to Captain Kromcrush.
   enter "Dire Maul" map 1444 @59.2,45.1
-  complete 1193 "A Broken Trap"
-  complete 5518 "The Gordok Ogre Suit"
-  complete 5525 "Free Knot!"
-  complete 5528 "The Gordok Taste Test"
   complete 7441 "Pusillin and the Elder Azj'Tordin"
-  complete 7461 "The Madness Within"
   complete 7482 "Elven Legends"
   complete 7488 "Lethtendris's Web"
   complete 7494 "Feathermoon Stronghold"
-  complete 7703 "Unfinished Gordok Business"
 
 step Latronicus Moonspear
   turnin 7488 "Lethtendris's Web"
@@ -63,81 +41,6 @@ step Scholar Runethorn
 step Azj'Tordin
   turnin 7441 "Pusillin and the Elder Azj'Tordin"
 
-step Broken Trap
-  turnin 1193 "A Broken Trap" object 179485
-
-step Knot Thimblejack
-  turnin 5518 "The Gordok Ogre Suit"
-  turnin 5525 "Free Knot!"
-
-step Stomper Kreeg
-  turnin 5528 "The Gordok Taste Test"
-
-step Shen'dralar Ancient
-  turnin 7461 "The Madness Within"
-
-step Captain Kromcrush
-  turnin 7703 "Unfinished Gordok Business"
-
-step Lorekeeper Kildrath
-  only Rogue
-  when onquest 7498
-  turnin 7498 "Garona: A Study on Stealth and Treachery"
-
-step Lorekeeper Kildrath
-  only Warrior
-  when onquest 7499
-  turnin 7499 "Codex of Defense"
-
-step Lorekeeper Kildrath
-  only Mage
-  when onquest 7500
-  turnin 7500 "The Arcanist's Cookbook"
-
-step Lorekeeper Mykos
-  only Paladin
-  when onquest 7501
-  turnin 7501 "The Light and How To Swing It"
-
-step Lorekeeper Mykos
-  only Warlock
-  when onquest 7502
-  turnin 7502 "Harnessing Shadows"
-
-step Lorekeeper Mykos
-  only Hunter
-  when onquest 7503
-  turnin 7503 "The Greatest Race of Hunters"
-
-step Lorekeeper Javon
-  only Priest
-  when onquest 7504
-  turnin 7504 "Holy Bologna: What the Light Won't Tell You"
-
-step Lorekeeper Javon
-  only Shaman
-  when onquest 7505
-  turnin 7505 "Frost Shock and You"
-
-step Lorekeeper Javon
-  only Druid
-  when onquest 7506
-  turnin 7506 "The Emerald Dream..."
-
-step Lorekeeper Lydros
-  only Warrior,Paladin
-  when onquest 7507
-  turnin 7507 "Nostro's Compendium"
-
-step Lorekeeper Lydros
-  accept 7484 "Libram of Focus" lvl 54
-  accept 98685 "Libram of Binding" lvl 54
-
 step Dire Maul, again
+  tip Inside: pick up Libram of Focus from Lorekeeper Lydros; Libram of Binding from Lorekeeper Lydros / hand in Libram of Focus to Lorekeeper Lydros; Libram of Binding to Lorekeeper Lydros.
   enter "Dire Maul" map 1444 @59.2,45.1
-  complete 7484 "Libram of Focus"
-  complete 98685 "Libram of Binding"
-
-step Lorekeeper Lydros
-  turnin 7484 "Libram of Focus"
-  turnin 98685 "Libram of Binding"

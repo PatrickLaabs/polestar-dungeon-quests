@@ -181,8 +181,9 @@ def place(spawns):
             continue
         c = as_list(cl[0])
         x, y = c[0], c[1]
-        if aid in dungeon_of_area:
-            cand = (None, None, None, aid, dungeon_of_area[aid])
+        dga = dungeon_of_area.get(aid) or dungeon_of_area.get(sub2parent.get(aid))
+        if dga:
+            cand = (None, None, None, aid, dga)
             best = best or cand
             continue
         parent = sub2parent.get(aid, aid)
@@ -236,7 +237,7 @@ spots_out = {}  # key -> [(m, x, y), ...]
 def raw_points(spawns):
     pts = []
     for aid, coords in (spawns or {}).items():
-        if aid in dungeon_of_area:
+        if aid in dungeon_of_area or sub2parent.get(aid) in dungeon_of_area:
             continue
         m = area2map.get(aid) or area2map.get(sub2parent.get(aid, aid))
         if not m:

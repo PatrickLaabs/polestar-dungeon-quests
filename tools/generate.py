@@ -122,7 +122,7 @@ def inside(ent, aid):
     if not ent or ent[0] == 'item':
         return False
     p = place_of(*ent)
-    return bool(p and p.get('dg') == aid)
+    return bool(p and p.get('dg'))  # any instance: Polestar's data has no places inside
 
 
 def handed_in_inside(q):

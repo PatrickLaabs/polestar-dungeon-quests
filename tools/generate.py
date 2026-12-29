@@ -161,7 +161,16 @@ def title(i):
     return ' "%s"' % Q[i]['en'].replace('"', "'")
 
 
-def goal_mod(ent, verb):
+def goal_mod(ent, verb, qid=None):
+    at = ''
+    if qid and Q[qid].get('at') and ent and ent[0] != 'item':
+        p = place_of(*ent)
+        if p and 'm' in p:
+            at = ' map %d @%s,%s' % (p['m'], fmt(p['x']), fmt(p['y']))
+    return goal_mod_(ent, verb) + at
+
+
+def goal_mod_(ent, verb):
     if not ent:
         return ''
     if ent[0] == 'obj':
@@ -189,6 +198,8 @@ def build(aid, side):
         if not eligible(q, side):
             return False
         if any(x in chosen for x in q['ex']):
+            return False
+        if not (q['sn'] or q['so'] or q['si']):
             return False
         needs = []
         for p in q['pre'] + q['pre1']:
@@ -345,7 +356,7 @@ def build(aid, side):
                 if s and s[0] == 'item':
                     body.insert(0, 'tip Starts from %s.' % ename(s))
                 for i in ids:
-                    body.append('accept %d%s%s lvl %d' % (i, title(i), goal_mod(s, 'accept'), max(1, Q[i]['req'])))
+                    body.append('accept %d%s%s lvl %d' % (i, title(i), goal_mod(s, 'accept', i), max(1, Q[i]['req'])))
                 step(ename(s), body, c, map_of(s))
 
             # 2. objectives outside this dungeon
@@ -382,7 +393,7 @@ def build(aid, side):
                 groups.setdefault((f, cond(Q[i], side)), []).append(i)
             nxt = {ename(start_of(Q[i])) for i in in_phase if depth[i] == lvl + 1}
             for (f, c), ids in sorted(groups.items(), key=lambda kv: (ename(kv[0][0]) in nxt, sort_key(kv[0][0]))):
-                step(ename(f), ['turnin %d%s%s' % (i, title(i), goal_mod(f, 'turnin')) for i in ids], c, map_of(f))
+                step(ename(f), ['turnin %d%s%s' % (i, title(i), goal_mod(f, 'turnin', i)) for i in ids], c, map_of(f))
 
         if not run_qs and not later_inside:
             continue
@@ -425,11 +436,11 @@ def build(aid, side):
                 continue
             groups.setdefault((f, cond(Q[i], side)), []).append(i)
         for (f, c), ids in sorted(groups.items(), key=lambda kv: sort_key(kv[0][0])):
-            step(ename(f), ['turnin %d%s%s' % (i, title(i), goal_mod(f, 'turnin')) for i in ids], c, map_of(f))
+            step(ename(f), ['turnin %d%s%s' % (i, title(i), goal_mod(f, 'turnin', i)) for i in ids], c, map_of(f))
         for i in later_inside:
             f = finish_of(Q[i])
             if f and not inside(f, aid):
-                step(ename(f), ['when onquest %d' % i, 'turnin %d%s%s' % (i, title(i), goal_mod(f, 'turnin'))],
+                step(ename(f), ['when onquest %d' % i, 'turnin %d%s%s' % (i, title(i), goal_mod(f, 'turnin', i))],
                      cond(Q[i], side), map_of(f))
 
     render()

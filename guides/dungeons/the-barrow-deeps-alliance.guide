@@ -16,4 +16,4 @@ step The Barrow Deeps
 step Thera Duskwhisper
   zone map 1452
   when onquest 97267
-  turnin 97267 "Unsullied Owl Statuette"
+  turnin 97267 "Unsullied Owl Statuette" map 1452 @53,40.4

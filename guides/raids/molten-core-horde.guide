@@ -10,7 +10,7 @@ keywords dungeon quests, molten core
 version 1
 
 step Lothos Riftwaker
-  accept 7848 "Attunement to the Core" lvl 55
+  accept 7848 "Attunement to the Core" map 1427 @32.1,94.7 lvl 55
 
 step Baristolth of the Shifting Sands
   zone map 1451
@@ -94,7 +94,7 @@ step Molten Core
   complete 8578 "Scrying Goggles? No Problem!"
 
 step Lothos Riftwaker
-  turnin 7848 "Attunement to the Core"
+  turnin 7848 "Attunement to the Core" map 1427 @32.1,94.7
 
 step Narain Soothfancy
   zone map 1446

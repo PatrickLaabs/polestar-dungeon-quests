@@ -1,5 +1,5 @@
 {
-	"_comment": "Corrections where Polestar's data disagrees with QuestieDB (found by the pack's lint). Keys are quest ids; values replace fields of the extracted quest.",
+	"_comment": "Corrections where Polestar's data disagrees with QuestieDB (found by the pack's lint and playtest). Keys are quest ids; values replace fields of the extracted quest. at: write the giver's and the hand-in's coordinates on the goals, for quests Polestar cannot place.",
 	"1198": {
 		"fa": "A",
 		"_why": "In Search of Thaelrid: Polestar: not available to Horde races"
@@ -7,5 +7,25 @@
 	"1149": {
 		"hasobj": true,
 		"_why": "Test of Faith: Polestar knows its objective (event 246), QuestieDB lists none"
+	},
+	"7848": {
+		"at": true,
+		"_why": "Attunement to the Core: Polestar has no place for Lothos Riftwaker"
+	},
+	"93314": {
+		"at": true,
+		"_why": "not in Polestar's data"
+	},
+	"97267": {
+		"at": true,
+		"_why": "not in Polestar's data"
+	},
+	"99600": {
+		"at": true,
+		"_why": "not in Polestar's data"
+	},
+	"99602": {
+		"at": true,
+		"_why": "not in Polestar's data"
 	}
 }

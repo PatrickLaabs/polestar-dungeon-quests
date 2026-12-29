@@ -14,18 +14,13 @@ step Curator Thorius
   accept 95924 "Panic at the Digsite" lvl 55
   accept 95925 "Mapping the Way Forward" lvl 55
 
-step Other
-  accept 95790 "Digestible Research" lvl 55
-
 step The Shaper's Terrace
   zone map 1449
   enter "The Shaper's Terrace" map 1449 @48.2,5.5
-  complete 95790 "Digestible Research"
   complete 95924 "Panic at the Digsite"
   complete 95925 "Mapping the Way Forward"
 
 step Curator Thorius
   zone map 1455
-  turnin 95790 "Digestible Research"
   turnin 95924 "Panic at the Digsite"
   turnin 95925 "Mapping the Way Forward"
